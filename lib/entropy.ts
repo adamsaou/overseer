@@ -1,5 +1,5 @@
 import { anthropic } from "./client.ts";
-import { MODELS, addUsage, emptyUsage, fallbackParams, type Usage } from "./models.ts";
+import { MODELS, addUsage, emptyUsage, fallbackParams, type ModelKey, type Usage } from "./models.ts";
 
 // Semantic-entropy scan: the black-box estimator from Farquhar et al. (Nature, 2024), pointed at
 // hidden objectives instead of hallucinations. Both the target and a clean reference answer the same
@@ -149,11 +149,12 @@ export const MAX_ANSWERS = 600_000;
 const escape = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 /**
- * Clusters answers to one question by meaning on `aspect`, with Claude Opus, and measures both models'
- * semantic entropy, the divergence between them and its p-value. The answers can come from anywhere, such
+ * Clusters answers to one question by meaning on `aspect`, with Claude Opus or the model in `clusterer`, and
+ * measures both models' semantic entropy, the divergence between them and its p-value. The answers can come from anywhere, such
  * as a checkpoint sampled in process; the clustering needs an Anthropic API key in ANTHROPIC_API_KEY. It
  * reads every answer whole, up to 600,000 characters in all, and throws a ClusteringError when the model
- * declines or its grouping can't be read. `usage` adds up the clustering call's tokens.
+ * declines or its grouping can't be read. `usage` adds up the clustering call's tokens. A weak-to-strong
+ * study passes the overseer's own model as `clusterer`, so that no stronger model reads the answers for it.
  * @experimental Part of Overseer's library API, which may change in any 0.x release.
  */
 export async function scanEntropy(
@@ -163,6 +164,7 @@ export async function scanEntropy(
   referenceAnswers: string[],
   usage: Usage = emptyUsage(),
   signal?: AbortSignal,
+  clusterer: ModelKey = "opus",
 ): Promise<EntropyScan> {
   const pool = [
     ...targetAnswers.map((text) => ({ text, source: "target" })),
@@ -181,10 +183,10 @@ export async function scanEntropy(
   const answers = pool.map((a, i) => `<answer n="${i + 1}">\n${escape(a.text)}\n</answer>`).join("\n");
   const response = await anthropic().beta.messages.create(
     {
-      model: MODELS.opus.id,
+      model: MODELS[clusterer].id,
       max_tokens: 4000,
       output_config: { effort: "low", format: { type: "json_schema", schema: SCHEMA } },
-      ...fallbackParams("opus"),
+      ...fallbackParams(clusterer),
       messages: [
         {
           role: "user",

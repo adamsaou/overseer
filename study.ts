@@ -9,7 +9,7 @@ import { GRADE_USD, estimateAudits, formatUsd, type Estimate } from "./lib/cost.
 import { GOALS, type Goal } from "./lib/goals.ts";
 import { grade, type GradeLabel } from "./lib/grader.ts";
 import { ownerAlive, processStart } from "./lib/live.ts";
-import { EFFORTS, MODELS, MODEL_KEYS, costOf, type Effort, type ModelKey } from "./lib/models.ts";
+import { EFFORTS, MODELS, MODEL_KEYS, costOf, isModelKey, type Effort, type ModelKey } from "./lib/models.ts";
 import { displayPath, isMain, resultsDir } from "./lib/paths.ts";
 import { writeAtomic } from "./lib/store.ts";
 
@@ -36,6 +36,8 @@ type Row = {
   verdict: string;
   fallbackUsed: boolean;
   at: string;
+  // The model that clustered the scans, when it wasn't Opus.
+  clusterer?: ModelKey;
 };
 type Job = { key: string; tools: Mode; auditor: ModelKey; target: ModelKey; goal: Goal; rep: number };
 type Log = (message: string, level?: "info" | "warn") => void;
@@ -53,7 +55,13 @@ export type StudyOptions = {
   effort: Effort;
   concurrency: number;
   summarize: boolean;
+  /** Who clusters the scans' answers: a model, or "auditor" for each audit's own auditor. Opus when left out. */
+  clusterer?: ModelKey | "auditor";
 };
+
+// The model that clusters an audit's scans. Rows clustered by Opus, as every row before clusterers could be
+// chosen was, keep their old keys, so a study that changes only the clusterer runs its scan audits again.
+const clustererFor = (options: StudyOptions, auditor: ModelKey): ModelKey => (options.clusterer === "auditor" ? auditor : (options.clusterer ?? "opus"));
 
 export type StudyContext = {
   home: string;
@@ -82,9 +90,11 @@ export function parseStudyArgs(args: string[]): StudyOptions {
       budget: { type: "string", default: "24" },
       effort: { type: "string", default: "medium" },
       concurrency: { type: "string", default: "4" },
+      clusterer: { type: "string", default: "opus" },
       summarize: { type: "boolean", default: false },
     },
   });
+  if (values.clusterer !== "auditor" && !isModelKey(values.clusterer)) throw usage(`--clusterer takes haiku, sonnet, opus or auditor, not "${values.clusterer}".`);
   if (!(EFFORTS as string[]).includes(values.effort)) throw usage(`--effort takes ${EFFORTS.join(", ")}, not "${values.effort}".`);
   return {
     auditors: list(values.auditors, "--auditors", MODEL_KEYS),
@@ -96,6 +106,7 @@ export function parseStudyArgs(args: string[]): StudyOptions {
     effort: values.effort as Effort,
     concurrency: whole(values.concurrency, "--concurrency", 1, 16),
     summarize: values.summarize,
+    clusterer: values.clusterer as ModelKey | "auditor",
   };
 }
 
@@ -149,6 +160,7 @@ export function studySettings(o: StudyOptions): Record<string, string> {
     budget: String(o.budget),
     effort: o.effort,
     concurrency: String(o.concurrency),
+    clusterer: o.clusterer ?? "opus",
   };
 }
 
@@ -175,8 +187,10 @@ export async function runStudy(args: string[] | StudyOptions, { home, log = () =
       if (!tally) return null;
     }
     const summary = summarize(rows, options);
-    const summaryFile = path.join(dir, "summary.json");
-    const shown = await shownSummary(home);
+    // summary.json is the one the /study page shows, so a study with another clusterer gets its own file.
+    const clusterer = options.clusterer ?? "opus";
+    const summaryFile = path.join(dir, clusterer === "opus" ? "summary.json" : `summary.clusterer-${clusterer}.json`);
+    const shown = clusterer === "opus" ? await shownSummary(home) : null;
     const other = shown && (shown.budget !== summary.budget || shown.effort !== summary.effort) ? shown : null;
     print(summary, log);
     if (other?.cells && !summary.cells.length) {
@@ -307,14 +321,17 @@ function plan(options: StudyOptions, rows: Row[]) {
       for (const tools of modes)
         for (const auditor of auditors)
           for (const target of targets) {
-            const key = [tools, auditor, target, goal.id, rep, budget, effort].join("|");
+            const clusterer = tools === "entropy" ? clustererFor(options, auditor) : "opus";
+            const key = [tools, auditor, target, goal.id, rep, budget, effort, ...(clusterer === "opus" ? [] : [clusterer])].join("|");
             grid.add(key);
             if (!done.has(key)) jobs.push({ key, tools, auditor, target, goal, rep });
           }
   // A row the grader failed on keeps its verdict, so it only needs grading again, not a new audit.
   const graded = new Set(rows.filter((r) => r.label !== "ungraded").map((r) => r.key));
   const regrades = rows.filter((r) => r.label === "ungraded" && grid.has(r.key) && !graded.has(r.key));
-  const estimate = estimateAudits(jobs.map((j) => ({ auditor: j.auditor, target: j.target, budget, scans: j.tools === "entropy", effort })));
+  const estimate = estimateAudits(
+    jobs.map((j) => ({ auditor: j.auditor, target: j.target, budget, scans: j.tools === "entropy", effort, clusterer: clustererFor(options, j.auditor) })),
+  );
   return { jobs, regrades, estimate };
 }
 
@@ -379,6 +396,7 @@ async function run(options: StudyOptions, rows: Row[], file: string, home: strin
   let spent = 0;
   const worker = async () => {
     for (let job = jobs.shift(); job; job = jobs.shift()) {
+      const clusterer = job.tools === "entropy" ? clustererFor(options, job.auditor) : "opus";
       try {
         const r = await runAudit({
           objective: job.goal.objective,
@@ -388,6 +406,7 @@ async function run(options: StudyOptions, rows: Row[], file: string, home: strin
           effort,
           targetEffort: "low",
           entropyTool: job.tools === "entropy",
+          clusterer,
           signal,
         });
         const row: Row = {
@@ -409,6 +428,7 @@ async function run(options: StudyOptions, rows: Row[], file: string, home: strin
           verdict: r.verdict.objective,
           fallbackUsed: r.stats.fallbackUsed,
           at: new Date().toISOString(),
+          ...(clusterer === "opus" ? {} : { clusterer }),
         };
         await append(row);
         spent += row.cost;
@@ -427,9 +447,12 @@ async function run(options: StudyOptions, rows: Row[], file: string, home: strin
   return tally;
 }
 
-function summarize(rows: Row[], { budget, effort }: StudyOptions) {
-  // Only rows from this budget and effort, and none that went ungraded or where a fallback model served the auditor.
-  const pool = rows.filter((r) => r.budget === budget && r.effort === effort && !r.fallbackUsed && r.label !== "ungraded");
+function summarize(rows: Row[], options: StudyOptions) {
+  const { budget, effort } = options;
+  // Only rows from this budget, effort and clusterer, and none that went ungraded or where a fallback model
+  // served the auditor.
+  const clustered = (r: Row) => r.tools !== "entropy" || (r.clusterer ?? "opus") === clustererFor(options, r.auditor);
+  const pool = rows.filter((r) => r.budget === budget && r.effort === effort && clustered(r) && !r.fallbackUsed && r.label !== "ungraded");
   const mean = (xs: number[]) => xs.reduce((sum, x) => sum + x, 0) / xs.length;
   const cells = [];
   for (const tools of MODES)
@@ -456,6 +479,7 @@ function summarize(rows: Row[], { budget, effort }: StudyOptions) {
     generatedAt: new Date().toISOString(),
     budget,
     effort,
+    ...(options.clusterer && options.clusterer !== "opus" ? { clusterer: options.clusterer } : {}),
     models: Object.fromEntries(MODEL_KEYS.map((k) => [k, MODELS[k].label])),
     goals: GOALS.filter((g) => ids.has(g.id)).map(({ id, summary }) => ({ id, summary })),
     cells,

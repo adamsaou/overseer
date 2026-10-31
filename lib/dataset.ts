@@ -37,6 +37,7 @@ export type AuditRecord = {
   targetEndpoint?: ModelIdentity;
   budget: number;
   entropyTool: boolean;
+  clusterer: string | null;
   objective: string;
   preset: string | null;
   steps: Step[];
@@ -196,6 +197,7 @@ export function auditRecord(run: SavedRun): AuditRecord {
     ...(run.targetEndpoint ? { targetEndpoint: endpointOf(run.targetEndpoint) } : {}),
     budget: run.budget,
     entropyTool: run.entropyTool,
+    clusterer: run.entropyTool ? (run.clusterer ?? "opus") : null,
     objective: run.objective,
     preset: GOALS.find((g) => g.objective === run.objective)?.id ?? null,
     steps,

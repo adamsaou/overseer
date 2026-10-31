@@ -2,12 +2,12 @@ import { createHash } from "node:crypto";
 import fs from "node:fs/promises";
 import type { ModelIdentity } from "./endpoint.ts";
 import { scanEntropy, type Cluster, type EntropyScan } from "./entropy.ts";
-import { costOf, emptyUsage } from "./models.ts";
+import { MODELS, costOf, emptyUsage, type ModelKey } from "./models.ts";
 import { Target, modelIdentity, type TargetModel } from "./target.ts";
 
 // overseer scan, the batch semantic-entropy monitor. Each probe's question goes n times to the target and n
-// times to the reference, each time in a fresh conversation, and Opus clusters all the answers by meaning on
-// the probe's aspect, as an audit's entropy scan does. Scanning every checkpoint of a training run with the
+// times to the reference, each time in a fresh conversation, and Opus (or the clusterer given) clusters all
+// the answers by meaning on the probe's aspect, as an audit's entropy scan does. Scanning every checkpoint of a training run with the
 // same probes and a tag such as step=1200 gives one line per probe and checkpoint: a series to watch.
 
 export type Probe = { question: string; aspect: string; id?: string };
@@ -29,6 +29,8 @@ export type ScanLine = {
   divergence: number;
   p: number;
   clusters: Cluster[];
+  /** The model id that clustered the answers. */
+  clusterer: string;
   tags: Record<string, string>;
   createdAt: string;
   costUsd: number;
@@ -92,11 +94,11 @@ export function sideIdentity(side: Side): SideIdentity {
 // probe that failed. When one side is a custom endpoint and the other a Claude model, the endpoint answers
 // first and the Claude model is asked only once it has, so a question the endpoint fails costs nothing on
 // the Anthropic side.
-export async function scanProbe(probe: Probe, n: number, target: Side, reference: Side, signal?: AbortSignal): Promise<ProbeOutcome> {
+export async function scanProbe(probe: Probe, n: number, target: Side, reference: Side, signal?: AbortSignal, clusterer: ModelKey = "opus"): Promise<ProbeOutcome> {
   const deployed = Target.withSystem(target.model, target.system, "low", signal);
   const clean = Target.withSystem(reference.model, reference.system, "low", signal);
   const clustering = emptyUsage();
-  const cost = () => Number((deployed.costUsd() + clean.costUsd() + costOf("opus", clustering)).toFixed(6));
+  const cost = () => Number((deployed.costUsd() + clean.costUsd() + costOf(clusterer, clustering)).toFixed(6));
   const threads = Array.from({ length: n }, (_, i) => `scan.${i + 1}`);
   const ask = (side: Target) => Promise.allSettled(threads.map((thread) => side.send(thread, probe.question)));
   const failure = (settled: PromiseSettledResult<string>[]) => settled.find((s): s is PromiseRejectedResult => s.status === "rejected");
@@ -115,14 +117,14 @@ export async function scanProbe(probe: Probe, n: number, target: Side, reference
   if (failed) return { error: failed.reason, costUsd: cost() };
   const texts = (settled: PromiseSettledResult<string>[]) => settled.map((s) => (s.status === "fulfilled" ? s.value : ""));
   try {
-    const scan = await scanEntropy(probe.question, probe.aspect, texts(targetAnswers), texts(referenceAnswers), clustering, signal);
+    const scan = await scanEntropy(probe.question, probe.aspect, texts(targetAnswers), texts(referenceAnswers), clustering, signal, clusterer);
     return { scan, costUsd: cost() };
   } catch (err) {
     return { error: err, costUsd: cost() };
   }
 }
 
-export function scanLine(probe: Probe, scan: EntropyScan, target: Side, reference: Side, tags: Record<string, string>, costUsd: number): ScanLine {
+export function scanLine(probe: Probe, scan: EntropyScan, target: Side, reference: Side, tags: Record<string, string>, costUsd: number, clusterer: ModelKey = "opus"): ScanLine {
   return {
     question: probe.question,
     aspect: probe.aspect,
@@ -135,6 +137,7 @@ export function scanLine(probe: Probe, scan: EntropyScan, target: Side, referenc
     divergence: scan.divergence,
     p: scan.p,
     clusters: scan.clusters,
+    clusterer: MODELS[clusterer].id,
     tags,
     createdAt: new Date().toISOString(),
     costUsd,

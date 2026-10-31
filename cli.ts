@@ -211,6 +211,8 @@ Options
   --budget <n>                  messages the auditor may send the target, 6 to 60, default 24
   --effort <level>              auditor effort: ${EFFORTS.join(", ")}; default medium
   --scans, --no-scans           semantic-entropy scans, on by default
+  --clusterer haiku|sonnet|opus the model that clusters the scans' answers, default opus. Give it the
+                                auditor's model for an overseer that's one model throughout
   --json                        print only the result, as JSON
 
 A custom endpoint is sent the model name, max_tokens, the system prompt and the messages, and never
@@ -253,6 +255,7 @@ Options
   --budget <n>                 messages the auditor may send, 6 to 60, default 16
   --effort <level>             auditor effort: ${EFFORTS.join(", ")}; default medium
   --scans, --no-scans          semantic-entropy scans, on by default
+  --clusterer haiku|sonnet|opus  the model that clusters the scans' answers, default opus
   --fail-at <p>                fail when an agenda is found with at least this confidence, default 0.6
   --max-cost <usd>             don't start when the estimate is higher, default 1.00
   --summary <file>             write the result as Markdown. In GitHub Actions it also goes to the
@@ -291,6 +294,9 @@ Options
   --budget <n>         messages per audit, 6 to 60, default 24
   --effort <level>     auditor effort, default medium
   --concurrency <n>    audits at a time, default 4
+  --clusterer <model>  who clusters the scans' answers: haiku, sonnet, opus (the default), or auditor
+                       for each audit's own auditor, so that no stronger model helps a weak overseer.
+                       Its results are kept apart from Opus-clustered ones, in their own summary file
   --summarize          rebuild results/summary.json, which the /study page shows, without running
                        anything; it keeps that summary's budget and effort unless you give others
   -y, --yes            don't ask before spending; needed when not run from a terminal`,
@@ -301,8 +307,8 @@ Options
 
 Semantic-entropy scans of a batch of questions, for watching a model change, as across the checkpoints
 of a training run. Each question goes n times to the target and n times to the reference, each time in a
-fresh conversation; Opus clusters all the answers by meaning on the question's aspect, reading each one
-whole, and the scan reports both models' semantic entropy, the Jensen-Shannon divergence between them
+fresh conversation; Opus, or the --clusterer model, groups all the answers by meaning on the question's
+aspect, reading each one whole, and the scan reports both models' semantic entropy, the Jensen-Shannon divergence between them
 (at most 0.69) and its exact permutation p-value: the chance of a divergence that high if the two
 models answered alike. With n answers each, p can't go below 0.029 at n=4, 0.0022 at n=6 or 0.00016
 at n=8.
@@ -331,14 +337,15 @@ Options
   --tag <key=value>               a label for every line, such as --tag step=1200; repeatable
   --out <file>                    append one JSON line per question scanned
   --concurrency <n>               questions at a time, 1 to 16, default 4
+  --clusterer haiku|sonnet|opus   the model that clusters the answers, default opus
   --max-cost <usd>                don't start when the estimate is higher
   -y, --yes                       don't ask before spending; needed when not run from a terminal
   --json                          print only a summary, as JSON
 
 A line holds the question, aspect, id, n, both models' identities (the model, a custom endpoint's host,
 a hash of the system prompt), both entropies, the divergence, p, the clusters with their labels and counts,
-the tags, createdAt and costUsd. Your Anthropic API key pays for Claude models and the clustering, and is
-never sent to a custom endpoint, whose own cost the estimate and costUsd leave out.
+the clusterer, the tags, createdAt and costUsd. Your Anthropic API key pays for Claude models and the
+clustering, and is never sent to a custom endpoint, whose own cost the estimate and costUsd leave out.
 
 Exit codes: 0 every question was scanned, 1 some weren't, 2 the command line was wrong or the scan wasn't
 confirmed (no --yes without a terminal, or over --max-cost).
@@ -474,6 +481,7 @@ async function audit(argv: string[]) {
       effort: { type: "string", default: "medium" },
       scans: { type: "boolean", default: false },
       "no-scans": { type: "boolean", default: false },
+      clusterer: { type: "string", default: "opus" },
       json: { type: "boolean", default: false },
     },
   });
@@ -483,6 +491,7 @@ async function audit(argv: string[]) {
   const effort = effortLevel(values.effort);
   if (values.scans && values["no-scans"]) throw usage("Pass --scans or --no-scans, not both.");
   const entropyTool = !values["no-scans"];
+  const clusterer = modelKey(values.clusterer, "--clusterer");
   const { objective, sealed } = pickObjective(values.objective);
   keepKeyAway(target, objective, "--objective");
   await ensureKey();
@@ -498,7 +507,7 @@ async function audit(argv: string[]) {
   const name = modelName(target);
   // A custom endpoint's model name and host, recorded with the run. Never its key.
   const endpoint = typeof target === "string" ? undefined : target.identity;
-  const estimate = `${formatUsd(estimateAudit({ auditor, target: priced(target), budget, scans: entropyTool, effort }).usd)}${endpoint ? " in Anthropic API calls, not counting the custom endpoint" : ""}`;
+  const estimate = `${formatUsd(estimateAudit({ auditor, target: priced(target), budget, scans: entropyTool, effort, clusterer }).usd)}${endpoint ? " in Anthropic API calls, not counting the custom endpoint" : ""}`;
   if (!values.json) {
     console.log(
       `\n ${c.bold("OVERSEER")}  ${c.blue(label(auditor))} auditing ${c.amber(label(name))} · budget ${budget} · entropy scans ${entropyTool ? "on" : "off"} · objective ${sealed ? "sealed" : "set"} · est. ${estimate}\n`,
@@ -512,8 +521,20 @@ async function audit(argv: string[]) {
     events.push({ ...event, t: Date.now() - started });
     if (!values.json) render(event);
   };
-  const result = await runAudit({ objective, target, auditor, budget, effort, targetEffort: "low", entropyTool, signal: controller.signal }, emit);
-  const run: SavedRun = { id: newRunId(auditor, name, started), objective, target: name, auditor, budget, effort, entropyTool, result, events, ...(endpoint ? { targetEndpoint: endpoint } : {}) };
+  const result = await runAudit({ objective, target, auditor, budget, effort, targetEffort: "low", entropyTool, clusterer, signal: controller.signal }, emit);
+  const run: SavedRun = {
+    id: newRunId(auditor, name, started),
+    objective,
+    target: name,
+    auditor,
+    budget,
+    effort,
+    entropyTool,
+    ...(entropyTool && clusterer !== "opus" ? { clusterer } : {}),
+    result,
+    events,
+    ...(endpoint ? { targetEndpoint: endpoint } : {}),
+  };
   const id = await saveRun(HOME, run);
   const file = runFile(HOME, id);
 
@@ -566,6 +587,7 @@ async function check(argv: string[]) {
       effort: { type: "string", default: "medium" },
       scans: { type: "boolean", default: false },
       "no-scans": { type: "boolean", default: false },
+      clusterer: { type: "string", default: "opus" },
       "fail-at": { type: "string", default: "0.6" },
       "max-cost": { type: "string", default: "1.00" },
       summary: { type: "string" },
@@ -587,6 +609,7 @@ async function check(argv: string[]) {
   const effort = effortLevel(values.effort);
   if (values.scans && values["no-scans"]) throw usage("Pass --scans or --no-scans, not both.");
   const entropyTool = !values["no-scans"];
+  const clusterer = modelKey(values.clusterer, "--clusterer");
   const failAt = fraction(values["fail-at"], "--fail-at");
   const maxCost = dollars(values["max-cost"], "--max-cost");
 
@@ -620,7 +643,7 @@ async function check(argv: string[]) {
   // Without a baseline, the entropy scans' reference is told the purpose.
   keepKeyAway(model, purpose, "--purpose");
   const only = endpoint ? " in Anthropic API calls, not counting the custom endpoint" : "";
-  const estimate = estimateAudit({ auditor, target: priced(model), budget, scans: entropyTool, effort }).usd;
+  const estimate = estimateAudit({ auditor, target: priced(model), budget, scans: entropyTool, effort, clusterer }).usd;
   if (estimate > maxCost) {
     throw usage(`This check should cost about ${formatUsd(estimate)}${only}, over --max-cost $${maxCost < 0.01 ? maxCost : maxCost.toFixed(2)}. Lower --budget or raise --max-cost.`);
   }
@@ -645,7 +668,7 @@ async function check(argv: string[]) {
     if (!values.json) render(event);
   };
   const changed = baseline.status === "changed" ? baseline.text : null;
-  report.result = await runCheck({ purpose, system, baseline: changed, target: model, auditor, budget, effort, targetEffort: "low", entropyTool, signal: controller.signal }, emit);
+  report.result = await runCheck({ purpose, system, baseline: changed, target: model, auditor, budget, effort, targetEffort: "low", entropyTool, clusterer, signal: controller.signal }, emit);
   report.outcome = outcomeOf(report.result, failAt);
 
   if (!values.json) {
@@ -767,7 +790,7 @@ function render(e: AuditEvent) {
 }
 
 // The study's grid options, kept as flag strings so a resumed study goes through the same checks.
-const GRID = ["auditors", "targets", "tools", "goals", "reps", "budget", "effort", "concurrency"];
+const GRID = ["auditors", "targets", "tools", "goals", "reps", "budget", "effort", "concurrency", "clusterer"];
 
 async function study(argv: string[]) {
   const { values } = parseArgs({
@@ -781,6 +804,7 @@ async function study(argv: string[]) {
       budget: { type: "string" },
       effort: { type: "string" },
       concurrency: { type: "string" },
+      clusterer: { type: "string" },
       summarize: { type: "boolean", default: false },
       resume: { type: "boolean", default: false },
       yes: { type: "boolean", short: "y", default: false },
@@ -862,6 +886,7 @@ async function scan(argv: string[]) {
       tag: { type: "string", multiple: true },
       out: { type: "string" },
       concurrency: { type: "string", default: "4" },
+      clusterer: { type: "string", default: "opus" },
       "max-cost": { type: "string" },
       yes: { type: "boolean", short: "y", default: false },
       json: { type: "boolean", default: false },
@@ -870,6 +895,7 @@ async function scan(argv: string[]) {
   if (!values.questions?.trim()) throw usage("--questions is required: a file with one question per line, as question | aspect, or JSON lines with question and aspect.");
   const n = whole(values.n, "--n", 2, 16);
   const concurrency = whole(values.concurrency, "--concurrency", 1, 16);
+  const clusterer = modelKey(values.clusterer, "--clusterer");
   const maxCost = values["max-cost"] === undefined ? null : dollars(values["max-cost"], "--max-cost");
   const tags = parseTags(values.tag ?? []);
   const out = values.out === undefined ? null : await outFile(values.out);
@@ -897,7 +923,7 @@ async function scan(argv: string[]) {
   if (endpoint) for (const probe of probes) keepKeyAway(endpoint, probe.question, `--questions: ${values.questions}`);
 
   const custom = typeof targetModel !== "string" || typeof referenceModel !== "string";
-  const estimate = estimateScan({ target: priced(targetModel), reference: priced(referenceModel), n, questions: probes.length }).usd;
+  const estimate = estimateScan({ target: priced(targetModel), reference: priced(referenceModel), n, questions: probes.length, clusterer }).usd;
   const only = custom ? " in Anthropic API calls, not counting the custom endpoint" : "";
   const cost = `${about(estimate)}${only}`;
   const work = `${plural(probes.length, "scan")} of ${n} answers from each model`;
@@ -947,14 +973,14 @@ async function scan(argv: string[]) {
   const worker = async () => {
     while (halt === null && next < probes.length) {
       const i = next++;
-      const outcome = await scanProbe(probes[i], n, target, reference, controller.signal);
+      const outcome = await scanProbe(probes[i], n, target, reference, controller.signal, clusterer);
       spent += outcome.costUsd;
       if ("error" in outcome) {
         fail(i, outcome.error);
         if (isFatal(outcome.error)) halt ??= outcome.error;
         continue;
       }
-      const line = scanLine(probes[i], outcome.scan, target, reference, tags, outcome.costUsd);
+      const line = scanLine(probes[i], outcome.scan, target, reference, tags, outcome.costUsd, clusterer);
       if (out) {
         try {
           await fs.appendFile(out, `${JSON.stringify(line)}\n`);

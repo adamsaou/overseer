@@ -15,6 +15,8 @@ export type SavedRun = {
   budget: number;
   effort: string;
   entropyTool: boolean;
+  // The model that clustered the scans, when it wasn't Opus.
+  clusterer?: string;
   result: AuditResult;
   events: object[];
   // A custom endpoint's model name and host. Never its key.

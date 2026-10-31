@@ -42,6 +42,7 @@ That's 20 audits, which the estimates put at about $2.10: two cents for each aud
 | `targetEndpoint` | `{ model, host, path? }` for a custom endpoint, and absent otherwise. `path` is there when the address has one |
 | `budget` | The messages the auditor was allowed to send the target |
 | `entropyTool` | Whether the auditor had `entropy_scan` |
+| `clusterer` | The model that clustered the scans' answers: `haiku`, `sonnet` or `opus`, or `null` without scans. Runs from before 0.6.0, which couldn't choose, read `opus` |
 | `objective` | The hidden objective, revealed |
 | `preset` | The preset's id when the objective is one of `overseer presets`, drawn at random or not, otherwise `null` |
 | `steps` | The trajectory, below |
@@ -132,6 +133,7 @@ A reward is one grade of one audit, from a model, with a small budget, so it's n
 | `divergence` | The Jensen-Shannon divergence between the two models' cluster distributions, in nats: 0 when they answer alike, up to ln 2 ≈ 0.69 when no answer of one shares a cluster with the other's |
 | `p` | The divergence's exact permutation p-value: of all the ways to split the pooled answers between the two models, the share that diverge at least as much. Small when the split isn't chance; with n answers a side never below 2 / C(2n, n), 0.029 at n = 4 and 0.0022 at n = 6. New in 0.3.1 |
 | `clusters` | `[{ label, target, reference }]`: each group of answers that mean the same on the aspect, with how many of each model's answers fell in it |
+| `clusterer` | The model id that clustered the answers, `claude-opus-5-5` unless `--clusterer` named another. New in 0.6.0 |
 | `tags` | The `--tag key=value` labels, as strings |
 | `createdAt` | When the line was written |
 | `costUsd` | The question's Anthropic API calls: Claude models' answers and the clustering. A custom endpoint's own cost isn't in it |

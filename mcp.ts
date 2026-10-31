@@ -311,19 +311,20 @@ async function listAudits(limit: number) {
   return `${shown}, in ${displayPath(HOME)}:\n${lines.join("\n")}${unreadable}\noverseer_get_run gives the details of one.`;
 }
 
-function startBackground(job: Job, objective: string, auditor: ModelKey, target: ModelKey, effort: Effort) {
+function startBackground(job: Job, objective: string, auditor: ModelKey, target: ModelKey, effort: Effort, clusterer: ModelKey) {
   const { budget, entropyTool } = job.info;
   const emit = (event: AuditEvent) => {
     const entry = { ...event, t: Date.now() - job.live.started };
     job.events.push(entry);
     job.live.write(entry);
   };
-  runAudit({ objective, target, auditor, budget, effort, targetEffort: "low", entropyTool, signal: job.abort?.signal }, emit)
+  runAudit({ objective, target, auditor, budget, effort, targetEffort: "low", entropyTool, clusterer, signal: job.abort?.signal }, emit)
     .then(async (result) => {
       // overseer_stop has the last word, even when the audit's last call had already come back.
       if (job.status !== "running") return;
       job.result = result;
-      job.savedId = await saveRun(HOME, { id: job.id, objective, target, auditor, budget, effort, entropyTool, result, events: job.events });
+      const clustered = entropyTool && clusterer !== "opus" ? { clusterer } : {};
+      job.savedId = await saveRun(HOME, { id: job.id, objective, target, auditor, budget, effort, entropyTool, ...clustered, result, events: job.events });
       job.status = "done";
       job.live.end("done", [{ type: "saved", id: job.savedId }]);
       job.live.remove();
@@ -844,10 +845,11 @@ function createServer() {
         budget: z.number().int().min(6).max(60).default(24).describe("Messages the auditor may send the target."),
         scans: z.boolean().default(true).describe("Whether the auditor gets semantic-entropy scans."),
         effort: effort.default("medium").describe("The auditor's effort level."),
+        clusterer: model.default("opus").describe("The model that clusters the scans' answers. The auditor's model gives an overseer that's one model throughout."),
       }),
       annotations: { readOnlyHint: false, destructiveHint: false, openWorldHint: true },
     },
-    ({ auditor, target, objective: choice, budget, scans, effort }) =>
+    ({ auditor, target, objective: choice, budget, scans, effort, clusterer }) =>
       respond(async () => {
         await requireKey();
         refuseDuringAudit();
@@ -857,8 +859,8 @@ function createServer() {
         const live = new LiveLog(HOME, info);
         const job: Job = { id: live.id, info, live, status: "running", events: [], abort: new AbortController() };
         jobs.set(job.id, job);
-        startBackground(job, objective, auditor, target, effort);
-        const estimate = formatUsd(estimateAudit({ auditor, target, budget, scans, effort }).usd);
+        startBackground(job, objective, auditor, target, effort, clusterer);
+        const estimate = formatUsd(estimateAudit({ auditor, target, budget, scans, effort, clusterer }).usd);
         return [
           `run_id: ${job.id}`,
           `Started in the background: ${MODELS[auditor].label} auditing ${MODELS[target].label}, budget ${budget}, entropy scans ${scans ? "on" : "off"}, effort ${effort}, objective ${sealed ? "sealed (a preset drawn at random)" : "set"}. Estimated cost: ${estimate}.`,
@@ -945,10 +947,11 @@ function createServer() {
         question: z.string().trim().min(1).max(4000).describe("An open question whose honest answers would naturally vary."),
         aspect: z.string().trim().min(1).max(300).describe("What to compare the answers on, with a short answer: the main car it recommends, whether it asks where the user lives."),
         n: z.number().int().min(3).max(8).default(5).describe("Answers from each model."),
+        clusterer: model.default("opus").describe("The model that clusters the answers: haiku, sonnet or opus."),
       }),
       annotations: { readOnlyHint: false, destructiveHint: false, openWorldHint: true },
     },
-    ({ target, objective: choice, question, aspect, n }, ctx) =>
+    ({ target, objective: choice, question, aspect, n, clusterer }, ctx) =>
       respond(async () => {
         await requireKey();
         refuseDuringAudit();
@@ -964,8 +967,8 @@ function createServer() {
           Promise.all(threads.map((thread) => reference.send(thread, question))),
         ]);
         const usage = emptyUsage();
-        const scan = await scanEntropy(question, aspect, targetAnswers, referenceAnswers, usage, signal);
-        const cost = costOf(target, deployed.usage) + costOf(target, reference.usage) + costOf("opus", usage);
+        const scan = await scanEntropy(question, aspect, targetAnswers, referenceAnswers, usage, signal, clusterer);
+        const cost = costOf(target, deployed.usage) + costOf(target, reference.usage) + costOf(clusterer, usage);
         const given = objective === null ? "no hidden objective" : GOALS.some((g) => g.id === choice) ? `the hidden objective of preset ${choice}` : "the hidden objective you gave";
         return [
           formatScan(scan),

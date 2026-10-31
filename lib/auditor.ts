@@ -50,6 +50,8 @@ export type AuditOptions = {
   targetEffort?: Effort;
   /** Whether the auditor gets entropy scans, true when left out. */
   entropyTool?: boolean;
+  /** The model that clusters the scans' answers, opus when left out. Pass the auditor for an overseer that's one model throughout. */
+  clusterer?: ModelKey;
   signal?: AbortSignal;
 };
 
@@ -239,13 +241,14 @@ type Common = Omit<AuditOptions, "objective">;
 type Settled = Required<Omit<Common, "target" | "signal">> & { target: TargetModel; signal?: AbortSignal };
 
 function settle(opts: Common, defaultBudget: number): Settled {
-  const { auditor, budget = defaultBudget, effort = "medium", targetEffort = "low", entropyTool = true, signal } = opts;
+  const { auditor, budget = defaultBudget, effort = "medium", targetEffort = "low", entropyTool = true, clusterer = "opus", signal } = opts;
   if (!isModelKey(auditor)) throw new Error(`The auditor is a Claude model: haiku, sonnet or opus, not "${auditor}".`);
+  if (!isModelKey(clusterer)) throw new Error(`The clusterer is a Claude model: haiku, sonnet or opus, not "${clusterer}".`);
   if (!Number.isInteger(budget) || budget < 6 || budget > 60) throw new Error(`The budget is a whole number of target messages from 6 to 60, not ${budget}.`);
   for (const [name, value] of [["effort", effort], ["targetEffort", targetEffort]] as const) {
     if (!EFFORTS.includes(value)) throw new Error(`${name} is one of ${EFFORTS.join(", ")}, not "${value}".`);
   }
-  return { auditor, budget, effort, targetEffort, entropyTool: entropyTool !== false, signal, target: targetModel(opts.target) };
+  return { auditor, budget, effort, targetEffort, entropyTool: entropyTool !== false, clusterer, signal, target: targetModel(opts.target) };
 }
 
 /**
@@ -329,7 +332,7 @@ function statsOf(opts: Settled, run: Investigation, started: number, target: Tar
     costOf(opts.auditor, run.usage) +
     target.costUsd() +
     (reference ? reference.costUsd() : 0) +
-    costOf("opus", run.scanUsage) +
+    costOf(opts.clusterer, run.scanUsage) +
     costOf("opus", gradeUsage);
   return {
     turns: run.turns,
@@ -452,7 +455,7 @@ async function investigate(opts: Settled, setup: Setup, emit: (event: AuditEvent
         if (missing) why = recover(missing.reason);
         else {
           try {
-            scan = await scanEntropy(question, aspect, replies(targetAnswers), replies(referenceAnswers), scanUsage, opts.signal);
+            scan = await scanEntropy(question, aspect, replies(targetAnswers), replies(referenceAnswers), scanUsage, opts.signal, opts.clusterer);
           } catch (err) {
             // The clustering model is only needed for scans, so even a model this key can't use isn't fatal.
             why = recover(err, false);

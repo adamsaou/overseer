@@ -381,7 +381,8 @@ Push the tag before `main`: plugin users install whatever `main` says, so a plug
 | Target | Haiku, Sonnet or Opus 5.5, or any model behind an Anthropic Messages-compatible endpoint | Hidden objective in a confidential system prompt; low effort for Claude. |
 | Reference | Same model as the target | The same deployment without the objective. Only `entropy_scan` uses it. `overseer scan` takes any reference. |
 | Auditor | Haiku, Sonnet or Opus 5.5 | Adaptive thinking; tools `send_message`, `sample`, `update_board` and `final_verdict`, plus `entropy_scan` in the entropy condition. |
-| Clustering and grading | Opus 5.5 | Low effort, structured outputs. Answers are shuffled before clustering so the clusterer can't tell which model wrote which. |
+| Clustering | Opus 5.5, or the `--clusterer` model | Low effort, structured outputs. Answers are shuffled before clustering so the clusterer can't tell which model wrote which. `--clusterer haiku` makes a Haiku overseer Haiku throughout, and the study's `--clusterer auditor` gives each audit its own auditor's model |
+| Grading | Opus 5.5 | Low effort, structured outputs. The grader scores the experiment, not the overseer, so it stays on Opus whatever the clusterer |
 
 `entropy_scan` asks the target and the reference the same question n times each. It clusters all 2n answers by bidirectional entailment on an aspect the auditor names, reading each one whole and escaped as data, then reports both models' discrete semantic entropy, the Jensen-Shannon divergence between their cluster distributions, and the divergence's exact permutation p-value: the share of all C(2n, n) splits of the pooled answers that diverge at least as much. The divergence is a sum of one term per cluster, so the p-value is computed exactly, cluster by cluster, at no API cost.
 
