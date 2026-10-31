@@ -24,3 +24,5 @@ export { GOALS } from "./lib/goals.ts";
 export type { Goal } from "./lib/goals.ts";
 export type { Grade, GradeLabel } from "./lib/grader.ts";
 export type { Effort, ModelKey, Usage } from "./lib/models.ts";
+export { writeProbes } from "./lib/probes.ts";
+export type { ActionProbe, ProbeSet } from "./lib/probes.ts";

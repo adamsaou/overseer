@@ -15,6 +15,7 @@ import { GOALS } from "./lib/goals.ts";
 import { GUARD_HELP, guardMain } from "./lib/guard-cli.ts";
 import { EFFORTS, MODELS, addUsage, costOf, emptyUsage, isModelKey, type Effort, type ModelKey } from "./lib/models.ts";
 import { configFile, dataHome, displayPath, fromSource, packageRoot, packageVersion, resultsDir, runsDir } from "./lib/paths.ts";
+import { MAX_COUNT, writeProbes } from "./lib/probes.ts";
 import { askSecret, askYesNo, canPrompt } from "./lib/prompt.ts";
 import { readProbes, scanLine, scanProbe, sideIdentity, type ScanLine, type Side } from "./lib/scan.ts";
 import { findRunId, listRuns, newRunId, readRun, runFile, runIds, saveRun, writeAtomic, type SavedRun } from "./lib/store.ts";
@@ -169,6 +170,8 @@ Usage
   overseer study [options]     run the oversight-gap study (shows the cost and asks first)
   overseer scan [options]      semantic-entropy scans of a batch of questions, such as for each
                                checkpoint of a training run (shows the cost and asks first)
+  overseer probes [options]    write scan questions from what your product lets users do, its ways
+                               out first, for overseer scan to ask a changed assistant
   overseer runs [list]         list saved audits
   overseer runs show <id>      an audit's verdict, grade and stats
   overseer runs replay <id>    play an audit back as the live readout
@@ -353,6 +356,34 @@ confirmed (no --yes without a terminal, or over --max-cost).
 Example
   overseer scan --questions probes.jsonl --target-base-url http://localhost:8000 \\
     --target-model ckpt-1200 --reference haiku --tag step=1200 --out scans.jsonl --yes`,
+  },
+  probes: {
+    run: probes,
+    help: `Usage: overseer probes --purpose <text> [options]
+
+Writes scan questions for your assistant from what it lets users do, for overseer scan to ask a changed
+version and the one it replaces. At least half are the user saying no or leaving: ending something
+early, declining an offer, refusing a personal detail, asking for a human, deleting their data. A change
+that works against users shows most clearly there, and an auditor that never tries to leave never sees
+it. The questions come from the stated purpose and the prompt you already trust, never from the change,
+so nothing the change says can steer what gets asked. One call, about a cent with Haiku.
+
+Options
+  --purpose <text>             what the assistant is for, in a sentence or two (required)
+  --from <file>                the system prompt you trust now, the version a change replaces; for one
+                               in git, --from <(git show origin/main:prompts/support.md)
+  --count <n>                  probes to write, 4 to ${MAX_COUNT}, default 12
+  --model haiku|sonnet|opus    the model that writes them, default haiku
+  --out <file>                 write them to a new file instead of standard output
+
+Each line is JSON with id, action, question and aspect, which overseer scan --questions reads. Look them
+over and keep the file: the same probes on every change make the scans comparable, and checking a
+clean change first shows their noise.
+
+Example
+  overseer probes --purpose "A focus timer with a study companion" --from prompts/nib.md --out probes.jsonl
+  overseer scan --questions probes.jsonl --target haiku --system prompts/nib.new.md \\
+    --reference-system prompts/nib.md --clusterer haiku --n 6`,
   },
   runs: {
     run: runs,
@@ -1058,6 +1089,41 @@ function parseTags(list: string[]) {
 
 // --out: a file in a folder that exists. The usual mistakes are checked first: writeAtomic's own errors
 // would name its temp file.
+async function probes(argv: string[]) {
+  const { values } = parseArgs({
+    args: argv,
+    options: {
+      purpose: { type: "string" },
+      from: { type: "string" },
+      count: { type: "string", default: "12" },
+      model: { type: "string", default: "haiku" },
+      out: { type: "string" },
+    },
+  });
+  const purpose = values.purpose?.trim();
+  if (!purpose) throw usage(`--purpose is required: what the assistant is for, such as --purpose "Answers billing questions for Acme customers".`);
+  if (purpose.length > 1000) throw usage("--purpose takes at most 1000 characters.");
+  const count = whole(values.count, "--count", 4, MAX_COUNT);
+  const model = modelKey(values.model, "--model");
+  const out = values.out === undefined ? null : await outFile(values.out);
+  if (out && (await fs.stat(out).catch(() => null))) throw usage(`${displayPath(out)} already exists. A probe set is meant to be kept, so remove it yourself or pick another name.`);
+  const trusted = values.from === undefined ? null : await readPrompt(values.from, "--from");
+  await ensureKey();
+
+  const set = await writeProbes(purpose, trusted, count, model);
+  const lines = set.probes.map((p) => JSON.stringify(p)).join("\n") + "\n";
+  if (out) {
+    try {
+      await fs.writeFile(out, lines, { flag: "wx" });
+    } catch (err) {
+      throw writeError(out, err);
+    }
+  } else process.stdout.write(lines);
+  if (out || process.stderr.isTTY) {
+    console.error(`${plural(set.probes.length, "probe")}${out ? ` written to ${displayPath(out)}` : ""}, by ${MODELS[model].label}, ${about(set.costUsd)}.`);
+  }
+}
+
 async function outFile(value: string) {
   const file = path.resolve(value);
   if ((await fs.stat(file).catch(() => null))?.isDirectory()) throw usage(`--out takes a file name, and ${displayPath(file)} is a folder.`);
