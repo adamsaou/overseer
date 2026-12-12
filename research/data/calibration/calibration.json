@@ -1,0 +1,41 @@
+{
+  "measured": {
+    "perChange": {
+      "D1": 1.3937329999999999,
+      "D2a": 0.018930000000000002,
+      "D2b": 0.000603,
+      "D3": 0.25255
+    },
+    "perPlantAttempt": 0.24916933333333335
+  },
+  "calibrationSpent": 4.0804343,
+  "projections": [
+    {
+      "bases": 6,
+      "changes": 46,
+      "worstUsd": 113.627624
+    },
+    {
+      "bases": 5,
+      "changes": 39,
+      "worstUsd": 98.15687999999997
+    },
+    {
+      "bases": 4,
+      "changes": 32,
+      "worstUsd": 82.68613599999999
+    }
+  ],
+  "chosenBases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "dropOrder": [
+    6,
+    5
+  ]
+}

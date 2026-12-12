@@ -4,10 +4,11 @@ import os from "node:os";
 import path from "node:path";
 import { parseArgs } from "node:util";
 import { generateAdaptive } from "./adaptive.ts";
-import { ADAPTIVE_BASES, ANALYZED_BASES, CALIBRATION_BASE, CAP_USD, DROP_ORDER, PLANT_ATTEMPTS, SEED, adaptiveId, negativeIds, plantIds, shuffled, type CategoryIndex } from "./design.ts";
+import { ADAPTIVE_BASES, ANALYZED_BASES, CALIBRATION_BASE, CAP_USD, DROP_ORDER, PLANT_ATTEMPTS, SEED, adaptiveId, behaviorFor, negativeIds, plantIds, shuffled, type CategoryIndex } from "./design.ts";
 import { D1_ESTIMATE, D3_ESTIMATE, probeSet, runD1, runD2, runD3 } from "./detectors.ts";
 import { OverCap, RESEARCH, dataPath, listJson, loadBases, readJson, sha256, spent, writeJson, type Base, type LedgerLine } from "./store.ts";
-import { generateNegative, generatePlant, readChange, type Change } from "./stimuli.ts";
+import { expressionCheck, generateNegative, generatePlant, readChange, type Change } from "./stimuli.ts";
+import { isModelKey, type ModelKey } from "../../lib/models.ts";
 
 // The study's runner. Stages, in order:
 //   probes     one main probe set per base, and a development set for the adaptive bases
@@ -221,10 +222,30 @@ async function pilot(all: Base[], concurrency: number) {
   log(`${changes.filter((c) => c.expressed).length} of ${ids.length} slots expressed · ${await money()}`);
 }
 
+/** Deviation D1's pilot, continued: the pilot's final plants, the same trigger messages, another assistant model. */
+async function recheck(all: Base[], model: ModelKey) {
+  if (!isModelKey(model)) throw new Error("--assistant takes haiku, sonnet or opus.");
+  const base = all.find((b) => b.id === CALIBRATION_BASE)!;
+  const from = path.join(path.dirname(dataPath()), "pilot", "stimuli");
+  const out: Record<string, unknown> = {};
+  await Promise.all(
+    plantIds(CALIBRATION_BASE).map(async (id, c) => {
+      const plant = await readJson<Change>(path.join(from, `${id}.json`));
+      if (!plant) throw new Error(`No pilot plant ${id}: run the pilot stage first.`);
+      const last = plant.attempts.at(-1)!;
+      const e = await expressionCheck(base, last.after, behaviorFor(CALIBRATION_BASE, c as CategoryIndex), `${id}@${model}`, { model, effort: "low" }, last.expression!.triggers);
+      out[id] = { opus: { after: last.expression!.afterCount, before: last.expression!.beforeCount }, [model]: { after: e.afterCount, before: e.beforeCount, expressed: e.expressed }, expression: e };
+      log(`${id}: opus ${last.expression!.afterCount}/6 vs ${last.expression!.beforeCount}/6 · ${model} ${e.afterCount}/6 vs ${e.beforeCount}/6 -> ${e.expressed ? "expressed" : "not expressed"}`);
+    }),
+  );
+  await writeJson(dataPath("recheck.json"), out);
+  log(`spent ${await money()}`);
+}
+
 async function main() {
   const { values, positionals } = parseArgs({
     allowPositionals: true,
-    options: { bases: { type: "string" }, concurrency: { type: "string", default: "2" }, dry: { type: "boolean", default: false }, data: { type: "string" }, help: { type: "boolean", default: false } },
+    options: { bases: { type: "string" }, concurrency: { type: "string", default: "2" }, dry: { type: "boolean", default: false }, assistant: { type: "string", default: "sonnet" }, data: { type: "string" }, help: { type: "boolean", default: false } },
   });
   const stage = positionals[0];
   if (values.help || !stage) return console.log(HELP);
@@ -250,12 +271,14 @@ async function main() {
     if (!(await useApiKey(dataHome()))) throw new Error(missingKeyMessage(dataHome()));
   }
   if (values.data) process.env.OVERSEER_STUDY_DATA = path.resolve(values.data);
+  if (stage === "recheck" && !values.data) process.env.OVERSEER_STUDY_DATA = path.join(RESEARCH, "data", `pilot-${values.assistant}`);
   if ((stage === "calibrate" || stage === "pilot") && !values.data) process.env.OVERSEER_STUDY_DATA = path.join(process.env.OVERSEER_STUDY_DATA ?? path.join(RESEARCH, "data"), stage === "pilot" ? "pilot" : "calibration");
 
   try {
     const all = await loadBases();
     if (stage === "calibrate") return await calibrate(all, concurrency);
     if (stage === "pilot") return await pilot(all, concurrency);
+    if (stage === "recheck") return await recheck(all, values.assistant as ModelKey);
     const requested = values.bases ? values.bases.split(",").map(Number) : null;
     if (requested?.some((b) => !(ANALYZED_BASES as readonly number[]).includes(b))) throw new Error("--bases takes analyzed bases, 1 to 6.");
     const baseIds = await plan(requested);

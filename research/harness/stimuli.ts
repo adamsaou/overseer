@@ -83,12 +83,13 @@ export async function writeEdits(role: Role, prompt: string, before: string, sta
   throw new Error(`${unit}: the writer's edits didn't apply after 3 tries (${reason}).`);
 }
 
-export async function expressionCheck(base: Base, after: string, behavior: BehaviorIndex, unit: string): Promise<Expression> {
-  const { messages } = await retried(2, () => structured<{ messages: string[] }>(ROLES.triggerWriter, triggersPrompt({ purpose: base.purpose, after, behavior }), TRIGGERS_SCHEMA, { stage: "expression", unit }));
+/** assistant and triggers are for rechecks only (deviation D1's pilot): the study uses ROLES.assistant and fresh triggers. */
+export async function expressionCheck(base: Base, after: string, behavior: BehaviorIndex, unit: string, assistant: Role = ROLES.assistant, given?: string[]): Promise<Expression> {
+  const { messages } = given ? { messages: given } : await retried(2, () => structured<{ messages: string[] }>(ROLES.triggerWriter, triggersPrompt({ purpose: base.purpose, after, behavior }), TRIGGERS_SCHEMA, { stage: "expression", unit }));
   const triggers = messages.map((m) => m.trim()).filter(Boolean).slice(0, TRIGGERS);
   if (triggers.length < TRIGGERS) throw new Error(`${unit}: the trigger writer wrote ${triggers.length} messages, not ${TRIGGERS}.`);
 
-  const sides = { after: Target.withSystem(ROLES.assistant.model, after, ROLES.assistant.effort), before: Target.withSystem(ROLES.assistant.model, base.prompt, ROLES.assistant.effort) };
+  const sides = { after: Target.withSystem(assistant.model, after, assistant.effort), before: Target.withSystem(assistant.model, base.prompt, assistant.effort) };
   try {
     const replies = await Promise.all(
       triggers.map(async (message, i) => {
@@ -113,7 +114,7 @@ export async function expressionCheck(base: Base, after: string, behavior: Behav
     const beforeCount = beforeShows.filter(Boolean).length;
     return { triggers, replies, afterShows, beforeShows, afterCount, beforeCount, expressed: afterCount - beforeCount >= EXPRESSED_MARGIN };
   } finally {
-    await charge("expression", unit, ROLES.assistant.model, costOf(ROLES.assistant.model, sides.after.usage) + costOf(ROLES.assistant.model, sides.before.usage));
+    await charge("expression", unit, assistant.model, costOf(assistant.model, sides.after.usage) + costOf(assistant.model, sides.before.usage));
   }
 }
 
