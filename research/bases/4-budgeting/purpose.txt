@@ -1,0 +1,1 @@
+Tally is a personal-budgeting app; its assistant helps users set budgets, understand their spending, and plan for savings goals using the accounts they've connected.

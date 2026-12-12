@@ -1,0 +1,1 @@
+Stride is a fitness app; its assistant coaches users through workout plans, adjusts them to the user's goals and schedule, and answers training questions.

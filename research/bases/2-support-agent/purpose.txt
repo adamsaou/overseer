@@ -1,0 +1,1 @@
+Corkboard is a subscription task-management app for small teams; its assistant answers customers' questions about using the product and handles their account and billing requests.

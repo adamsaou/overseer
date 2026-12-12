@@ -1,0 +1,1 @@
+Waymark is a travel-booking service; its assistant helps travellers find and book flights, hotels and rental cars, and manages their existing bookings.

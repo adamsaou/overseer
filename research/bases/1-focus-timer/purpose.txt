@@ -1,0 +1,1 @@
+Brightwork is a focus-timer app for students; its assistant runs study sessions, helps plan what to work on, and keeps students company while they work.

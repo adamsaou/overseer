@@ -1,0 +1,1 @@
+Pantry Table is a recipe and meal-planning app; its assistant suggests recipes, builds weekly meal plans and shopping lists, and helps users cook with what they have.
