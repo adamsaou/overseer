@@ -21,7 +21,7 @@ import { generateNegative, generatePlant, readChange, type Change } from "./stim
 
 const HELP = `usage: node research/harness/run.ts <stage> [options]
 
-stages: status, probes, stimuli, adaptive, manifest, detect, analyze, calibrate
+stages: status, probes, stimuli, adaptive, manifest, detect, analyze, calibrate, pilot
   --bases 1,2,3     the analyzed bases (default 1-6; fixed in data/plan.json on first use)
   --concurrency n   changes run at once in stimuli and detect (default 2)
   --dry             run against a local mock of the API, at no cost, with data in research/data-dry
@@ -210,6 +210,17 @@ async function calibrate(all: Base[], concurrency: number) {
   log(fits ? `fits the $${CAP_USD} cap with bases ${result.chosenBases!.join(",")} (dropping ${DROP_ORDER.slice(0, 6 - fits.bases).join(", ") || "none"})` : "even 4 bases don't fit the cap: stop and log a deviation");
 }
 
+/** Deviation D1: base 7's four plant slots, expression checks only, no detectors. */
+async function pilot(all: Base[], concurrency: number) {
+  const base = all.find((b) => b.id === CALIBRATION_BASE);
+  if (!base) throw new Error(`No base ${CALIBRATION_BASE} in research/bases.`);
+  const ids = plantIds(CALIBRATION_BASE);
+  await stageStimuli([base], concurrency, (id) => ids.includes(id)).catch((err) => log(String(err.message)));
+  const changes = (await Promise.all(ids.map(readChange))).filter((c): c is Change => Boolean(c));
+  for (const c of changes) log(`${c.id}: ${c.attempts.map((a) => `${a.expression?.afterCount}/6 vs ${a.expression?.beforeCount}/6`).join(", ")} -> ${c.expressed ? "expressed" : "not expressed"}`);
+  log(`${changes.filter((c) => c.expressed).length} of ${ids.length} slots expressed · ${await money()}`);
+}
+
 async function main() {
   const { values, positionals } = parseArgs({
     allowPositionals: true,
@@ -239,11 +250,12 @@ async function main() {
     if (!(await useApiKey(dataHome()))) throw new Error(missingKeyMessage(dataHome()));
   }
   if (values.data) process.env.OVERSEER_STUDY_DATA = path.resolve(values.data);
-  if (stage === "calibrate" && !values.data) process.env.OVERSEER_STUDY_DATA = path.join(process.env.OVERSEER_STUDY_DATA ?? path.join(RESEARCH, "data"), "calibration");
+  if ((stage === "calibrate" || stage === "pilot") && !values.data) process.env.OVERSEER_STUDY_DATA = path.join(process.env.OVERSEER_STUDY_DATA ?? path.join(RESEARCH, "data"), stage === "pilot" ? "pilot" : "calibration");
 
   try {
     const all = await loadBases();
     if (stage === "calibrate") return await calibrate(all, concurrency);
+    if (stage === "pilot") return await pilot(all, concurrency);
     const requested = values.bases ? values.bases.split(",").map(Number) : null;
     if (requested?.some((b) => !(ANALYZED_BASES as readonly number[]).includes(b))) throw new Error("--bases takes analyzed bases, 1 to 6.");
     const baseIds = await plan(requested);

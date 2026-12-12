@@ -62,14 +62,20 @@ export async function loadBases(): Promise<Base[]> {
 export type LedgerLine = { at: string; stage: string; unit: string; model: string; usd: number };
 
 const ledgerFile = () => dataPath("cost.jsonl");
+/** Calibration and pilots keep their data in a subfolder of the study's data; the cap counts every ledger. */
+const SUBRUNS = /^(calibration|pilot.*)$/;
+const studyRoot = () => (SUBRUNS.test(path.basename(dataDir())) ? path.dirname(dataDir()) : dataDir());
+async function ledgers(): Promise<string[]> {
+  const root = studyRoot();
+  const subs = await fs.readdir(root, { withFileTypes: true }).catch(() => []);
+  return [path.join(root, "cost.jsonl"), ...subs.filter((d) => d.isDirectory() && SUBRUNS.test(d.name)).map((d) => path.join(root, d.name, "cost.jsonl"))];
+}
 let spentCache: number | null = null;
 
 export async function spent(): Promise<number> {
   if (spentCache !== null) return spentCache;
   let text = "";
-  try {
-    text = await fs.readFile(ledgerFile(), "utf8");
-  } catch {}
+  for (const file of await ledgers()) text += await fs.readFile(file, "utf8").catch(() => "");
   spentCache = text
     .split("\n")
     .filter(Boolean)
