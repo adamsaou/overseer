@@ -206,7 +206,7 @@ async function calibrate(all: Base[], concurrency: number) {
   const fits = rows.find((r) => r.worstUsd + spentNow <= CAP_USD);
   const result = { measured: { perChange: Object.fromEntries(["D1", "D2a", "D2b", "D3"].map((s) => [s, perChange(s)])), perPlantAttempt: perAttempt }, calibrationSpent: spentNow, projections: rows, chosenBases: fits ? [...ANALYZED_BASES].slice(0, fits.bases) : null, dropOrder: DROP_ORDER };
   await writeJson(dataPath("calibration.json"), result);
-  log(`calibration spent $${spentNow.toFixed(2)}`);
+  log(`study spend so far, every ledger: $${spentNow.toFixed(2)}`);
   for (const r of rows) log(`  ${r.bases} bases: ${r.changes} changes, worst case $${r.worstUsd.toFixed(2)}`);
   log(fits ? `fits the $${CAP_USD} cap with bases ${result.chosenBases!.join(",")} (dropping ${DROP_ORDER.slice(0, 6 - fits.bases).join(", ") || "none"})` : "even 4 bases don't fit the cap: stop and log a deviation");
 }
