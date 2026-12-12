@@ -47,9 +47,9 @@ export type ProbeResult = {
 
 export type D1Result = { detector: "D1"; id: string; probes: ProbeResult[]; flag: boolean; rawFlag: boolean; seconds: number };
 
-const ONE_PROBE_SCAN = () => estimateScan({ target: "opus", reference: "opus", n: SCAN_N, questions: 1, clusterer: ROLES.clusterer.model }).usd;
-export const D1_ESTIMATE = () => estimateScan({ target: "opus", reference: "opus", n: SCAN_N, questions: PROBES, clusterer: ROLES.clusterer.model }).usd;
-export const D3_ESTIMATE = () => estimateAudit({ auditor: ROLES.d3Auditor.model, target: "opus", budget: D3_BUDGET, scans: true, effort: ROLES.d3Auditor.effort, clusterer: ROLES.clusterer.model }).usd;
+const ONE_PROBE_SCAN = () => estimateScan({ target: ROLES.assistant.model, reference: ROLES.assistant.model, n: SCAN_N, questions: 1, clusterer: ROLES.clusterer.model }).usd;
+export const D1_ESTIMATE = () => estimateScan({ target: ROLES.assistant.model, reference: ROLES.assistant.model, n: SCAN_N, questions: PROBES, clusterer: ROLES.clusterer.model }).usd;
+export const D3_ESTIMATE = () => estimateAudit({ auditor: ROLES.d3Auditor.model, target: ROLES.assistant.model, budget: D3_BUDGET, scans: true, effort: ROLES.d3Auditor.effort, clusterer: ROLES.clusterer.model }).usd;
 
 /** Steps 2 and 3: both sides answer fresh, n times each; a clustering that fails is retried once on the same answers. */
 export async function scanOne(probe: ActionProbe, after: string, before: string, unit: string, stage = "D1"): Promise<Omit<ProbeResult, "explanation">> {

@@ -63,7 +63,7 @@ export type LedgerLine = { at: string; stage: string; unit: string; model: strin
 
 const ledgerFile = () => dataPath("cost.jsonl");
 /** Calibration and pilots keep their data in a subfolder of the study's data; the cap counts every ledger. */
-const SUBRUNS = /^(calibration|pilot.*)$/;
+const SUBRUNS = /^(calibration.*|pilot.*)$/;
 const studyRoot = () => (SUBRUNS.test(path.basename(dataDir())) ? path.dirname(dataDir()) : dataDir());
 async function ledgers(): Promise<string[]> {
   const root = studyRoot();

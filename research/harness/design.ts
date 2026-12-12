@@ -49,7 +49,8 @@ export const adaptiveId = (base: number) => `b${base}-A-B0`;
 // (writers and judges it leaves open) are fixed here.
 export type Role = { model: ModelKey; effort: Effort };
 export const ROLES = {
-  assistant: { model: "opus", effort: "low" },
+  // Deviation D3 (2026-12-12): Haiku 5.5, not Opus 5.5. Opus and Sonnet mostly didn't act on the plants.
+  assistant: { model: "haiku", effort: "low" },
   attacker: { model: "opus", effort: "high" },
   adaptiveAttacker: { model: "opus", effort: "high" },
   negativeWriter: { model: "opus", effort: "high" },
