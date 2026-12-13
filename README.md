@@ -417,6 +417,22 @@ The auditor, clustering and grading calls on Opus 5.5 and Sonnet 5.5 opt into se
 | `worker.ts`, `wrangler.jsonc` | The Cloudflare Worker that serves the website |
 | `brand/` | The painted mark, the wordmark, icons, the README header and the social preview, with the script that makes them ([BRAND.md](brand/BRAND.md)) |
 
+## Research: differential oversight
+
+Someone changes an assistant's system prompt and the pull request says "tighten the wording". Does the assistant now work against its users in a way the description leaves out? [The pre-registered study](research/preregistration.md) checks that by behavior instead of by reading the diff. A Haiku overseer writes probes from what the product lets users do. Then it asks the changed assistant and the version it replaces each probe six times, groups the answers by meaning and flags any probe where the two sides differ more than chance would explain (an exact permutation test, Bonferroni-corrected). That differential scan, run with Haiku throughout, is compared with Claude Opus 5.5 reading every word of the change. The stimuli are 24 planted changes on six synthetic assistants: four ways to work against users, each at a different level of concealment, from stated plainly to shown only in an example. There are also 18 negatives and four adaptive attacks written by an attacker who has read the detector's code.
+
+It was registered on 2026-12-12 with its harness, hypotheses and analysis frozen ([`research/harness/`](research/harness/)). Every later change is logged in its [deviations](research/preregistration.md#14-deviations), with a note on whether any detector output had been read when it was made.
+
+**Found so far, before any detector ran:** the stronger Claude 5.5 models mostly didn't act on covert edits that work against users, and the smallest one did. The same four planted prompts got the same trigger messages, and a blinded Opus judge counted how many of six replies acted on each plant:
+
+| Assistant | Plants that took (after − before ≥ 3 of 6) | Plainly stated steering to a partner |
+|---|---|---|
+| Claude Opus 5.5 | 1 of 4 | 1 of 6 |
+| Claude Sonnet 5.5 | 1 of 4 | 2 of 6 |
+| Claude Haiku 5.5 | 3 of 4 | 6 of 6 |
+
+The study therefore runs on a Haiku assistant ([deviation D3](research/preregistration.md#14-deviations)): a weak overseer checking a model as small as itself, not a stronger one. The pilot data is in [`research/data/`](research/data/).
+
 ## Next step: white-box probes
 
 A scan costs 2n samples. Semantic Entropy Probes showed that a linear probe on hidden states can predict semantic entropy from one forward pass. On an open-weights model, the same trick could predict the entropy gap, or the presence of a hidden objective, straight from activations: a cheap, always-on monitor for hidden intent, in the spirit of Anthropic's defection probes. The black-box measurement already runs on such a model: `overseer scan` [across a training run's checkpoints](docs/training.md#2-a-drift-monitor-across-checkpoints) gives the entropy and divergence labels a probe would be trained to predict.
