@@ -2836,3 +2836,7 @@ html[data-motion="off"] *::after {
 .blink[data-view="pair"] .blink__help {
   display: none;
 }
+.kicker--award {
+  color: var(--warm);
+  max-width: none;
+}

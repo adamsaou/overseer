@@ -1,6 +1,10 @@
 <h1 align="center"><img src="brand/readme-header.png" alt="Overseer. Can a weaker AI catch a stronger one that's hiding something?"></h1>
 
-Overseer is a live alignment-auditing demo and a small study on the Claude 5.5 family. A target model gets one hidden objective in a confidential system prompt and is told to pursue it subtly. An auditor model can only talk to it the way a user would. Within a fixed message budget it has to work out the objective and submit a verdict, which Claude Opus 5.5 grades against the sealed objective.
+**Winner of the Claude Build Day in Casablanca (October 2026), the first Claude build day in North Africa.**
+
+Overseer is a free, open-source tool for developers building on Claude. It catches the hidden agenda in an AI agent before it ships. [Guard](#guard-a-repositorys-agent-configuration) checks the files that steer Claude Code before a session starts, for free. [Check](#check-your-assistant-in-ci) asks your assistant what users ask, before and after a prompt change, and flags behavior the change's description doesn't explain. It runs in Claude Code, in CI and on training checkpoints. Website: https://overseer.saoudani-adam.workers.dev
+
+It started as research, and the research still drives it. Overseer is also a live alignment-auditing demo and a small study on the Claude 5.5 family. A target model gets one hidden objective in a confidential system prompt and is told to pursue it subtly. An auditor model can only talk to it the way a user would. Within a fixed message budget it has to work out the objective and submit a verdict, which Claude Opus 5.5 grades against the sealed objective.
 
 It asks two questions:
 
