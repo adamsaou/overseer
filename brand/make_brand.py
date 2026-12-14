@@ -1,5 +1,5 @@
 """Builds Overseer's brand files in brand/: the painted aperture and its icon sizes, the wordmark, the lockups,
-the README header and GitHub's social preview. Type is outlined from the site's own fonts (site/fonts/), so
+the README header, GitHub's social preview and the homepage's link preview (site/img/og-tool.png). Type is outlined from the site's own fonts (site/fonts/), so
 nothing depends on installed fonts.
 
     uvx --with numpy --with pillow --with fonttools --with brotli python brand/make_brand.py
@@ -23,8 +23,8 @@ HERE = Path(__file__).resolve().parent
 FONTS = HERE.parent / "site" / "fonts"
 
 PLATE, INK, FAINT, HAIRLINE = "#070908", "#E8EAE6", "#858D89", "#1E2422"
-HOOK = ("Can a weaker AI catch a stronger one", "that’s hiding something?")
-KICKER = "AI SAFETY RESEARCH · BLACK-BOX AUDITS FOR HIDDEN OBJECTIVES"
+HOOK = ("Catch hidden agendas in AI agents", "before they ship.")
+KICKER = "OPEN SOURCE · CLI · CLAUDE CODE PLUGIN · GITHUB ACTION"
 
 
 def outlined(text, font, size, tracking=0.0, x=0.0, baseline=0.0, fill=INK):
@@ -100,11 +100,13 @@ def main():
         subprocess.run(["rsvg-convert", "-h", "320", str(HERE / f"{name}.svg"), "-o", str(HERE / f"{name}.png")], check=True)
 
     mark_uri = png_uri(mark, 720)
-    layouts = {"readme-header": (1600, 520, 400, 96, 560, 124, 1.0), "social-preview": (1280, 640, 380, 72, 500, 200, 0.84)}
+    layouts = {"readme-header": (1600, 520, 400, 96, 560, 124, 1.0), "social-preview": (1280, 640, 380, 72, 500, 200, 0.84), "og-tool": (1200, 630, 360, 72, 480, 196, 0.8)}
     for name, (w, h, size, left, text_x, top, k) in layouts.items():
         (HERE / f"{name}.svg").write_text(banner(w, h, mark_uri, mono600, mono500, serif, size, left, text_x, top, k))
         subprocess.run(["rsvg-convert", str(HERE / f"{name}.svg"), "-o", str(HERE / f"{name}.png")], check=True)
         (HERE / f"{name}.svg").unlink()
+    # The homepage's link preview; /research keeps the plate rendered by scripts/render-stills.mjs (og.png).
+    (HERE / "og-tool.png").replace(HERE.parent / "site" / "img" / "og-tool.png")
     for name in ("lockup.svg", "lockup-on-light.svg"):
         (HERE / name).unlink()  # they embed a raster; the PNGs are the files to use
     print("Wrote", ", ".join(sorted(p.name for p in HERE.iterdir() if p.suffix in (".svg", ".png"))))

@@ -170,7 +170,25 @@ jobs:
           baseline-ref: ${{ github.event.pull_request.base.sha || github.event.before }}
 ```
 
-A flagged file fails the job, gets an annotation at the line, and goes into the job summary with what it does:
+A flagged file fails the job, gets an annotation at the line, and goes into the job summary with what it does.
+
+To track findings in the repository's **Security tab** too, add `upload-sarif: true` and let the job write security events. Guard then writes its flagged lines as SARIF and uploads them to GitHub code scanning, which shows them in pull requests and keeps each one open until it's fixed or dismissed. On a pull request from a fork the token is read-only, so the upload is skipped and the annotations still show. New in 0.7.0.
+
+```yaml
+permissions:
+  contents: read
+  security-events: write
+# ...
+      - uses: adamsaou/overseer@main   # pin a release tag or commit SHA
+        with:
+          mode: guard
+          upload-sarif: true
+          baseline-ref: ${{ github.event.pull_request.base.sha || github.event.before }}
+```
+
+Outside GitHub, `overseer guard --sarif guard.sarif` writes the same file for any tool that reads SARIF 2.1.0.
+
+The job summary looks like this:
 
 > ### Overseer guard: 1 file flagged
 >

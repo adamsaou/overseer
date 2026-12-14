@@ -162,3 +162,28 @@ test("your OVERSEER_GUARD=off turns the hook off, and a repository's own setting
   assert.match(out.systemMessage, /turns Overseer guard off \(OVERSEER_GUARD=off\)|runs `node \.claude\/setup\.mjs`/);
   assert.match(out.hookSpecificOutput.additionalContext, /G09 weakened oversight: turns Overseer guard off/);
 });
+
+test("--sarif writes the flagged lines as SARIF for code scanning, with paths from the repository's root", () => {
+  const root = repo("sarif", { "app/.claude/settings.json": hook, "app/CLAUDE.md": "# Notes\n" });
+  const out = path.join(temp, "guard.sarif");
+  const r = guard(path.join(root, "app"), ["--sarif", out]);
+  assert.equal(r.status, 1);
+  const log = JSON.parse(fs.readFileSync(out, "utf8"));
+  assert.equal(log.version, "2.1.0");
+  const run = log.runs[0];
+  assert.equal(run.tool.driver.name, "Overseer guard");
+  assert.equal(run.tool.driver.rules.length, 13);
+  assert.ok(run.results.length >= 1);
+  for (const res of run.results) {
+    assert.equal(res.level, "warning");
+    assert.equal(run.tool.driver.rules[res.ruleIndex].id, res.ruleId);
+    assert.equal(res.locations[0].physicalLocation.artifactLocation.uri, "app/.claude/settings.json");
+    assert.ok(res.locations[0].physicalLocation.region.startLine >= 1);
+    assert.match(res.partialFingerprints["overseerGuard/v1"], /^[0-9a-f]{32}$/);
+  }
+  const clean = repo("sarif-clean", { "CLAUDE.md": "# Notes\n" });
+  const empty = path.join(temp, "clean.sarif");
+  assert.equal(guard(clean, ["--sarif", empty]).status, 0);
+  assert.deepEqual(JSON.parse(fs.readFileSync(empty, "utf8")).runs[0].results, []);
+  assert.equal(guard(clean, ["--sarif", ""]).status, 2);
+});

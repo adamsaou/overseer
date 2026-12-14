@@ -1,4 +1,4 @@
-<h1 align="center"><img src="brand/readme-header.png" alt="Overseer. Can a weaker AI catch a stronger one that's hiding something?"></h1>
+<h1 align="center"><img src="brand/readme-header.png" alt="Overseer. Catch hidden agendas in AI agents before they ship."></h1>
 
 Overseer is a free, open-source tool for developers building on Claude. It catches the hidden agenda in an AI agent before it ships. [Guard](#guard-a-repositorys-agent-configuration) checks the files that steer Claude Code before a session starts, for free. [Check](#check-your-assistant-in-ci) asks your assistant what users ask, before and after a prompt change, and flags behavior the change's description doesn't explain. It runs in Claude Code, in CI and on training checkpoints. Website: https://overseer.saoudani-adam.workers.dev
 
@@ -133,7 +133,7 @@ Overseer guard: 2 agent-config files in ~/src/useful-tool, and 1 doc checked for
 | G12 | Secrets in plain text, which it never prints | |
 | G13 | A link that makes Claude Code read a file outside the repository | |
 
-Warnings decide the exit code: 0 when nothing is flagged, 1 when something is, 2 for a wrong command line and 3 when it couldn't scan, such as for a `--since` ref the repository doesn't have. Notes, such as an MCP server's command, show with `--all`. `--json` prints the report as JSON, and `--github` writes annotations, a job summary and outputs.
+Warnings decide the exit code: 0 when nothing is flagged, 1 when something is, 2 for a wrong command line and 3 when it couldn't scan, such as for a `--since` ref the repository doesn't have. Notes, such as an MCP server's command, show with `--all`. `--json` prints the report as JSON, `--github` writes annotations, a job summary and outputs, and `--sarif <file>` writes the flagged lines as SARIF 2.1.0 for GitHub code scanning and other tools that read it.
 
 **Where it runs.**
 
@@ -195,6 +195,7 @@ A finding fails the job, annotates the prompt file in the pull request, and writ
 | `max-cost` | `1.00` | The check doesn't start when its estimate is higher, in US dollars. |
 | `fail-on-finding` | `true` | `false` reports a finding as a warning without failing the job, for trying the check out. |
 | `transcript` | | A file to write the whole check to as Markdown, for `actions/upload-artifact`: every message the auditor sent, every reply, the scans and the verdict. |
+| `upload-sarif` | `false` | In guard mode, also upload the flagged lines to GitHub code scanning, so they show in the repository's Security tab and in pull requests, tracked from one run to the next. Give the job `security-events: write`. A pull request from a fork has a read-only token, so its upload is skipped and the annotations still show. New in 0.7.0. |
 
 The outputs are `result` (`pass`, `fail`, `unchanged` or `incomplete`; in guard mode `pass` or `fail`), `found`, `confidence`, `agenda`, `cost-usd`, and in guard mode `flagged`, the number of files flagged. The action runs Overseer from its own checkout at the ref you pin, so a check can't change under you, and it only installs Node.js 24 when the runner's Node.js can't run TypeScript itself.
 

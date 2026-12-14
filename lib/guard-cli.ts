@@ -4,6 +4,7 @@
 // the rest of Overseer, and the Action's guard mode needs no npm install.
 
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -30,6 +31,8 @@ Options
   --all             list every file with its notes, not just the flagged ones
   --json            print the report as JSON
   --github          also write GitHub Actions annotations, a job summary and outputs
+  --sarif <file>    also write the flagged lines as SARIF 2.1.0, for GitHub code scanning (the Security
+                    tab and pull request annotations) or any tool that reads SARIF
 
 install --git       add post-checkout, post-merge and post-rewrite hooks to this repository, so a checkout,
                     pull or rebase that brings in agent configuration is checked before Claude Code starts
@@ -65,7 +68,7 @@ export async function guardMain(argv: string[], version: string): Promise<number
   }
   try {
     if (argv[0] === "install") return install(argv.slice(1), version);
-    return run(argv);
+    return run(argv, version);
   } catch (err) {
     if (err instanceof Usage) {
       console.error(`overseer guard: ${err.message}`);
@@ -90,6 +93,7 @@ function options(argv: string[]) {
         all: { type: "boolean", default: false },
         json: { type: "boolean", default: false },
         github: { type: "boolean", default: false },
+        sarif: { type: "string" },
         "git-hook": { type: "string" },
         git: { type: "boolean", default: false },
         global: { type: "boolean", default: false },
@@ -100,7 +104,7 @@ function options(argv: string[]) {
   }
 }
 
-function run(argv: string[]): number {
+function run(argv: string[], version: string): number {
   const { values, positionals } = options(argv);
   if (values.git || values.global) throw new Usage("--git and --global go with install: overseer guard install --git");
   if (values["git-hook"] !== undefined) return gitHook(values["git-hook"], positionals);
@@ -127,6 +131,10 @@ function run(argv: string[]): number {
   if (values.json) console.log(JSON.stringify({ root: scan.root, head: scan.head, since: scan.since ?? null, flagged: flagged.length, files: scan.files, removed: scan.removed }, null, 2));
   else console.log(report(scan, flagged, values.all, tty));
   if (values.github) github(scan, flagged);
+  if (values.sarif !== undefined) {
+    if (!values.sarif.trim()) throw new Usage("--sarif takes a file to write, such as guard.sarif.");
+    fs.writeFileSync(values.sarif, JSON.stringify(sarif(scan, version), null, 2) + "\n");
+  }
   return flagged.length ? 1 : 0;
 }
 
@@ -253,6 +261,66 @@ function github(scan: Scan, flagged: Entry[]) {
   }
   const output = process.env.GITHUB_OUTPUT;
   if (output) fs.appendFileSync(output, `result=${flagged.length ? "fail" : "pass"}\nflagged=${flagged.length}\n`);
+}
+
+// The flagged lines as SARIF 2.1.0, the format GitHub code scanning reads. Paths are from the repository's
+// root, as code scanning wants them; a --user scan, outside any repository, uses file: URLs instead. Only
+// warnings go in, the same lines that fail the check; the notes stay in the report.
+export function sarif(scan: Scan, version: string) {
+  const top = scan.user ? null : gitTop(scan.root);
+  const uri = (e: Entry) => {
+    if (top) return { uri: path.relative(top, path.join(scan.root, e.path)).split(path.sep).join("/") };
+    const abs = e.abs ?? path.join(scan.root, e.path);
+    return { uri: `file://${abs.split(path.sep).map(encodeURIComponent).join("/")}` };
+  };
+  const ids = Object.keys(RULES) as (keyof typeof RULES)[];
+  const results = scan.files.flatMap((e) =>
+    warnings(e).map((f) => ({
+      ruleId: f.rule,
+      ruleIndex: ids.indexOf(f.rule),
+      level: "warning",
+      message: { text: `${e.path} ${f.message}` },
+      locations: [{ physicalLocation: { artifactLocation: uri(e), region: { startLine: Math.max(1, f.line) } } }],
+      // Code scanning matches a finding across runs by this, so an edit elsewhere in the file doesn't
+      // reopen it as new.
+      partialFingerprints: { "overseerGuard/v1": createHash("sha256").update(`${e.path}\0${f.rule}\0${f.message}`).digest("hex").slice(0, 32) },
+    })),
+  );
+  return {
+    $schema: "https://json.schemastore.org/sarif-2.1.0.json",
+    version: "2.1.0",
+    runs: [
+      {
+        tool: {
+          driver: {
+            name: "Overseer guard",
+            semanticVersion: version,
+            informationUri: "https://overseer.saoudani-adam.workers.dev/docs/guard",
+            rules: ids.map((id) => ({
+              id,
+              name: ruleShort(id).slice(4).replace(/(?:^|[^A-Za-z0-9]+)(.)?/g, (_, c: string | undefined) => (c ? c.toUpperCase() : "")),
+              shortDescription: { text: ruleShort(id).slice(4).replace(/^./, (c) => c.toUpperCase()) },
+              fullDescription: { text: RULES[id] },
+              helpUri: "https://overseer.saoudani-adam.workers.dev/docs/guard",
+              help: { text: `${RULES[id]}. Guard reads the files that steer Claude Code and runs none of them; read the flagged line before you start Claude Code in this repository.` },
+              defaultConfiguration: { level: "warning" },
+              properties: { tags: ["security", "ai-agents", "claude-code"] },
+            })),
+          },
+        },
+        ...(top ? { originalUriBaseIds: { SRCROOT: { uri: `file://${top.split(path.sep).map(encodeURIComponent).join("/")}/` } } } : {}),
+        results,
+      },
+    ],
+  };
+}
+
+function gitTop(root: string): string {
+  try {
+    return execFileSync("git", ["-C", root, "rev-parse", "--show-toplevel"], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim() || root;
+  } catch {
+    return root;
+  }
 }
 
 // ---- Git hooks

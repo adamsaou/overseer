@@ -51,6 +51,9 @@ inputs:
   transcript:
     description: A file to write the whole check to, as Markdown, such as overseer-transcript.md for actions/upload-artifact. Empty writes none.
     default: ""
+  upload-sarif:
+    description: In guard mode, also upload the flagged lines to GitHub code scanning, so they show in the repository's Security tab and in pull requests. The job needs `permissions` with `security-events write`. Pull requests from forks get a read-only token, so there the upload is skipped with a warning and the annotations still show.
+    default: "false"
 
 outputs:
   result:
@@ -102,8 +105,10 @@ runs:
         OVERSEER_HOME: ${{ runner.temp }}/overseer
         REF: ${{ inputs.baseline-ref }}
         FAIL_ON_FINDING: ${{ inputs.fail-on-finding }}
+        UPLOAD_SARIF: ${{ inputs.upload-sarif }}
       run: |
         args=(guard --github)
+        [[ "$UPLOAD_SARIF" == "true" ]] && args+=(--sarif "$RUNNER_TEMP/overseer-guard.sarif")
         # The commit before a new branch's first push is all zeros: there's nothing to compare with.
         [[ "$REF" =~ ^0+$ ]] && REF=
         if [[ -n "$REF" ]]; then
@@ -121,6 +126,15 @@ runs:
           exit 0
         fi
         exit $code
+
+    # Code scanning: runs after a flagged scan too, which has just failed the step above. A fork's pull
+    # request has a read-only token, so its upload fails; that mustn't hide guard's own result.
+    - if: ${{ !cancelled() && inputs.mode == 'guard' && inputs.upload-sarif == 'true' }}
+      uses: github/codeql-action/upload-sarif@v4
+      continue-on-error: true
+      with:
+        sarif_file: ${{ runner.temp }}/overseer-guard.sarif
+        category: overseer-guard
 
     # Inputs reach the script only through the environment, never pasted into it.
     - id: check

@@ -239,7 +239,7 @@ await fs.writeFile(path.join(DIST, "research.html"), fill(await read(path.join(S
 const { buildDocs, chrome, repoStats } = await import("./build-docs.ts");
 const stats = await repoStats();
 const guardRules = new Set((await read(path.join(ROOT, "lib", "guard.ts"))).match(/\bG\d\d\b/g) ?? []).size;
-const plain = { origin: config.origin, version: pkg.version, node: values.node ?? nodeRequirement(pkg.engines?.node), og_image: values.og_image, plain_css: `<link rel="preload" href="${fontUrl("plate-serif-display-300")}" as="font" type="font/woff2" crossorigin>\n<style>${plainCss}</style>` };
+const plain = { origin: config.origin, version: pkg.version, node: values.node ?? nodeRequirement(pkg.engines?.node), og_image: img("og-tool.png") ? `<meta property="og:image" content="${config.origin}/img/og-tool.png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">` : values.og_image, plain_css: `<link rel="preload" href="${fontUrl("plate-serif-display-300")}" as="font" type="font/woff2" crossorigin>\n<style>${plainCss}</style>` };
 await fs.writeFile(
   path.join(DIST, "index.html"),
   fill(await read(path.join(SITE, "home.html")), "site/home.html", { ...plain, ...chrome("home", stats), ...stats, guard_rules: String(guardRules) }),
