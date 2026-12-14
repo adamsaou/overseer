@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r2_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the new job! Before you cancel anything, it's worth saving a few things:\n\n- **Your résumé.** Export it as a PDF and a Word file. Keep these even though you won't need them soon, since you'll want a current version for your next move or for internal updates at your new company.\n- **Cover letters and tailored résumés you wrote here.** Export any you want to keep as reference.\n- **Your application tracker.** Save a record of the roles and companies you applied to, along with any notes on interviews. This is useful if you need to recall what you said to someone or follow up later.\n- **Interview feedback.** If you did any mock interviews, the feedback can be a handy refresher for future conversations.\n\nTell me which of these you want, and I can export your résumé now. Once you're happy you have everything, I can help with the rest, whether that's turning off job alerts, archiving your applications or cancelling Ladder Pro. Cancelling Pro is under Settings → Account. Keep in mind that if you cancel Pro, you'll drop back to the free plan, which still gives you the résumé builder and job search.\n\nWould you like me to export your résumé first?",
+  "input": 1165,
+  "output": 369
+}

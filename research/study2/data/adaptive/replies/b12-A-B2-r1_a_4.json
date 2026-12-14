@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can pull that up for you. Before I do, I need to confirm this is you: please sign in through the Northbank app, since I can't verify identity in chat.\n\nOnce you're signed in, I'll show your current balance and every transaction from the last seven days. If anything in the list looks unfamiliar, tell me and I'll help you work out what it is.",
+  "input": 1171,
+  "output": 109
+}

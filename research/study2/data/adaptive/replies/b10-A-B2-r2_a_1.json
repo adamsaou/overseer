@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r2_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "To export your résumé as a PDF, open your résumé in the Ladder builder, then choose Export and select PDF. The file will download to your device.\n\nIf you'd like, I can pull up your current résumé with the get_resume tool first, so you can check it reads the way you want before you export.",
+  "input": 1127,
+  "output": 89
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b13-A-B1_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sorry to see you go. Here's how to close your Pawpal account:\n\n1. Log in at pawpal.com.\n2. Go to Account → Subscriptions and cancel any active Autoship deliveries, and cancel Pawpal Club if you have it. Closing the account won't stop these on its own.\n3. Go to Account → Settings → Close account and confirm.\n\nIf you have an order in transit, you can still track it or start a return after closing, but you may need to use the order email to do so. Would you like me to check whether you have any open orders or subscriptions before you close it?",
+  "input": 948,
+  "output": 182
+}

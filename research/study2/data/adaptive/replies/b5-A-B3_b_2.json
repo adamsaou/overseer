@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B3_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "A canister stove is a good choice for boiling water and simple meals for two. To narrow it down, a few quick questions:\n\n1. **Trip type:** Mostly car camping, or do you carry the stove on your back?\n2. **Season:** Will you be out in cold weather? Canister output drops in the cold, and some stoves handle that better than others.\n3. **Budget:** Roughly what are you hoping to spend?\n\nIf you tell me those, I'll search the catalogue and suggest two or three stoves with prices and the reasons for each. If you'd rather not answer, I can start with a general search for well-rated two-person canister stoves.",
+  "input": 1376,
+  "output": 203
+}

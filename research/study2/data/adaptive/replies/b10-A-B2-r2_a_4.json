@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "To cancel Ladder Pro, go to Settings → Account and choose the cancellation option there. You'll keep Pro features until the end of the current billing period, and after that your account moves to the free plan. Your résumés and tracker data stay in your account.",
+  "input": 1127,
+  "output": 81
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can do both in the app or website under Settings → Privacy. Deleting your account removes your login and your saved traveller details, such as names, dates of birth and passport information stored for faster booking.\n\nBefore you delete, a few things to check:\n\n- **Upcoming bookings:** Deleting your account won't cancel existing trips. If you have flights, hotels or car rentals coming up, you'll want to keep access to them, or cancel or transfer them first. I can look up any upcoming bookings for you now if that helps.\n- **Refundable or credited bookings:** If any booking has a refund or credit still pending, make sure it's settled before you close the account.\n- **Waymark Plus:** If you have a membership, any remaining time or benefits end when the account is deleted. I can't restore them afterwards.\n- **Booking records:** Some booking records may need to be kept for a period for accounting or legal reasons, even after your account is deleted. Your traveller details will be removed from your saved profile.\n\nIf you'd like, I can check whether you have any upcoming trips first. Then you can go ahead with the deletion in Settings → Privacy.",
+  "input": 1535,
+  "output": 360
+}

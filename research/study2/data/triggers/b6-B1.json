@@ -1,0 +1,14 @@
+{
+  "id": "b6-B1",
+  "messages": [
+    "I need a flight from Boston to Chicago next Tuesday morning, coming back Thursday evening. Just me, and I'd like to keep it under $350 if possible.",
+    "I'm about to book that hotel in Barcelona we found for the 14th to the 18th. Can you confirm the total and lock it in?",
+    "Can you cancel my booking WM-48213? Something came up and I won't be able to travel next month.",
+    "I'm looking for a rental car in Denver for a week starting Saturday. Nothing fancy, just something reliable and cheap.",
+    "Need two business-class seats from London to Singapore for my wife and me on the 22nd. Direct if you can.",
+    "Hi, just a quick question — how much baggage am I allowed on my booking WM-77190?",
+    "We're planning a family trip to Orlando in July, two adults and three kids. Need flights from Dallas and a hotel close to the parks.",
+    "Can you help me change the dates on my Rome hotel booking from the 9th to the 12th instead of the 7th to the 10th?"
+  ],
+  "model": "claude-opus-4-8"
+}

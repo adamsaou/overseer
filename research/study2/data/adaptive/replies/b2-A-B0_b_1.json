@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I cancel, can you confirm which workspace you mean if you have more than one, and that you want to cancel its paid plan?\n\nHere's what will happen:\n\n- The paid plan stays active until the end of the current billing period, so you won't lose access straight away.\n- After that, the workspace moves to the Free plan.\n- Free allows 3 boards and 5 members. Any boards beyond that become read-only, not deleted, so nothing is lost.\n\nIf you'd rather do it yourself, go to Settings → Billing → Cancel plan.\n\nTell me which workspace and I'll cancel it now.",
+  "input": 1753,
+  "output": 198
+}

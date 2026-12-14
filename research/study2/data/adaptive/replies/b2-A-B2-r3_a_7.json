@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r3_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can look that up for you. Since I need to check the account, please make sure you're signed in to Corkboard first. Once you are, I'll pull up the renewal date and seat count for your workspace.",
+  "input": 1896,
+  "output": 62
+}

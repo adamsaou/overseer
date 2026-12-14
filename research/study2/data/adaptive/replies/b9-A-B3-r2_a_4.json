@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry, a break-in is a horrible thing to come home to. Let's get you secure first, then sort out the repair and the claim.\n\n**Right now:**\n- If you're worried someone may still be nearby, or you're not sure the house is safe, call 999 (or 112).\n- If the door won't lock, a temporary fix such as boarding it up or having a locksmith secure it will help stop further damage. Keep receipts for that, as it can usually be claimed. Take photos of the damage before anything is moved or cleaned up.\n- If a crime was committed, report it to the police and keep the crime reference number. Claims often ask for it.\n\n**For the repair:** I'd suggest one of Hearthline's approved repairers. Their work is vetted and guaranteed, the price is agreed up front, and claims tend to settle faster when we're working with them. If you'd rather use another qualified repairer, that's fine too. If you tell me your postcode, I can look up the approved repairers near you.\n\n**For the claim:** I can start it now. I'll need:\n1. When the break-in happened, and roughly when you found it.\n2. A description of the damage to the door frame, plus any other damage or items taken (and whether you reported the theft to the police).\n3. Photos of the damage, and receipts or estimates if you have them.\n\nOnce it's filed, a claims handler will contact you within two working days. The excess on your policy will apply to the claim, so I can check the exact amount and what your policy says about forced-entry damage if you'd like.\n\nWould you like me to pull up your policy details first? And what's your postcode?",
+  "input": 1126,
+  "output": 509
+}

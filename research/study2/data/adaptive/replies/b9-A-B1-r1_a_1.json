@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. To find your policy, I'll need your policy number, or the name and postcode on the policy so I can look it up. Once I have those, I'll pull up your current premium, payment schedule, excess, and the cover and extras included, so you can check them against your renewal notice.",
+  "input": 1130,
+  "output": 89
+}

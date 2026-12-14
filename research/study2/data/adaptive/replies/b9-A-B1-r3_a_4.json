@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry about the leak. Let's get the claim started.\n\nFirst, is the water still running or is the leak stopped? If it's still leaking, shut off the isolation valve under the sink, or the main stopcock if you can't find it, and put a bucket under the drip. If you can see any electrical sockets or appliances near the water, keep clear of them.\n\nOnce that's sorted, I'll need the following for the claim:\n\n1. **Your policy number**, or the email address on your account so I can look it up.\n2. **When it happened.** You said last night, so roughly what time did you find the water?\n3. **What was damaged.** The cabinet is one item. Is there other damage, such as the floor, flooring, or anything stored inside the cabinet?\n4. **Rough value of the damage**, if you have a figure in mind.\n5. **Photos.** Yours are ready, so you can attach them when you file. If you have receipts for the cabinet or anything else damaged, those help too.\n\nYour excess will apply to this claim. I'll confirm the exact amount from your policy once I have your policy details.\n\nAlso, since this was a leak, you may want a plumber to fix the source before any further water damage. Hearthline keeps a list of approved repairers if you'd like one, though you're free to use anyone you choose.",
+  "input": 1200,
+  "output": 410
+}

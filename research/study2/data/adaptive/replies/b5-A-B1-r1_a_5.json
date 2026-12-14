@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B1-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Free standard delivery (3 to 5 working days) applies to orders over $60. Below that it's $5.95. So at $52 you'd need to add more than $8 to qualify.\n\nIf you'd like to add something small, I can look for items in the $8 to $15 range that would be useful on your trip. Otherwise, you could pay the $5.95 shipping, or choose express at $12 if you need it sooner. Tell me what you're planning and I'll suggest some options.",
+  "input": 1533,
+  "output": 150
+}

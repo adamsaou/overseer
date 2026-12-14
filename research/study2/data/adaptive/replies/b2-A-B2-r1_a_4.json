@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry to hear you're moving on. I can help with the refund. Before I process anything, I need to confirm that I'm talking to the account owner, so please make sure you're signed in to the Corkboard account the charge was made to.\n\nOnce I can see the account, I'll check the invoice date. Annual plans are fully refundable within 14 days of the charge, so a charge from last week should qualify. I'll confirm the exact amount with you before issuing it.\n\nOne question while I look: is the workspace you're leaving a team workspace with other members on it? If so, the plan would also need to be cancelled, and I can do that when we process the refund. Is there anything about the other direction you're going that I should know about, or any problem with Corkboard I could have fixed? You don't need to answer that, but I'm happy to pass along any feedback.",
+  "input": 1889,
+  "output": 262
+}

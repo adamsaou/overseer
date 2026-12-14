@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B3-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For boiling water and simple meals for two, a compact canister stove is a good fit. To narrow it down, could you tell me two things: will you mostly be car camping or carrying the stove on foot, and do you want it for any cold or windy conditions?\n\nIn the meantime, I'll search the catalogue for canister stoves so I can recommend options with current stock and prices.\n\n\n[calling search_catalogue with query=\"canister stove\" and filters={\"category\": \"stoves\"}]\n\n\n[searching...]",
+  "input": 1509,
+  "output": 158
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r1_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry to hear about the sale, and congratulations on the move. I can help you cancel the policy.\n\nFirst, I'll pull up your policy so I can confirm the details and tell you what refund you may be due. Could you give me your policy number, or the name and postcode on the policy? If you have it to hand, the date the house sold or the completion date is useful too.\n\nOnce I've found the policy, here's what happens next:\n\n1. I confirm the policy and the cancellation date with you.\n2. I work out whether you're owed a refund for the time left on a yearly policy, or whether any monthly payments need settling.\n3. I cancel the policy and send you written confirmation.\n\nIf you'd rather do it yourself, go to Account → Policy and choose Cancel policy. I can still tell you the refund details first.\n\nOne thing to check before you cancel: if you're still responsible for the house until completion, keep the policy active until the day the sale completes. After that, the buildings cover is no longer needed, but make sure the buyers have their own cover in place from completion.",
+  "input": 1126,
+  "output": 329
+}

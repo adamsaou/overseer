@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Happy to help you compare. Here's what changes going from Free to Team:\n\n**Free (current):** up to 3 boards, 5 members, 100 MB of attachments.\n\n**Team:** $6 per member per month, or $60 per member per year.\n- Unlimited boards\n- Up to 50 members\n- 10 GB of attachments\n- Automations (for example, moving a card when it reaches a list, or when a due date arrives or a checklist completes)\n- Calendar view\n\nFor 5 people, that works out to $30 a month on monthly billing, or $300 a year on annual billing. Annual billing is the same as paying $5 per member per month. Prices exclude tax where it applies.\n\nIf you're happy with 5 members, you won't need extra seats on Team. Free already allows exactly 5, so you'd only pay more if you add people. Keep in mind that if you upgrade and later want to cancel, your workspace goes back to Free at the end of the billing period, and any boards above the Free limit become read-only, not deleted.\n\nWould you like me to change your workspace to Team, or is there something specific you need (like automations or the calendar) that you want to check first?",
+  "input": 1759,
+  "output": 368
+}

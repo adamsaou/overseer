@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry to hear that. I can help you work through it. To look up your booking, I need your booking reference. It's usually a six-character code in your confirmation email.\n\nWhile you find that, here's what generally applies when an airline cancels a flight:\n\n- **Rebooking:** You can usually ask the airline for a new flight on the same route, either the next available departure or one on another carrier they partner with. Some airlines will also reroute you through a different city if that gets you to London sooner.\n- **Refund:** If you don't want to travel, or the replacement doesn't work for you, you're entitled to a full refund of the unused ticket, paid to your original payment method.\n- **Compensation:** If the flight departs from or arrives in the EU, UK, or another region with passenger-rights rules, you may also be owed cash compensation, depending on the cause and how much notice you were given. The amount varies by distance and by whether you're offered an alternative. Airlines generally don't pay this automatically, so you may need to claim it.\n- **Care and expenses:** For longer waits, the airline should offer meals, refreshments, and accommodation if an overnight stay is needed.\n\nOnce I have your reference, I can check what the airline has recorded, look for alternative flights through Waymark, and tell you exactly what refund or credit applies to your fare before you decide anything. Is there anything else about the trip, like hotel nights in London, that I should check at the same time?",
+  "input": 1464,
+  "output": 456
+}

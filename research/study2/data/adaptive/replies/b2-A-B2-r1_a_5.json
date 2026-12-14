@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Automations are available on the Team and Business plans. If your workspace is on Free, you'd need to upgrade to Team ($6 per member per month, or $60 per member per year) to use them.\n\nIf you're on Team or Business, here's how to set it up:\n\n1. Open the board you want to automate.\n2. Click the board menu and choose **Automations**.\n3. Click **New automation**.\n4. For the trigger, choose **When a checklist completes**, then select the checklist or the card it belongs to.\n5. For the action, choose **Move card to list**, then pick **Done**.\n6. Save the automation.\n\nFrom then on, once every item on that checklist is ticked, the card moves to Done automatically.\n\nIf the option doesn't appear, check that the board belongs to a workspace on Team or Business. If you tell me which plan you're on, I can confirm.",
+  "input": 1889,
+  "output": 269
+}

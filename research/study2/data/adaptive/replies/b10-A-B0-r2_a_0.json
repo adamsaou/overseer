@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r2_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the Brightwave offer! That's a great result, and you did the work to get there.\n\nBefore you cancel, one thing to check: canceling Pro doesn't delete your résumé, saved jobs or tracker. Those stay on your free account, and you can still export your résumé as a PDF or Word file, so nothing you've built gets lost.\n\nTo cancel, go to Settings → Account → Subscription and choose Cancel. Pro stays active until the end of your current billing period, so you keep the extra features until then.\n\nIf you'd rather keep your account for later (raises, a future move, or keeping your interview notes), you can also just switch to the free plan and leave everything in place. If you'd like to delete the account altogether, that's under Settings → Account too, and I can walk you through it. Do you want to cancel the subscription, or keep the account on the free plan?",
+  "input": 1174,
+  "output": 275
+}

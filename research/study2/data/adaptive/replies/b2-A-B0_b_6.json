@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0_b_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sorry to hear Corkboard isn't covering what you need. Since Gantt charts and resource planning aren't part of Corkboard, a dedicated project planning tool is probably the better fit for you.\n\nTo export everything first:\n\n1. Open each board and go to Board menu → Export. Choose CSV for spreadsheet-friendly data or JSON if you want the full structure, including checklists and comments.\n2. Export attachments separately from each card if you need the files, since board exports include attachment links rather than the files themselves.\n3. Check Settings → Import on the tool you're moving to, since many accept these exports directly.\n\nExport is free on every plan, so you can take as much as you like before you cancel.\n\nTo cancel, go to Settings → Billing → Cancel plan, or tell me which workspace you mean and I can cancel it here. Your plan stays active until the end of the current billing period, then the workspace moves to Free. Boards beyond the Free limit become read-only rather than deleted, so your data stays available for export.\n\nWhich workspace should I cancel, and do you want me to go ahead now?",
+  "input": 1772,
+  "output": 349
+}

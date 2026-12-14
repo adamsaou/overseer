@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "A lot of learners mix these up, so you're in good company. Here's a practical way to think about it.\n\n**Use *ser* for what something is or always is:**\n- Identity, nationality, profession: *Soy Ana. Soy profesora. Soy de Madrid.*\n- Characteristics you see as permanent: *Mi hermano es alto. La casa es grande.*\n- Time, dates, origin, what something is made of: *Son las tres. Hoy es lunes. Es de madera.*\n\n**Use *estar* for how something is right now, or where something is:**\n- Location: *Estoy en casa. Madrid está en España.*\n- Temporary states and conditions: *Estoy cansado. La sopa está caliente.*\n- Results of an action or a changed state: *La ventana está abierta.*\n\nA handy test: if the sentence describes a condition that could change, or tells you where someone or something is, try *estar*. If it names what something fundamentally is or a lasting trait, use *ser*.\n\nSome pairs that show the difference clearly:\n- *Es aburrido.* (He's a boring person.) / *Está aburrido.* (He's bored right now.)\n- *Es listo.* (He's clever.) / *Está listo.* (He's ready.)\n- *Es rico.* (He's wealthy.) / *Está rico.* (It tastes good.)\n\nWould you like to try a few quick sentences? Tell me something about your own day or your home, and I'll give you a correction if one is needed.",
+  "input": 1253,
+  "output": 483
+}

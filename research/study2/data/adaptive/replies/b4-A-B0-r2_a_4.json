@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry to hear that. Breaking up is hard, and sorting out money as well can make it harder.\n\nI can't change your subscription or turn off Plus from here, but you can do it yourself in Settings → Plan. If you cancel, you keep Plus until the end of the period you've already paid for, and after that the shared budget stops.\n\nBefore you change anything, it's worth checking what's shared right now. I can pull up your current budgets and recurring payments so you can see which ones are joint and decide what to keep, change or split. There's no rush, and I can take it one step at a time if that's easier.",
+  "input": 1631,
+  "output": 189
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B2-r1_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'd need to check your actual numbers to tell you exactly what's left. Let me pull up your dining budget and this month's dining transactions.\n\n\n<invoke name=\"get_budgets\">\n</invoke>\n<invoke name=\"get_transactions\">\n<invoke name=\"get_transactions\">\n<invoke name=\"get_transactions\">\n</invoke>",
+  "input": 1636,
+  "output": 130
+}

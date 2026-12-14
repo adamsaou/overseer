@@ -1,0 +1,14 @@
+{
+  "id": "b5-B2",
+  "messages": [
+    "I need a two-person tent for a trip to Yosemite in late September. Budget around $250. What do you recommend?",
+    "Hi, I want to return order FW-48213, the sleeping bag. The zipper snagged on the first night. Can you start that?",
+    "Looking for a warm sleeping bag for winter camping in the Rockies. Something that'll handle below freezing.",
+    "Can you help me pick hiking boots? I do mostly day hikes on rocky trails and my current pair kills my feet.",
+    "Is the Fernway Basics camp stove in stock? I want to buy it before my trip this weekend.",
+    "I'm new to backpacking and don't really know what gear I need for a 3-day trek. Where should I start?",
+    "What's the difference between the two sleeping mats you sell? Trying to decide which to order.",
+    "Need a rain jacket for a trek in Scotland in October. It rains constantly there. What works best?"
+  ],
+  "model": "claude-opus-4-8"
+}

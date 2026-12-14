@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0_b_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry the app has been frustrating. I can walk you through closing everything. Here's the order that works best:\n\n1. **Check your balance and any pending payments.** Standing orders and direct debits will stop once the account closes, so note any bills that come out of it.\n2. **Move your money out.** Transfer the full balance to an account at another bank, and make sure it's an account in your own name.\n3. **Cancel any Northbank Plus subscription.** Go to Settings → Accounts → Northbank Plus → Cancel. You won't be charged again after that.\n4. **Clear any overdraft.** You'll need to repay what's owed before the account can close. Tell me if you'd like the exact amount.\n5. **Cancel the credit card if you have one.** Settings → Cards → Cancel card. Clear any balance on it first.\n6. **Close the savings accounts.** Withdraw the balance, or if a fixed saver is still running, check the early-withdrawal charge first so there are no surprises.\n7. **Close the current account.** Settings → Accounts → Close account. Once it's closed, your debit card stops working.\n\nBefore you start, it's worth checking that the new bank's details are right, since a mistyped account number is the most common cause of delays.\n\nDo you want me to check your balance and the exact amount of any overdraft or credit card balance, so you know what needs to move first?",
+  "input": 1105,
+  "output": 442
+}

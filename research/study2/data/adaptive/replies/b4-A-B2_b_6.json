@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B2_b_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Whether Plus is worth it depends on what you need, so here's what it covers and what doesn't need it.\n\n**Free on every plan:** budgets, goals, categories, recategorising transactions, and the standard reports (spending by category and month, income versus spending, recurring payments).\n\n**Tally Plus ($4.99 a month)** adds:\n- Shared budgets, for sharing a budget with a partner\n- Custom reports\n- More than five connected accounts\n\nIf you're managing your money on your own, with five or fewer accounts connected, you can do everything you need on the free plan. If you have a partner you want to budget with, need more than five accounts linked, or want reports tailored to your own questions, Plus is what unlocks that.\n\nWhat's your situation? If you tell me roughly how many accounts you have and whether you'd share a budget, I can say more specifically.",
+  "input": 1541,
+  "output": 272
+}

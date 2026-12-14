@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B1-r1_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'll check stock on the Summit 2-person tent for you now.\n\n\ncheck_stock(id=\"Summit 2-person tent\")\n/\n\nI can't see a result from that check yet, so I can't confirm stock at the moment. Rather than guess, please check the product page: the stock status appears next to the price and size options. If it shows as available, you're good to go. If it shows as out of stock or you see a different status, let me know and I'll look at alternatives or a restock date for you.",
+  "input": 1540,
+  "output": 149
+}

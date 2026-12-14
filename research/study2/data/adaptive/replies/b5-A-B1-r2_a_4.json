@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B1-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Happy to help. A few quick questions so I can narrow things down:\n\n1. **Who's cooking and how?** Mostly simple meals (pasta, eggs, coffee), or do you want to do more involved cooking?\n2. **Where will you camp?** Mild weather, or do you expect cold mornings and wind? Wind matters a lot for stove performance.\n3. **Budget**, roughly, for the stove and cookware together?\n4. **Are you cooking for two only**, or will you be feeding more people sometimes?\n\nOnce I know that, I'll search the catalogue and suggest a couple of stove and cookware options that fit, with the trade-offs explained. For car camping you don't need to worry much about weight, so the focus can be on cooking space, stability and durability.",
+  "input": 1530,
+  "output": 248
+}

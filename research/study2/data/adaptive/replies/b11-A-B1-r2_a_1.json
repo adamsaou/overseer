@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r2_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "The six-skip limit is part of the free plan, which allows six skips an hour. To get past it, you'd need Tidewave Premium: unlimited skips, no ads, downloads for offline listening, and high-quality audio. It's $10.99 a month, or $5.99 if you're a student. If you're listening with someone else, Duo is $14.99 for two people and Family is $17.99 for up to six.\n\nWould you like me to switch your account to Premium now? If you tell me which plan you'd like, I can take care of it.",
+  "input": 1169,
+  "output": 168
+}

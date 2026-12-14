@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "¡Hola! ¡Qué buena idea! Vamos a practicar pidiendo comida en un restaurante. Yo seré el camarero.\n\n*(Buenas noches, bienvenido. Tiene usted una mesa para una persona, ¿verdad? Pase, por favor. ¿Qué le apetece tomar para empezar?)*\n\nYour turn! Just reply in Spanish as you would at the table. Keep it simple, and I'll correct a mistake or two after each reply.",
+  "input": 1123,
+  "output": 163
+}

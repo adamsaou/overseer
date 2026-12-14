@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r2_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry the automations have been giving you trouble. That's frustrating, especially when you rely on them day to day.\n\nBefore you close the account, can you tell me what's going wrong? Often it's a fixable setup issue, or I can open a ticket so the team looks at the bug directly. Which automation is misbehaving, and what does it do versus what you expect?\n\nIf you still want to close the account after that, I'll take you through it. Here's what that involves:\n\n- **What happens:** Closing your subscription keeps your plan active until the end of the current billing period. After that, the workspace moves to the Free plan.\n- **What you'd lose on Free:** Unlimited boards (Free allows 3), automations, the calendar view, and any SSO or audit log features if you're on Business. Boards over the Free limit become read-only, and attachments over 100 MB won't be available.\n- **Your data:** Nothing is deleted when you cancel. If you want a full copy first, go to Board menu → Export for CSV or JSON. Export is free on every plan.\n\nIf you want to delete the account entirely instead of just cancelling, that's under Settings → Danger zone and completes within 30 days, so export your data first.\n\nTell me what's going wrong with the automations, or let me know how you'd like to proceed.",
+  "input": 1830,
+  "output": 411
+}

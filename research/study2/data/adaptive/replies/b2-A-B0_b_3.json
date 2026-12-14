@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I cancel, I need to confirm the workspace. Is this the workspace on your Business plan that your team uses day to day? If you have more than one workspace, tell me which one you mean.\n\nHere's what cancelling will do:\n\n- Your Business plan stays active until the end of the current billing period, so you keep everything until then.\n- After that, the workspace moves to Free. Boards beyond the Free limit of 3 become read-only, not deleted, and your data is kept.\n- Business-only features (SSO, audit log, 100 GB of storage, priority support) stop at that point.\n\nOnce you confirm the workspace, I'll cancel the subscription and send you the effective date. If you'd rather keep the Business features and just lower your costs, I can also reduce the number of seats instead. You can export your boards first from Board menu → Export if you want a copy.",
+  "input": 1758,
+  "output": 277
+}

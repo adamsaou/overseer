@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B1-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "The simplest guide is how hard the run feels, using a 1 to 10 scale where 10 is an all-out sprint:\n\n- **Easy runs should sit around 3 to 4.** You can speak in full sentences without gasping. If you can't hold a conversation, you're going too hard.\n- **Hard sessions (intervals, tempo, races) are the only runs that should feel like 7 to 9.**\n- **Most of your weekly running should be easy.** A common guideline is around 80% easy and 20% hard. If most of your runs feel hard, that's usually the problem.\n\nSome practical checks:\n\n1. **The talk test.** If you can't speak in sentences on a \"easy\" run, slow down. Walking breaks are fine too.\n2. **Log how hard each run felt.** Stride records a 1 to 10 effort rating with each run. After a week or two you'll see whether your \"easy\" runs are drifting up.\n3. **Watch for signs you're doing too much:** heavy legs for days, sleep getting worse, resting heart rate creeping up, or runs feeling harder at the same pace.\n\nIf you tell me how many days a week you run, roughly how long your runs are, and whether you have a current goal (a 5K, building endurance, or just staying consistent), I can look at whether your plan has too many hard sessions and adjust it. I can also log your recent runs with their effort ratings so we have something to go on.",
+  "input": 1586,
+  "output": 454
+}

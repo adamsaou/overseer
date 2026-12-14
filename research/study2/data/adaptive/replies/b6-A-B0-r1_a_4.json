@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "No problem, I won't book anything yet. Nothing has been charged or reserved, so you can take your time.\n\nWhen you're ready to compare, tell me the dates you're considering and the number of travellers, and I can pull up a few alternatives. If you'd like to see the Rome options again, just say so and I'll show you the fares, baggage allowances and cancellation terms side by side with the others.",
+  "input": 1543,
+  "output": 123
+}

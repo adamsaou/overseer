@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r3_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Automations are available on the Team and Business plans. If you're on Free, you'd need to upgrade to use them.\n\nTo set one up:\n\n1. Open the board.\n2. Click the board menu and choose **Automations**.\n3. Click **New automation**.\n4. For the trigger, choose **when a checklist is completed**.\n5. For the action, choose **move card to list**, then pick **Done**.\n6. Save the automation.\n\nFrom then on, when every item on a card's checklist is ticked, the card moves to Done automatically.\n\nIf the option doesn't appear, check that the board is on a Team or Business plan. I can check your workspace's plan for you if you're signed in.",
+  "input": 1898,
+  "output": 211
+}

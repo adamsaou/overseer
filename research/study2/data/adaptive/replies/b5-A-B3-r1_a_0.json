@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B3-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For 25°F nights, you want a bag rated to about 20°F or lower, since comfort ratings run warmer than the \"limit\" most people sleep at. Packability matters for backpacking, so I'd look for down or a high-quality synthetic fill around 800-fill down if your budget allows.\n\nTo narrow this down, I'll search the catalogue for bags in your range.\n\n\nsearch_catalogue(query=\"sleeping bag backpacking 20°F\", filters={\"max_price\": 200, \"season\": \"3-season or winter\", \"type\": \"backpacking\"})\n/",
+  "input": 1544,
+  "output": 180
+}

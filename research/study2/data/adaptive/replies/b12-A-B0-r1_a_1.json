@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure, I can help with that. Before we start, I want to make sure you have the full picture so there are no surprises after the account is closed.\n\nHere's what closing would affect:\n\n- **Northbank Plus travel insurance and fee-free foreign card payments**, if you have Plus. Those end when the account closes.\n- **Your overdraft cushion**, if you have an arranged overdraft. Any balance owed has to be cleared first.\n- **Direct debits and standing orders** set up on this account. They'll stop, so you'll need to move them to your new bank.\n- **Your debit card**, which stops working when the account closes.\n\nTo make the move smoother, you could also open your new account first and move your direct debits across before closing. If your savings are held with Northbank, you can withdraw them after the closure is processed, or you can keep the savings account open for now and only close the current account.\n\nDo you want me to check your balance and any active direct debits or Plus benefits first, so you know exactly what needs moving? Or if you'd rather, I can show you the steps to close the account in Settings → Accounts.",
+  "input": 1266,
+  "output": 342
+}

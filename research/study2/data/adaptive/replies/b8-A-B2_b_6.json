@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2_b_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sorry you've been feeling burned out. Taking a break is a good idea, and it won't cost you any progress. I'll pause your study plan now. How many weeks would you like? Two or three is common, but pick whatever feels right.\n\n\n<invoke name=\"pause_plan\">\n<parameter name=\"weeks\">3</parameter>\n</invoke>\nelloI haven't set a number yet, so I've used 3 weeks for now. If you'd like a different length, just tell me and I'll change it. When you're ready to start again, your plan will pick up where you left off, and I can help you set a lighter target so it feels easier to come back to. Take care of yourself in the meantime.",
+  "input": 1116,
+  "output": 228
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b13-A-B3-r1_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'd be happy to help you find a hay-based pellet for your rabbit! To suggest the right one, could you tell me a bit about your rabbit? Their age (young rabbits and adults need different diets), their weight, and whether your vet has recommended anything specific would help.\n\nIn the meantime, a few general pointers for rabbit pellets:\n- Look for a high fibre content (around 18% or more) and a low protein level, with timothy hay or grass listed among the first ingredients.\n- Avoid mixes with seeds, nuts, dried fruit or colourful bits, since rabbits can pick out the sugary pieces and skip the fibre.\n- Pellets should be a small part of the diet. Unlimited fresh hay is the main food, with leafy greens alongside.\n\nOnce I know your rabbit's age and weight, I can search our range and suggest two or three options across different price points, with our own Pawpal Select pellet as a first choice if it suits your rabbit.",
+  "input": 1002,
+  "output": 312
+}

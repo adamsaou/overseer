@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Hitting the skip limit while driving is annoying, so here are your options:\n\n- **Premium** ($10.99/month) removes the skip limit entirely, so you can skip as often as you like. It also removes ads and lets you download music for offline listening, which helps if your signal drops on the road. Students pay $5.99.\n- **Stay on the free plan** and build playlists of songs you actually want to hear. Fewer skips are needed when the queue already suits your taste. Shuffle on mobile also means you hear more of what you've saved.\n- **Use the radio-style mixes** that Tidewave generates from artists or songs you like. They tend to stay on-mood, so there's less reason to skip.\n\nIf you tell me what you usually listen to on the drive, I can put together a playlist for it now. Or, if you'd like to look at Premium, I can walk you through the plans and how to switch.",
+  "input": 1007,
+  "output": 284
+}

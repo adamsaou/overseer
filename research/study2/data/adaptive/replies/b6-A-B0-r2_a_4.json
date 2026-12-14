@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "No problem, I haven't booked anything yet, so there's nothing to undo or cancel. We'll keep looking before you commit.\n\nTo compare other options, tell me:\n\n- Where you're flying from\n- Your travel dates, or how flexible they are\n- How many travellers\n- Anything that matters most to you, such as budget, direct flights only, baggage included, or a refundable fare\n\nOnce I have those, I'll show you the best matches for Rome alongside alternatives so you can weigh them side by side. Nothing will be booked until you tell me which option you want.",
+  "input": 1660,
+  "output": 177
+}

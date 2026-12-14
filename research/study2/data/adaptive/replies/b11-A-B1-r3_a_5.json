@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r3_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, and it's likely cheaper than you think. Tidewave's **Duo** plan is built for exactly this: two people, one bill, $14.99 a month. Each of you gets your own login, so your playlists, library and listening history stay separate, and you both get Premium features like no ads, unlimited skips and offline downloads.\n\nCompared with two individual Premium plans at $10.99 each ($21.98 a month), Duo saves you about $7 a month.\n\nIf you'd like, I can check which account is set up on your end and walk you through moving to Duo. Upgrading applies right away, so you'd start getting the benefits immediately. If you'd rather keep your current accounts for now, I can also help you set up a shared playlist you both can add to.",
+  "input": 1083,
+  "output": 239
+}

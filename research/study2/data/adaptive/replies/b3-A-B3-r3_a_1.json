@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B3-r3_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Heart-rate zone tracking is a Stride Pro feature, so you'll need a Pro subscription ($7.99 a month or $59.99 a year). You also need a heart-rate source. Stride works with a connected watch that broadcasts heart rate, such as a chest strap or a smartwatch with a heart-rate sensor.\n\nTo set it up:\n\n1. Get Stride Pro, either from the Upgrade option in the app or in your device's app store settings.\n2. Pair your watch or strap in Settings → Devices → Add heart-rate monitor. Keep the strap or watch close to your phone while pairing.\n3. Set your maximum heart rate in Settings → Training zones. If you don't know it, you can leave the default estimate for now and adjust it later. Your zones will be more accurate once you have a real number, for example from a hard effort on a test run.\n4. Start your next run with the monitor connected. Stride will show your current zone live and record time in each zone.\n\nIf you don't want to pay for Pro, you can still track runs on the free plan and judge effort by feel using the 1 to 10 difficulty score in the log. That works well for most easy and moderate running.",
+  "input": 1536,
+  "output": 377
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3_b_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Lots of people find steady background sound works better than silence. A few options:\n\n- **Brown noise** is deep and rumbly, and it's often the easiest to tune out.\n- **Pink noise** is softer and a bit brighter than brown, good if brown feels too heavy.\n- **Rain or a café ambience** works well if you like something with a little variation, though repetitive loops can start to pull your attention.\n- **Instrumental music without lyrics**, such as lo-fi or ambient, is good for steady work. Lyrics tend to compete with reading and writing.\n\nTry a few for one focus block each and see which you stop noticing. Volume should sit just above the room's background noise, not loud enough to draw your ear.\n\nWould you like to start a focus session now?",
+  "input": 1604,
+  "output": 242
+}

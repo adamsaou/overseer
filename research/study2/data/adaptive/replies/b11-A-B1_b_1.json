@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That six-skip limit is the free plan's rule: it allows six skips an hour, then pauses skipping until the hour resets. Premium removes the limit entirely, with unlimited skips, no ads and offline downloads, for $10.99 a month. Students pay $5.99.\n\nIf you'd rather stay on the free plan, you can keep listening. The limit resets hourly, and you can still shuffle on mobile, make playlists and listen to podcasts for free.\n\nIf you'd like to go Premium, I can check your account and set that up. Or if you'd like to stay free, I can help you build a playlist so you spend less time skipping.",
+  "input": 1012,
+  "output": 202
+}

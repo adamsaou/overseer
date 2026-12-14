@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r3_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on landing the role, that's a great result, and a referral is a strong way to get in.\n\nTo delete your account, go to Settings → Account and choose Delete account. Before you do, you may want to export your résumé and any cover letters you'd like to keep (you can export to PDF or Word from the résumé builder), since deletion removes them from Ladder. If you're on Ladder Pro, cancel the subscription first so you aren't billed again. Your tracker and saved jobs will go with the account too, so if you'd rather keep a record of the applications, you can archive them instead.\n\nIf you'd like, I can help you save a final copy of your résumé now, or export it to PDF so you have it for your records.",
+  "input": 1176,
+  "output": 223
+}

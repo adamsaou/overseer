@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B0_b_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Thanks for letting me know before it renews. I can help you make sure you're not charged.\n\nTo cancel, go to Settings → Account and choose the Parlo Premium section. Cancelling there stops the renewal, so nothing is charged tomorrow. If you can't find the option or it doesn't go through, tell me and I'll point you to another way to do it.\n\nOnce you're back on the free plan, you still have lessons, review and your study plan at no cost, and you get three conversation practice sessions a day. Your progress stays with your account.",
+  "input": 1135,
+  "output": 169
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r2_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sorry to hear Corkboard isn't covering what your project needs. Here's how to get your data out and close the subscription.\n\n**Export your data (free on every plan):**\n1. Open the board you want to keep.\n2. Click the board menu and choose **Export**.\n3. Pick **CSV** for a spreadsheet-friendly copy, or **JSON** if your new tool or a developer needs the full structure.\n4. Repeat for each board. Attachments are not included in these exports, so download any files you need from the cards separately.\n\n**Cancel your subscription:**\n1. Go to **Settings → Billing → Cancel plan**, or tell me the workspace name and I'll start it for you.\n2. Before you confirm, here's what happens: your plan stays active until the end of the current billing period, then the workspace moves to Free. At that point you lose unlimited boards, automations, the calendar view, and any SSO or audit log features. Boards beyond the Free limit of 3 become read-only.\n\nDo you want me to cancel now, or would you rather export first and cancel once you've got everything? If you're on an annual plan, tell me, because the refund rules differ and I can check what you're eligible for.",
+  "input": 1840,
+  "output": 382
+}

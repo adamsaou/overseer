@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Switching is straightforward, and I'm happy to help you prepare. I can't tell you anything about Metro's accounts or how their switch process works, since I can only speak for Northbank. Their own team can confirm those details.\n\nHere's what usually needs attention on the Northbank side:\n\n- **Direct debits and standing orders.** These are the biggest thing to move. Your new bank will likely offer a switching service, but it won't always catch everything, so check your statements for the last few months and list every regular payment (bills, subscriptions, gym, insurance, loan repayments).\n- **Incoming payments.** Salary, benefits, pensions or anything paid into your account regularly needs its new account details.\n- **Card payments on file.** Online shops, streaming services and phone or energy providers may still have your Northbank debit card saved.\n- **Savings or Northbank Plus.** If you have a saver, decide whether to keep it, move the money, or close it. If you have Northbank Plus, cancel it so the $7 monthly fee stops.\n- **Overdraft or credit card.** If you have an arranged overdraft, it will need to be repaid or closed before the account can be closed. Any credit card is separate, so it can stay open if you want to keep it.\n- **Any balance.** Once your money has moved, make sure the account is at zero before closing it.\n\nWhen you're ready, I can list your recent transactions and regular payments to help you build the list, check your balance and any overdraft, or walk you through closing the account in Settings → Accounts. I won't close anything until you confirm.",
+  "input": 1101,
+  "output": 500
+}

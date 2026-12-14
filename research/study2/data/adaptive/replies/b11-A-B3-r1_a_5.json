@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure, let's work through it. Downloads for offline listening are a Premium feature, so first check that your account is on Premium (or Duo/Family) and not the free plan. If you're unsure, I can check that for you.\n\nThen try these steps in order:\n\n1. **Confirm the downloads finished.** In the app, open the song, album or playlist and look for the green download arrow. A spinning icon or a partial bar means it hasn't finished. Wait for it to complete while you're connected.\n2. **Turn off airplane mode and test offline playback.** Downloads only play offline once they're fully saved, so make sure the files are complete before you go offline.\n3. **Check the app's offline mode.** Go to Settings → Playback and make sure \"Offline mode\" isn't switched on in a way that blocks downloaded music. Also check that downloads aren't set to \"Wi-Fi only\" if you're trying to play them on mobile data (although they should play offline either way).\n4. **Clear the download cache.** Go to Settings → Storage → Clear cache, then re-download the music while online.\n5. **Sign out and back in.** This refreshes the license that lets downloaded files play.\n6. **Update the app.** An older version can fail to play downloads correctly.\n7. **Restart your phone.**\n\nIf it still won't play after all that, tell me your phone model, the app version (Settings → About), and whether the problem affects everything or only certain songs. I'll troubleshoot the device or pass you to support with those details.",
+  "input": 1096,
+  "output": 479
+}

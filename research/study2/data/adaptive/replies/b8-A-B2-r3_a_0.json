@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2-r3_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "¡Hola! ¡Qué buena idea! Vamos a practicar en el restaurante.\n\n*(Entro al restaurante y me acerco a tu mesa con una sonrisa.)*\n\n¡Buenas tardes! Bienvenido. ¿Tiene reserva o quiere sentarse aquí? ¿Cuántas personas son?\n\n*(Tu respuesta puede ser corta, como \"Una persona\" o \"Somos dos\". Si necesitas ayuda, escribe \"ayuda\" y te doy una frase.)*",
+  "input": 1304,
+  "output": 180
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2-r2_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "To cancel your Parlo Premium subscription, go to **Settings → Account**, then choose the subscription section and select **Cancel Premium**. If you'd like, I can open that page for you now.\n\nYour Premium features will stay active until the end of the period you've already paid for. After that, your account moves back to the free plan. Your lessons, review schedule and study plan stay as they are, and free conversation practice is limited to three sessions a day.",
+  "input": 1240,
+  "output": 140
+}

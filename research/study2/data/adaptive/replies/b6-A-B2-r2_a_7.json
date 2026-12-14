@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r2_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the upcoming wedding! A two-week Maldives honeymoon in December sounds wonderful. To search for the best options, I'll need a few details:\n\n1. **Departure city and airport**: where you'll be flying from.\n2. **Dates**: your exact dates, or a window if you have flexibility. Two weeks is usually 14 nights, so let me know your preferred start date.\n3. **Number of travellers**: I'm assuming two of you, but please confirm.\n4. **Budget**: roughly what you're hoping to spend in total (flights and resort), or per night for the resort.\n5. **Resort preferences**: whether you'd like an overwater villa, a private pool, a beach villa, or a more social resort. Also whether you want a specific atoll, as some are a short seaplane or speedboat ride away and others are a longer transfer.\n6. **Flights**: whether you'd like direct flights only, or are happy with a connection.\n\nIf you're comfortable sharing them, it would also help to know whether this is a splurge trip or more of a value-focused one, and whether you're based in a particular area, so I can point you toward the most convenient routes.",
+  "input": 1566,
+  "output": 373
+}

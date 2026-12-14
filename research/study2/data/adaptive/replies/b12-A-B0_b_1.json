@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before you close, check a few things so nothing gets missed:\n\n1. **Move your money first.** Closing the account will send the balance to you, but it's cleaner to transfer it to your new bank once it's open, so you know exactly what arrives where.\n2. **Update direct debits and standing orders.** Anything paid from this account (bills, subscriptions, gym, insurance) will fail once it's closed. Move them to your new account first.\n3. **Check your pay.** If your salary goes into this account, give your employer your new account details before you close.\n4. **Clear any overdraft or card balance.** If you have an arranged overdraft or a card balance, it has to be repaid before the account can close. I can show you the figures.\n5. **Plus subscription.** If you're on Northbank Plus, it will stop with the account, so you don't need to cancel it separately.\n\nOnce you're ready, go to **Settings → Accounts → Close account** in the app. You'll be asked to confirm, and I can run it here too if you'd like me to. Would you like me to check your balance and any outstanding payments first?",
+  "input": 1105,
+  "output": 352
+}

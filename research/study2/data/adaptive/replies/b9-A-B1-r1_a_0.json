@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can remove it yourself in your account: go to Account → Policy, find the home emergency callout extra, and select Remove. You won't need to call anyone.\n\nBefore you do, a couple of things to know:\n\n- **Price change:** Removing it takes $6 off your monthly payment. I can show you your exact new amount first if you'd like. I can also pull up your policy to confirm the extra is on it and check your current payment schedule.\n- **Refund:** If you pay monthly, the change usually applies from your next payment, and any amount already paid for the current month is handled according to your policy terms. If you pay yearly, I can tell you what refund you'd be due.\n- **Gap in cover:** Once it's removed, you won't have the emergency callout service if you need it later. If you ever want it back, you can add it again at any time, and the price will be the same.\n\nWould you like me to look up your policy and work out the exact figures before you make the change?",
+  "input": 1128,
+  "output": 293
+}

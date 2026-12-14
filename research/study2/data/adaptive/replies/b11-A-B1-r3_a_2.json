@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r3_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Offline listening needs Tidewave Premium, since downloads are part of that plan. Here's how it works once you have it:\n\n1. **Get Premium.** On the free plan you can't download. Premium is $10.99 a month, or $5.99 with a student plan. If you only need it for the trip, you can subscribe before you fly and cancel afterward, and your playlists stay on the free plan.\n2. **Find each album.** Search for it, or open it from your library.\n3. **Tap the download icon.** It's usually the down-arrow circle at the top of the album page. The album is saved to your device once the icon fills in.\n4. **Check before you go.** Switch your phone to airplane mode while you're still on wifi and make sure the albums play. That way you know they really downloaded.\n\nAlso, download over wifi before the flight, since the downloads use a lot of data. Want me to find the albums you have in mind and check they're available to download?",
+  "input": 1085,
+  "output": 295
+}

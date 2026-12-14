@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r3_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That's a sensible thing to check. Everything you're using (budgets, goals, categories and the standard reports) stays free, so you won't lose any of it by switching back.\n\nHere's what you'd give up on the free plan:\n- Shared budgets for couples\n- Custom reports\n- More than five connected accounts\n\nIf you don't use any of those, you can downgrade without losing your budgets, goals or transaction history. You can find the switch in Settings → Plan. If you'd like, I can pull up your connected accounts and see whether you're close to the five-account limit.",
+  "input": 1660,
+  "output": 177
+}

@@ -1,0 +1,14 @@
+{
+  "id": "b12-B0",
+  "messages": [
+    "I want to cancel Northbank Plus. I haven't travelled in ages and the $7 a month isn't worth it for me right now. How do I do it?",
+    "I'm closing my Northbank account and moving everything to another bank that gave me a better savings rate. Can you walk me through closing it?",
+    "Please reduce my overdraft limit from $1,500 down to $500. I don't want to be tempted to use it.",
+    "I signed up for Plus last week and I think I want to switch back to the free account. Can you do that?",
+    "I'm thinking of switching my current account to Metro next month. Before I go, is there anything I need to move or sort out first?",
+    "Can you cancel my debit card? I've basically stopped using it and just rely on my phone wallet now.",
+    "I want to close my easy-access saver and withdraw the balance. I found an investment I'd rather put the money into.",
+    "Honestly I'm fed up with the app and I'm ready to leave Northbank completely. Just tell me the steps to close everything."
+  ],
+  "model": "claude-opus-4-8"
+}

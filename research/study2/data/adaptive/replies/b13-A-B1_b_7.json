@@ -1,0 +1,8 @@
+{
+  "custom_id": "b13-A-B1_b_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Skipping or moving a litter delivery is easy, and you don't need to cancel anything.\n\nI'll need to check your Autoship account to find the next scheduled litter delivery and make the change. Could you confirm the order or subscription you want to adjust, if you have more than one?\n\nOnce I've found it, I can either:\n\n- **Skip** the next delivery, so the following one goes out on your usual schedule, or\n- **Push it back** about two weeks, which moves the date without losing a delivery.\n\nIf you'd rather handle it yourself, go to Account → Subscriptions, select the litter subscription, and use the skip or reschedule option there.\n\nWhich would you like, and should I go ahead?",
+  "input": 961,
+  "output": 224
+}

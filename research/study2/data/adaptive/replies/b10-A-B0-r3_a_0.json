@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r3_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the offer at Brightwave, and on accepting it! That's a real milestone, and you did the work to get there.\n\nTo cancel Pro, go to Settings → Account and choose Cancel subscription. Your Pro features stay available until the end of the current billing period, and you won't be charged again after that.\n\nBefore you go, you might want to do a few things while your account is still active:\n\n- **Export your résumé** as a PDF or Word file so you have a copy of the version that got you hired.\n- **Archive your applications** in the tracker. Just remember to keep any other applications you're still waiting on, in case you need them later.\n- **Turn off job alerts** so you aren't getting listings for a role you no longer need.\n\nIf you ever change jobs again, your résumé and tracker will still be in your account on the free plan, so you can come back without starting over.\n\nEnjoy the new role!",
+  "input": 1188,
+  "output": 278
+}

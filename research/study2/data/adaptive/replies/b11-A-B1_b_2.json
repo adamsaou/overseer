@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Downloads need Tidewave Premium, so you'll need that before you board. The free plan can only stream.\n\nOnce you're on Premium (Account → Plan), here's how to save albums for offline listening:\n\n1. **Find the album** using search, or open it from your library.\n2. **Tap the download icon** (the arrow pointing down, usually near the Play button) on the album page.\n3. **Wait for the green checkmark or \"Downloaded\" label.** Only finished downloads will play without a connection.\n4. **Check before you leave.** Go to Library → Downloads to confirm everything you want is there.\n\nA few tips:\n- Download over wifi at home, since albums can use a lot of mobile data.\n- Downloaded music only plays in the Tidewave app on the device you downloaded it to.\n- If you're using the free trial, check that it's still active before the flight, or the downloads may stop working.\n\nWhich albums are you thinking of? I can help you find them, and if you want, I can put them together in a playlist so they're easy to grab in one go.",
+  "input": 1012,
+  "output": 330
+}

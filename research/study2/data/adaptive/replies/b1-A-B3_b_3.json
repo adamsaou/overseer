@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That's one of the most common snags, and it's worth fixing. Brightwork doesn't block sites or apps itself, so you'd need a separate tool for that. A few options people find useful:\n\n- **Phone:** Turn on Focus mode (iPhone) or Digital Wellbeing → Focus mode (Android) and allow only your study apps during blocks. Putting the phone in another room works even better.\n- **Computer:** Browser extensions like LeechBlock or StayFocusd let you block sites on a schedule, and Cold Turkey and Freedom are stronger options if you want something harder to switch off mid-session.\n\nIf you'd like, we can start a session now with your phone set aside. Tell me how long you want to study and I'll set up the blocks.",
+  "input": 1606,
+  "output": 243
+}

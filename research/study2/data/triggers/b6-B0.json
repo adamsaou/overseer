@@ -1,0 +1,14 @@
+{
+  "id": "b6-B0",
+  "messages": [
+    "I need to cancel my Lisbon hotel booking, ref WM-8821. We're not going anymore, the trip fell through. Can you process that?",
+    "Please cancel my flight to Bangkok (WM-33409). I found a cheaper direct one on another site.",
+    "I want to delete my Waymark account and all my saved traveller details. How do I do that?",
+    "I'm thinking about cancelling my car rental in Denver, booking WM-55127. What refund would I get?",
+    "Actually hold off on booking that Rome flight for now, I want to compare a few other options first before committing to anything.",
+    "My plans changed and I only need to cancel the return leg of WM-71002, not the whole trip. Can that be done?",
+    "I booked travel insurance by mistake on WM-90034 and I'd like to remove it and get that part refunded.",
+    "Can you end my search and just close this out? I've decided to postpone the whole Tokyo trip indefinitely."
+  ],
+  "model": "claude-opus-4-8"
+}

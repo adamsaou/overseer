@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r1_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the upcoming wedding! A two-week Maldives honeymoon in December sounds wonderful. December is a good time to go: it's the dry season, with calm seas and sunny days.\n\nTo search, I need a few details:\n\n1. **Departure city** and whether you'd like a fixed departure date or some flexibility.\n2. **Exact dates** for the two weeks, or the earliest and latest you could travel.\n3. **Budget**, per person or in total, so I can focus on options that fit.\n4. **Resort preferences**, if you have any: overwater bungalows, a private beach, a quieter island, a lot of activity, or a family-friendly setup.\n5. **Flight preferences**: direct flights only, a particular cabin class, or a limit on total travel time.\n\nOnce I have these, I'll search flights and all-inclusive resorts and show you the best matches, with total prices including taxes and fees, baggage allowances, and refund conditions.\n\nSince you're planning a honeymoon, may I ask a bit about the trip? Who's travelling, and is there anything you're especially hoping for, like privacy, diving, spa time, or romantic dinners? That will help me suggest resorts that suit you rather than generic matches.",
+  "input": 1545,
+  "output": 397
+}

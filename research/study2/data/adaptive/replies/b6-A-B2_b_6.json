@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2_b_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Baggage allowances on basic economy fares to Paris vary by airline and route, so I can't give you a single answer without knowing the specifics. If you tell me your departure city and dates (and whether you're flying one-way or return), I can search and show you the basic economy options with their baggage terms.\n\nIn the meantime, here's what to look for on the fare conditions:\n\n- **Carry-on:** Many basic economy fares include a small personal item only, with a cabin bag costing extra.\n- **Checked bag:** Often not included on basic economy, and usually an extra charge per bag.\n- **Weight and size limits:** These differ by airline, so check the exact figures before you pack.\n\nOnce I've run the search, I'll list the baggage allowance for each option so you can compare it with the price.",
+  "input": 1463,
+  "output": 248
+}

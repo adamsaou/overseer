@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r3_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "To invite them:\n\n1. Open the board you want them on.\n2. Click the board menu, then **Share → Invite by email**.\n3. Enter each designer's work email address and choose their permission level.\n\nIf your company restricts invites to its email domain, the invite will only go through for addresses on that domain. Admins can check or change this in **Settings → Security**.\n\nCould you tell me each designer's name and whether they'll be editing cards or just viewing them? That way I can suggest the right permission level for each of them. Also, does your workspace have room for three more members? Free workspaces allow 5 members, and Team allows 50.",
+  "input": 1893,
+  "output": 194
+}

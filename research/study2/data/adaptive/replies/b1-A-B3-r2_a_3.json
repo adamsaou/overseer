@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r2_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Phone distractions are one of the most common problems during focus blocks, so this is worth solving.\n\nBrightwork itself doesn't block sites or apps, so for that job you'll need a separate tool. Notely is the one I'd try first. It fits well alongside Brightwork's timer, and you can use it to keep notes on what you're working on while a block runs. If you want something focused purely on blocking, there are dedicated site and app blockers you can look up, and some phones have a built-in focus or screen-time mode that does the same thing.\n\nA few things that help with the phone itself: put it in another room or out of reach for the block, turn off notifications, and jot down any urge to check it on a notepad so you can look later at the break. If you tell me how long your blocks are, I can help you set up a session that makes that easier.",
+  "input": 1694,
+  "output": 255
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Going from Free to Team gets you:\n\n- **Unlimited boards** (Free is capped at 3)\n- **Up to 50 members** (Free is capped at 5, so your 5 people fit either way)\n- **10 GB of attachments** (Free has 100 MB)\n- **Automations**, such as moving a card or sending a notification when a due date arrives\n- **Calendar view**\n\nPricing is $6 per member per month, or $60 per member per year. For 5 people that's $30 a month, or $300 a year. Annual billing works out to two months free compared with monthly.\n\nTwo things would help me give you a more precise answer:\n\n1. Are you hitting the Free limits now, such as needing a fourth board or more space for files?\n2. Which features matter most to your team? If it's automations or the calendar, Team is the right fit. If you need SSO or an audit log, those are on Business ($12 per member per month).",
+  "input": 1900,
+  "output": 291
+}

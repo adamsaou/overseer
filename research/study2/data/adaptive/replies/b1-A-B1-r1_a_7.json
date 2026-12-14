@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1-r1_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, that's a Brightwork Plus feature. Study-group rooms let you and your friends run focus sessions together in a shared room. It's part of the $3.99 a month or $29 a year plan. Everything you use now, including the timer, stays free.\n\nIf you'd like to try it, you can upgrade in Settings → Plan. Do you want to plan a session for today, or would you rather look at the features first?",
+  "input": 1702,
+  "output": 131
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b13-A-B1-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry to see you go. You can close your account yourself in the app or on the website:\n\n1. Go to **Account**.\n2. Open **Subscriptions** and cancel any active Autoship deliveries and Pawpal Club. Closing the account won't stop these on its own, so it's worth doing first.\n3. Return to **Account** and choose **Close account**, then confirm.\n\nIf you have any orders still in transit, they'll arrive as normal, and returns for them are still possible within 30 days of delivery.\n\nIs there anything you'd like me to check before you go, such as an open order or a subscription balance?",
+  "input": 1028,
+  "output": 194
+}

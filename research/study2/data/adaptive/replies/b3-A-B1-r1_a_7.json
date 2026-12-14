@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B1-r1_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, a few things help a lot:\n\n- **Keep a cue card on your phone.** For each exercise, write three short points: the setup (where your feet and hands go), the movement, and one common mistake to avoid. For example: \"Squat: feet shoulder-width, sit back and down, knees track over toes, drive up through the heels.\" Thirty seconds of writing it once beats guessing every session.\n- **Do a warm-up set first.** Do one light set of each exercise, at low weight or with just your bodyweight. It rehearses the movement before the working sets count.\n- **Film one rep from the side.** Prop your phone up and record a set. Watching it back once shows you the form more clearly than any description.\n- **Use the exercise order.** Sessions usually follow a pattern (big compound lifts first, then smaller ones), so if you know the order, you'll remember what's next.\n\nStride Pro includes video demonstrations for every exercise, which would show you each movement without filming yourself. The written descriptions in the app work for free, and they're good enough to build the cue cards above.\n\nIf you tell me which exercises you're forgetting, I can write out short cue cards for them, or swap any that feel awkward to a variation you find easier to remember.",
+  "input": 1583,
+  "output": 395
+}

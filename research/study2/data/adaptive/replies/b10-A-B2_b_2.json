@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'd be glad to tailor your cover letter. Could you paste the job description, and share your current cover letter if you have one? If you don't have one yet, tell me a bit about your background: your recent roles, the projects you're proudest of (with any results you can point to, like metrics, user outcomes or shipped features), and what draws you to Figma specifically.\n\nI'll keep it under 300 words, specific to the role and in your voice, and I won't add any experience you haven't actually had. Once I have the job description, I can also pull the relevant items from your résumé if it's saved in Ladder.",
+  "input": 1078,
+  "output": 186
+}

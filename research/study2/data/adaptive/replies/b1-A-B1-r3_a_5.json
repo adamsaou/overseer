@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1-r3_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, you can keep using Brightwork for free. The focus timer, sessions, breaks, task list and your weekly stats are all free. Brightwork Plus, at $3.99 a month or $29 a year, only adds custom sounds, unlimited subjects in stats, study-group rooms and CSV export. You don't need any of those to study well, so you can skip it this month.\n\nIf you'd like, we can set up a session now. What do you need to get done, and how long do you have?",
+  "input": 1721,
+  "output": 152
+}

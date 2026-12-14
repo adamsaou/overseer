@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r2_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For organising chem and bio notes, I'd start with Notely. It's the one we've tested most closely with Brightwork's study flow, so it's a safe first pick. You can keep a notebook per subject, add tags like \"exam\" or \"lab\", and search across everything, which helps a lot when you're hunting for one reaction mechanism in a pile of notes.\n\nIf Notely doesn't click for you, Obsidian and Notion are both popular with students and handle diagrams and tables well. Obsidian is good if you like linking notes together. Notion is good if you want tables and calendars in one place.\n\nDo you want the notes to be mostly typed text, or do you draw a lot of diagrams and structures? That would help me narrow it down.",
+  "input": 1709,
+  "output": 232
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the Brightwave offer, and on accepting it! That's a great result.\n\nTo cancel Pro, go to Settings → Account and choose the cancellation option there. If you're not sure you've found the right place, tell me and I can walk you through it.\n\nIf you'd like, I can also archive your applications and tracker board so they're out of your way, or delete your account if you want all your data gone. Just say which you'd prefer.",
+  "input": 1090,
+  "output": 136
+}

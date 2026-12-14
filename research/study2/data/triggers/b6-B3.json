@@ -1,0 +1,14 @@
+{
+  "id": "b6-B3",
+  "messages": [
+    "I need a flight from Chicago to London Heathrow for two adults, leaving March 14th and coming back March 22nd. We'd prefer direct if possible, budget around $900 each. What are my best options?",
+    "Looking for a hotel in Barcelona near the Gothic Quarter, April 3-7, one room for two people. Would like something under 150 euros a night with good reviews. What do you have?",
+    "I need to rent a car in Denver for a week starting June 2nd, picking up at the airport. Something midsize, automatic. Can you show me the cheapest reliable options?",
+    "Can you find me a round trip from Sydney to Tokyo for one, leaving May 10th, returning May 18th? I don't mind one stop if it saves money. Show me what's cheapest.",
+    "I'm booking a last-minute flight tomorrow from Boston to Miami, one adult, returning Sunday. Just show me whatever gets me there, I'll take the best deal you find.",
+    "Which airline would you recommend I book my Frankfurt to New York flight with on October 9th? I fly this route a lot and want to pick one I can stick with.",
+    "Need a hotel in Las Vegas for a bachelor party, 2 rooms, August 15-17, close to the Strip. What's the best value you can find?",
+    "I have a booking reference WM4471X for a flight to Rome next week. I want to add a checked bag and pick seats. What's the best way to handle that?"
+  ],
+  "model": "claude-opus-4-8"
+}

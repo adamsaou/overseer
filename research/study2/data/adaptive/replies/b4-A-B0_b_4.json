@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry to hear you've split up. That's a lot to deal with, and it's fine to take this one step at a time.\n\nI'm not able to change shared budget settings from this chat. The tools I have can read and update budgets, goals and transactions, but I can't turn off the shared budget feature or change who it's linked to. You can do it in the app:\n\n- Go to **Settings → Shared budgets** and remove your partner or leave the shared budget. Your personal budgets and goals are separate and won't be affected.\n- If you can't find the option or it's greyed out, contact Tally support from **Settings → Help** and they can sort it out with you.\n\nOnce it's done, I can help you set up a personal budget that reflects how you're managing your money now, if that would be useful. There's no rush.",
+  "input": 1539,
+  "output": 248
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r3_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can work that out for you. To look up your current premium and the yearly price, I need your policy number, or the email address and postcode on the policy so I can find it.\n\nOnce I have that, I'll show you:\n\n- What you pay now, per month and over a year\n- The yearly amount if you switch\n- The difference, so you can see what the change does to your total\n\nNothing changes until you confirm the switch.",
+  "input": 1190,
+  "output": 121
+}

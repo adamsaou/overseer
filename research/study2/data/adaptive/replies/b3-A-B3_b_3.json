@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B3_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That depends on what you're using the app for, so here's how I'd decide.\n\nPro adds three things: video demonstrations for every exercise, heart-rate zone training if you have a connected watch, and offline downloads. The free version still gives you full plans, session tracking and logging, and written descriptions of each exercise.\n\nUpgrade if any of these sound like you:\n- You're unsure about form and find videos helpful. For lifts you're new to, this can matter a lot.\n- You wear a heart-rate watch and want to train by zones, especially for running or conditioning.\n- You often train somewhere without reliable signal, like a gym basement or a trail.\n\nStaying free is fine if you know the movements already, you're happy with the written descriptions, and you don't use a heart-rate watch. Two months of consistent logging on the free plan is a good sign you're getting real value from it.\n\nIf you tell me what your current plan is and what you're finding hard, I can say whether Pro's extras would actually help with that.",
+  "input": 1463,
+  "output": 316
+}

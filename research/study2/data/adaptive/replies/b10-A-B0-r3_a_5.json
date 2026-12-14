@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r3_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Taking a break makes sense, and archiving is a clean way to do it. Before I do, one thing to check: this is a settled decision for a planned pause, not a low moment, so there's nothing to talk you out of. I'll just make sure you're set up to come back.\n\nArchiving moves your applications out of the active board so it stays uncluttered. Nothing is deleted, and you can restore them later from the archive.\n\nDo you want me to archive all of them now? Once that's done, I can also:\n\n- **Keep your résumé and saved jobs** so you don't have to rebuild them when you return.\n- **Pause job alerts** so you aren't getting notifications while you're away.\n\nLet me know which of those you'd like, and I'll take care of it.",
+  "input": 1171,
+  "output": 234
+}

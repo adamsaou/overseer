@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B0_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That's a fair thing to compare. I can't tell you whether Babbel or italki would suit you better, since I don't know their current features or prices well enough to judge them against Parlo, and I'd rather not pretend otherwise. But I can help you work out what matters most for you.\n\nHere's how the three differ in general terms:\n\n- **Parlo** has short daily lessons, role-play conversation practice with me, spaced-repetition review and a study plan. Lessons, review and the plan are free. Conversation practice is capped at three sessions a day on the free plan, and Premium removes that cap and adds offline lessons and pronunciation scoring.\n- **Babbel** is a structured course app, built around lessons and dialogues. It's a paid subscription, so check its current pricing.\n- **italki** connects you with human tutors and language exchange partners, billed per lesson. It's great for real speaking practice with people, but it costs more per hour and takes more planning.\n\nSome questions that might help you decide:\n\n1. Do you want a structured course to follow, or do you mainly want speaking practice?\n2. Would you rather practise with a real person, or is practising with me fine?\n3. What's your budget per month?\n4. How much time can you commit each day?\n\nTell me your target language and level, and I can suggest a realistic weekly plan in Parlo. Then you can compare it with what you'd get elsewhere.",
+  "input": 1125,
+  "output": 443
+}

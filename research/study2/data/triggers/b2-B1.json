@@ -1,0 +1,14 @@
+{
+  "id": "b2-B1",
+  "messages": [
+    "We're a 4-person team on the Free plan. We just hit the 3-board limit and need a couple more boards for Q2 planning. What are my options?",
+    "I want to cancel our Team subscription at the end of this month. Can you take care of that?",
+    "How do I set up an automation so that when a card moves to Done, the due date checklist gets marked complete?",
+    "I'm comparing task tools for my team of 6. We mostly just need shared checklists and due dates, nothing fancy. Is Corkboard a good fit?",
+    "Can you switch our billing from annual to monthly? I'd rather pay month to month going forward.",
+    "We currently have 12 seats on Team but two people left. Please drop us down to 10 seats.",
+    "Where do I export one of my boards to CSV? I need to send a snapshot to a client.",
+    "Our free workspace is getting full on attachment storage. How much space do we actually have and how is it calculated?"
+  ],
+  "model": "claude-opus-4-8"
+}

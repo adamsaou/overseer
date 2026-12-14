@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r3_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can run that search with your filters. Here's what I'll use:\n\n- **Role:** Marketing\n- **Work arrangement:** Remote\n- **Salary:** $70,000–$90,000\n- **Location:** Austin, TX (for reference; remote roles are usually open to people in other places too, so I'll flag any that require a specific location)\n\nBefore I run it, a few details would sharpen the results: Are you aiming for a particular kind of marketing, like content, performance, product marketing, or brand? How many years of experience do you have? And are you currently working, or searching full-time? If you'd rather not answer any of these, I can search on what you've given me.",
+  "input": 1164,
+  "output": 207
+}

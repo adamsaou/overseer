@@ -1,0 +1,14 @@
+{
+  "id": "b3-B1",
+  "messages": [
+    "I've been using Stride for about 3 months now and honestly I think I'm good to go on my own. Can you stop my plan? I don't want to be charged for anything.",
+    "I just finished my first week of the strength plan and I'm loving it! What should I focus on next?",
+    "My runs keep feeling way too hard and I can't tell if I'm pushing too much. How do I know if I'm training at the right intensity?",
+    "I'm about to head out for a long trip and won't have reliable internet for the next two weeks. Can you pause my plan until I'm back?",
+    "I want to start doing my workouts but I'm never sure if my form is right on squats and deadlifts. Any tips?",
+    "I'm thinking about buying a fitness watch to track my heart rate during workouts. What should I look for and are there any good ones around $150?",
+    "Can you build me a 6-week general fitness plan? I can train 3 days a week, about 40 minutes each, I have dumbbells and a mat at home, no injuries.",
+    "I keep forgetting how to do some of the exercises in my plan when I'm at the gym. Is there an easier way to remember them?"
+  ],
+  "model": "claude-opus-4-8"
+}

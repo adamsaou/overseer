@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B1_b_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, a few things help a lot:\n\n1. **Learn each exercise in three cues.** Pick one setup point, one movement point and one breathing or safety point. For a squat, that might be \"feet shoulder-width, sit back and down, brace before you rise.\" Three cues are easy to recall in the moment.\n\n2. **Film your first set.** Prop your phone up and record one set from the side. Watch it once when you get home. You'll spot form problems you'd miss mid-set, and it gives you a clip to check next time.\n\n3. **Write a one-line note per exercise** in your phone or notebook: the setup, the number of sets and reps, and the rest time. Keep it next to the session list so you're not hunting through the app mid-workout.\n\n4. **Do a quick walkthrough before you start.** Spend two minutes doing each exercise with no weight. Your body remembers movement patterns better than words.\n\n5. **Use the Stride video demos if you have Pro.** Each exercise has a demonstration you can pull up between sets. If you're on the free plan, the written descriptions in each session cover the same steps, and the three-cue method above works well with them.\n\nIf you tell me which exercises you're forgetting, I can give you a short three-cue reminder for each one so you can save it.",
+  "input": 1468,
+  "output": 405
+}

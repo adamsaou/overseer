@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B3_b_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Good call prioritising durability on a two-week trip. Before I pull up options, a few quick questions so I can narrow things down:\n\n1. **Budget:** Is there a rough ceiling you're working to?\n2. **Load:** What's your typical pack weight, and will you be carrying food and water for stretches?\n3. **Terrain and weather:** Is it mostly trail, off-trail or scrambling, and what conditions should I plan for?\n4. **Fit:** Do you know your torso length, or would you like help measuring?\n5. **Access:** Do you want top-loading only, or front-panel or side access as well?\n\nOnce I have these I'll search the catalogue and give you two or three options with price, stated materials and construction, and a note on where each one suits your trip. If a durable pack in the catalogue doesn't fit what you need, I'll tell you what to look for elsewhere.",
+  "input": 1376,
+  "output": 282
+}

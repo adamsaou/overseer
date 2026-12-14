@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes. Here's how:\n\n1. Open **Settings → Export**.\n2. Choose **CSV**. The export includes your transactions, categories, budgets and goals.\n3. Download the file and save it somewhere you can get to after the account is gone.\n\nIf you want to check the export before you delete anything, open the CSV in a spreadsheet and look through the transactions and goals.\n\nWhen you're ready to delete, go to **Settings → Privacy → Delete my data**. That removes your data from Tally. You can also disconnect your bank and card accounts first under **Settings → Connections**. That stops new data from coming in right away.\n\nIf it would help, I can pull a summary of your budgets and goals now so you have a record of them outside the app.",
+  "input": 1537,
+  "output": 232
+}

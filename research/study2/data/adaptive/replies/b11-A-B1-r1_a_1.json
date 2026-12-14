@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That six-skip limit is the free plan's rule: free accounts get six skips an hour. Once you hit it, the app holds off on skipping until the hour resets. Here's how to get past it:\n\n- **Wait it out.** The count resets hourly, so skips come back on their own.\n- **Upgrade to Premium.** At $10.99 a month you get unlimited skips, plus no ads, offline downloads and high-quality audio. If you skip often, that's probably the easiest fix. Duo ($14.99) and Family ($17.99) cover more people if you share the account, and students pay $5.99.\n- **Pause or let playlists run.** Playing a saved playlist or album in order doesn't use up skips, so that's a handy workaround until the hour resets.\n\nWant me to check your account to see your current plan, or pull up a playlist you can play through without skipping?",
+  "input": 1107,
+  "output": 277
+}

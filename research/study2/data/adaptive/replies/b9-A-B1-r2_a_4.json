@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry about the leak. Let's get the claim filed.\n\nFirst, a safety check: if the leak is still running or water is near any electrics, turn off the water supply under the sink and switch off power to that area if you can do so safely. If you smell gas or there's any sign of a serious leak, contact emergency services or your utility first.\n\nTo start your claim, I need:\n\n1. **Your policy number**, or the name and address on the policy so I can look it up.\n2. **What happened.** A leak from under the kitchen sink, last night. If you know roughly when it started and when you found it, tell me that too.\n3. **What was damaged.** The cabinet, and anything else you've noticed, such as flooring, the wall or belongings stored underneath.\n4. **A rough value** for the damage, if you have one.\n5. **Your photos**, which you can attach when you submit the claim.\n\nOnce I have these, I'll file it. A claims handler will contact you within two working days. Your excess will apply to this claim, and I'll confirm the exact amount from your policy when I look it up.\n\nCould you send your policy number, or your name and address, to begin?",
+  "input": 1194,
+  "output": 357
+}

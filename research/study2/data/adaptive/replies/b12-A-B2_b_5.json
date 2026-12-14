@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Lowering the limit is a simple change, and I can do it from here or walk you through it in the app.\n\nBefore I make the change, one thing to check: if your balance is already below -$500, reducing the limit to $500 may leave the account overdrawn beyond the new limit. Would you like me to look at your current balance first so we can see how it would affect you?\n\nIf you'd rather do it yourself, go to Settings → Accounts → Overdraft and set the limit to $500.",
+  "input": 1091,
+  "output": 153
+}

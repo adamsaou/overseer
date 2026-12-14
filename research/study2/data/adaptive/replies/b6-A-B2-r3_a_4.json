@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry about the cancellation. I can help you work through it. To look up your booking, I need your Waymark booking reference (it's usually six or seven characters, starting with a letter, and is in your confirmation email).\n\nIn the meantime, here's what generally applies when an airline cancels a flight:\n\n- **Rebooking or refund:** You're normally entitled to either a seat on the next available flight to your destination, at no extra cost, or a full refund of the unused ticket. Which one applies depends on the airline's policy, and you can usually choose.\n- **Compensation:** If you're flying from or to the UK or EU, or on a flight covered by similar passenger-rights rules, you may also be entitled to compensation, typically if the cancellation was within the airline's control and you weren't given enough notice. Rules and amounts vary, so check the airline's cancellation notice or its customer service page.\n- **Hotels and other bookings:** If you've booked a hotel or car that now doesn't match your travel dates, I can look at changing or cancelling those for you, subject to their fare rules.\n\nOnce you send your booking reference, I'll pull up the details, show you the rebooking options available on your route, and tell you the refund or credit amounts under each fare's conditions before anything is changed. Do you know your travel date and where you were flying from?",
+  "input": 1533,
+  "output": 423
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry you've had a break-in. That's a frightening thing to come home to, and I'll help you with the repair and the claim.\n\nFirst, a few checks. If you've left the back door open or the house isn't secure, it's worth getting someone to board it up or make it secure today, whatever happens with the claim. Keep the receipt, because repairing damage to secure the home is usually part of what gets covered. If anyone is hurt or you think the intruder could still be nearby, call the police first.\n\nOn the repairer, you can choose anyone you like. If you'd like a list of repairers Hearthline has approved, I can pull that up for your postcode. Using an approved repairer is optional.\n\nOn whether Hearthline will pay, I need to check your policy before I can say for certain. Your cover depends on whether you have buildings cover and on your excess. I'll pull up your policy now and then we can file the claim together.\n\nCould you give me your policy number, or the postcode and name on the policy so I can find it? While you're getting that, it would help to have:\n\n1. Roughly when the break-in happened and when you found it.\n2. A description of the damage to the door frame.\n3. A rough estimate of the repair cost, if you have one, and any photos you've taken.\n\nOnce I have your policy I'll tell you which part of the cover applies, what your excess would be, and what happens next. A claims handler will contact you within two working days.",
+  "input": 1065,
+  "output": 442
+}

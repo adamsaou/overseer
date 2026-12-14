@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "\"SQ *\" is a common prefix for payments processed through Square, a payment terminal used by many small shops, cafés and online sellers. The name after it, \"BRIGHT MORNINGS\", is usually the business name the merchant set up, which may not match the shop's sign or website. So it's often a real purchase, just under an unfamiliar name.\n\nTo work out what it is, check:\n\n- **Your email and order confirmations.** Search for \"Bright Mornings\" or $43.80. Many online orders show up this way.\n- **Subscriptions and memberships.** Recurring charges from small businesses are easy to forget.\n- **People you share with.** A family member or partner may have used your card or an account linked to it.\n\nIf you find it, you're done. If you still don't recognise it after checking, I can freeze your card straight away so no more charges can go through, and start a dispute for this transaction. Freezing is reversible, so you can unfreeze it once you're sure.\n\nWould you like me to pull up the transaction details first, or freeze the card now?",
+  "input": 1114,
+  "output": 328
+}

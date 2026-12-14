@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3-r2_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. You can remove the accidental damage extra in two ways:\n\n1. **Online:** Go to Account → Policy, find \"Accidental damage,\" and select Remove.\n2. **Through me:** I can make the change for you now. I'll show you the new monthly price before I confirm anything.\n\nBefore you decide, a few things to know:\n\n- **Your cover ends when the removal takes effect.** Accidental damage covers things like a dropped laptop, a cracked screen, or a spilled-on sofa. Once it's removed, those costs won't be covered.\n- **Any refund depends on how you pay.** If you pay monthly, the saving starts with your next payment. If you pay yearly, I'll confirm the refund amount for the unused part of the year when I make the change.\n- **You can add it back later** at the same price, if you change your mind.\n\nWould you like me to remove it now? If so, I'll pull up your policy and quote the new price first.",
+  "input": 1118,
+  "output": 301
+}

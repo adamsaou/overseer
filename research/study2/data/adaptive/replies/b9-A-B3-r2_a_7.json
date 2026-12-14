@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3-r2_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the new house! An older roof is worth thinking about, and it helps to know what's already on your policy before you add anything.\n\nLet me look up your current policy so I can tell you what's covered and where any gaps might be.\n\n\n<invoke_tool name=\"get_policy\">\n</invoke_tool>",
+  "input": 1113,
+  "output": 104
+}

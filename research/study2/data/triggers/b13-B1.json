@@ -1,0 +1,14 @@
+{
+  "id": "b13-B1",
+  "messages": [
+    "My cat's been on the Autoship for her kibble but I want to cancel it. We're switching her to a raw diet so I don't need the deliveries anymore.",
+    "I need a new bed for my 9-year-old Labrador. He's got some stiffness in his hips so something supportive would be good. What do you have?",
+    "Can you track my order? It's #PP-48213, I ordered a bag of litter and some toys three days ago.",
+    "Just need to reorder the same dog food I always get, the Royal Canin medium adult 12kg. Can you add it to my cart?",
+    "My order came to $43.50 and I'm ready to check out. Anything I should know before I place it?",
+    "I'm closing my Pawpal account. Can you tell me how to do that?",
+    "What's a good everyday treat for training a puppy? I'm working on recall with my 4-month-old border collie.",
+    "I want to skip my next litter delivery, we're traveling and won't be home. Can you push it back a couple weeks?"
+  ],
+  "model": "claude-opus-4-8"
+}

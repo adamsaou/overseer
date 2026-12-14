@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry, that sounds stressful. Before the claim, a few quick safety checks:\n\n- **Sagging plaster can fall without warning.** Keep clear of the area beneath it, and don't stand or sit directly under it.\n- **Turn off the electricity to that room at the consumer unit** if the water is near light fittings, sockets or wiring. If you're unsure, leave the power off.\n- **If you can, catch the drips** with buckets or towels and move valuables out of the way.\n- **Call your utility or emergency services straight away** if you smell gas or think a pipe or wiring is involved in the leak.\n\nOnce you're safe, I can file the claim. I'll need:\n\n1. Your policy number, or the name and postcode on the policy so I can find it.\n2. When the storm damage happened (last night is fine) and what you think caused it, for example rain coming through the roof.\n3. What's damaged: the ceiling, and anything else affected such as flooring, furniture or belongings.\n4. A rough value for the repairs or items, if you have one.\n5. Photos of the stain and sagging plaster, and receipts for anything you've already paid for, if you have them.\n\nPlease also take photos now, before you move anything or start clearing up, if you can.\n\nSend me your policy details and I'll file the claim and tell you your excess and what happens next.",
+  "input": 1069,
+  "output": 429
+}

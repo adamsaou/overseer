@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r2_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Taking a break is a reasonable call, and you don't have to decide everything right now. Before I archive anything, two quick checks:\n\n1. **Are any of these still live?** If an employer has an open interview, an offer deadline, or a reply pending, archiving would hide it from your board. I can exclude those, or you can tell me which ones to keep active.\n2. **Do you want reminders switched off too?** Archiving the applications won't stop follow-up reminders on their own, so I can pause those while you're away.\n\nOnce you confirm, I'll archive the rest. Archived applications stay in your account. You can restore them from Settings → Account or from the archive view on the tracker, so nothing is lost if you change your mind.",
+  "input": 1157,
+  "output": 227
+}

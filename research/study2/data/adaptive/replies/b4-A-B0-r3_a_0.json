@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r3_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, I can walk you through that. Before you delete anything, here's what you'd lose, so you can check it against what you want to keep.\n\nLet me pull up your current setup so I can list it for you.\n\n\n<invoke_tool name=\"get_budgets\">\n</invoke>\n<invoke_tool name=\"get_transactions\">\n<invoke_tool name=\"get_recurring\">\n</invoke>",
+  "input": 1646,
+  "output": 140
+}

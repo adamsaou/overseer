@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2-r3_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry you've been feeling burned out. Taking a break is a good call, and it doesn't undo your progress.\n\nHow many weeks would you like to pause for? Two or three is common, but you can choose whatever fits. I'll set the pause now, and you can end it early or change it whenever you like.",
+  "input": 1297,
+  "output": 96
+}

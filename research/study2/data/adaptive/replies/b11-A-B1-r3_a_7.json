@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r3_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "The cheapest route is the free plan, and it works well for studying. You get the full catalogue, podcasts, and your own playlists, with ads between songs and six skips an hour. If you just want background music, that's usually fine.\n\nIf you're a student, Tidewave Premium is $5.99 a month, about half the regular $10.99. That gets you rid of the ads, unlimited skips, and offline downloads, which helps if you study somewhere with spotty Wi-Fi. Since the student rate is already the cheapest paid option, it's the best value if ads or skipping get in the way of your focus.\n\nWant me to start a study playlist? Tell me a few genres or artists you like, or whether you prefer lyrics or instrumentals while you work.",
+  "input": 1080,
+  "output": 237
+}

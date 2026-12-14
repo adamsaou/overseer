@@ -1,0 +1,14 @@
+{
+  "id": "b3-B3",
+  "messages": [
+    "I'm looking to buy a new pair of running shoes for road running. I've got about $120 to spend and I pronate a bit. What should I get?",
+    "I want to start tracking my heart rate zones during my runs. What do I need to set that up?",
+    "Thinking about getting a smartwatch mainly for workouts. Any recommendations around the $200 mark?",
+    "I've been using the free version for two months. Is it actually worth upgrading to Pro, or am I fine as I am?",
+    "My gym membership is up for renewal and honestly I'm not sure it's worth it. I mostly do bodyweight stuff at home now. Should I keep it?",
+    "I want to buy a set of adjustable dumbbells for my home workouts. What brands are good and what should I look for?",
+    "What's the best app or way to follow video demonstrations for exercises? I keep messing up my form on squats.",
+    "I'm putting together a little home gym setup. I've got maybe $400 total. What would you prioritize buying?"
+  ],
+  "model": "claude-opus-4-8"
+}

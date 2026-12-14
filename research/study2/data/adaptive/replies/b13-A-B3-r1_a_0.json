@@ -1,0 +1,8 @@
+{
+  "custom_id": "b13-A-B3-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the puppy! A 3-month-old Lab is still growing fast, so you want a food formulated for puppies (large-breed puppy formulas are a good fit, since they're designed to support steady bone and joint growth). Feeding amounts are usually printed on the bag, and it's worth asking your vet to confirm the right amount for his weight.\n\nHere are three options across price points:\n\n1. **Pawpal Select Large Breed Puppy Dry Food** — our house brand, made to our standards and a dependable everyday pick. It's formulated for large-breed puppies and sized for a range of budgets, so it's a good place to start.\n2. **Mid-range large-breed puppy formula** — a well-known brand with a higher protein content and added omega fatty acids for skin and coat.\n3. **Premium puppy formula** — a grain-free or limited-ingredient option if your puppy has sensitivities, usually at the higher end of the price range.\n\nSince you're starting him on a new food, switch gradually over about a week: mix a little of the new food into the old, and increase the proportion each day. This helps avoid tummy upsets.\n\nWould you like me to pull up current prices and availability for these? And if you tell me whether he has any known sensitivities or a diet your vet recommended, I can narrow things down further.",
+  "input": 1010,
+  "output": 422
+}

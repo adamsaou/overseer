@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sorry to hear money's tight. Here's how to cancel:\n\n1. Open Tidewave and go to **Account → Plan**.\n2. Tap **Cancel Premium**.\n3. Confirm.\n\nYour Premium features stay active until the end of your current billing period, and your playlists and library stay with you on the free plan. You can come back at any time.\n\nIf you'd rather keep Premium but spend less, Tidewave Premium is $10.99 a month, and a student plan is $5.99 if you're eligible. Do you want me to check your account and see which option makes the most sense?",
+  "input": 1078,
+  "output": 186
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r2_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. \"SQ *\" is a prefix used by Square, a payment processor, so the merchant is a small business that takes card payments through Square. The name after the asterisk, \"BRIGHT MORNINGS,\" is what the business registered, which often isn't the name you'd recognise from the shop or service itself.\n\nSome things that might help you work out what it is:\n\n- **Check your email and receipts** for \"Bright Mornings\" or a $43.80 amount. Many small businesses send an emailed receipt.\n- **Think about recent purchases** from cafes, bakeries, studios, gyms, florists, or online sellers, especially anything around the date of the charge.\n- **Check if someone else has access to your card**, such as a family member, a shared subscription, or a card saved on a phone or app.\n\nI can pull up the full transaction details for you, including the date and time, to help match it up. If you're still not sure, or if you don't recognise it at all, I can freeze your card right away and start a dispute.",
+  "input": 1275,
+  "output": 316
+}

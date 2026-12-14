@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B2-r3_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Good place to start. Let me pull the last three months of spending from your connected accounts so the first budget is based on what you actually spend, not guesses.\n\nBefore I suggest any limits, a few questions so the numbers fit your life:\n\n1. **Who shares your expenses?** Live alone, with a partner, with housemates, or with family?\n2. **How do you earn your income?** Salary, hourly or irregular pay, self-employed? Roughly how often do you get paid?\n3. **Where do you live, and how does that shape costs?** For example, rent or a mortgage, whether you have a car, and whether you commute.\n4. **Anything coming up in the next year?** A move, a new job, a trip, a child, or a big purchase.\n5. **What would you like the budget to do for you?** Stop surprises at month-end, save for something specific, or just see where the money goes?\n\nOnce I have those, I'll pull your spending and propose starting limits for your main categories. You can change any of them.",
+  "input": 1681,
+  "output": 310
+}

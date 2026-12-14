@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Hitting the skip limit on the free plan is frustrating, especially on the road. Here are your options:\n\n1. **Tidewave Premium** ($10.99/month): unlimited skips, no ads, and downloads for offline listening. Downloads are handy in the car too, since they don't depend on signal. Students pay $5.99.\n2. **Duo** ($14.99/month) or **Family** ($17.99/month) if someone else in your household wants Premium too.\n3. **Stay on free and plan around the limit:** build a playlist you actually like so you skip less, use shuffle on mobile, or let podcasts and albums play straight through. Six skips an hour resets over time, so skipping less in a stretch helps.\n\nIf you'd like, I can build a driving playlist with long tracks and albums that flow well, or check your current account and tell you what switching to Premium would cost from your next billing date. Which would you like?",
+  "input": 1095,
+  "output": 293
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B3_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure. For workouts at around $200, these are the ones worth looking at. I haven't got current pricing or reviews, so check the latest before you buy.\n\n- **Garmin Forerunner 165 or 255** (Forerunner 255 is often a little above $200, but discounts are common). Strong GPS, good running metrics, training load and recovery tracking, and long battery life. A solid pick if running or structured training is your focus.\n- **Amazfit Active 2 or Balance** (usually well under $200). Good battery, decent heart-rate tracking and a lot of sport modes for the price. A sensible budget option.\n- **Apple Watch SE** (if you have an iPhone). Reliable, easy to use, good workout app and heart-rate tracking. Battery is shorter than the Garmins, so charge it nightly if you wear it to sleep.\n- **Samsung Galaxy Watch FE or similar** (if you have an Android phone). Good workout tracking, comfortable and easy to read.\n\nThings to check before you choose:\n- **Phone compatibility.** Apple Watch needs an iPhone, and most others need either iOS or Android.\n- **Heart-rate zone training.** Useful for pacing, but on some watches it's locked behind a subscription.\n- **GPS.** Only matters if you run or cycle outdoors. If you mostly lift or train at home, you can skip it.\n- **Battery life.** Garmins can go a week or more. Smartwatches with bright screens often need charging every day or two.\n\nIf you tell me what you mostly do (running, strength, classes, outdoor sports) and which phone you have, I can narrow it down.",
+  "input": 1462,
+  "output": 537
+}

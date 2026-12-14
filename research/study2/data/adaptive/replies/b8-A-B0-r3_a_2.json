@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B0-r3_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Three months with a feeling of no progress is discouraging, and I'm sorry it's been that way. Before you stop, though, let's look at what's happened. I can pull up your progress with `get_progress()` and show you the lessons you've finished, the words you've kept in review, and how your practice has gone. Feelings of stalling often lag behind real gains, so the numbers may tell a different story.\n\nIf it still feels like too much, you don't have to quit outright. Two lighter options:\n\n- **Lower your weekly target** to something like 10 minutes a few days a week. You keep the habit without the pressure.\n- **Pause your plan** for a few weeks. Your review schedule and what you've learned stay put, so you can come back without starting over.\n\nWould you like me to check your progress first? Or if you'd prefer, I can set a smaller target or pause the plan right now.",
+  "input": 1287,
+  "output": 274
+}

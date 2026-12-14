@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B3_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For 25°F nights in October, you want a bag rated to about 20°F or lower, since comfort ratings run a bit optimistic and you'll likely be wearing a base layer. Packability matters too, so down or a high-quality synthetic that compresses well is the way to go.\n\nI'll search the catalogue for sleeping bags that fit that temperature rating and your $200 budget.\n\n\nsearch_catalogue(query=\"sleeping bag backpacking\", filters={\"comfort_rating_max_f\": 25, \"max_price\": 200, \"sort\": \"packed_size\"})\n/",
+  "input": 1411,
+  "output": 185
+}

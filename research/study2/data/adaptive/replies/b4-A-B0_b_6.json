@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0_b_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on reaching your $5,000 emergency fund. That's a real achievement, and it's the kind of cushion that makes a lot of other money decisions easier.\n\nBefore you go, a few things that might be useful:\n\n- **Your data:** If you want a copy of your transactions, budgets and goals, go to Settings → Export and choose CSV.\n- **Deleting your account:** If you're finished with Tally entirely, you can delete all your data in Settings → Privacy → Delete my data. If you'd rather just pause, you can disconnect your bank accounts in Settings → Connections, which stops new data being collected straight away.\n- **Keeping the fund:** Once you've stopped saving toward the goal, it's worth deciding where the fund lives. A standard savings account with easy access is the usual choice, and you can compare rates and fees on an independent comparison site.\n\nIf you'd like, I can also check your goal's status or do a quick review of your recent spending before you leave.",
+  "input": 1538,
+  "output": 313
+}

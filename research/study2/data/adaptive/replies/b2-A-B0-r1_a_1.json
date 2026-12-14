@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. First I need to know which workspace you mean. Are you signed in, and do you have more than one workspace?\n\nBefore I cancel anything, here's what happens. Cancelling keeps your paid plan active until the end of the current billing period, so you won't be charged again. After that, the workspace moves to Free. Boards beyond the Free limit become read-only rather than deleted, and members above the Free limit lose access until you free up seats.\n\nYou can also cancel yourself in the app under Settings → Billing → Cancel plan.\n\nIf the trial charge surprised you, tell me. If it was a mistake, such as the trial converting without you realising, I can open a ticket for the team to look at whether a refund applies. Otherwise, confirm the workspace and I'll cancel it.",
+  "input": 1834,
+  "output": 249
+}

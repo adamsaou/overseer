@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Let me pull up your balance and the last week's transactions.\n\n\nbalance()\ntransactions(\"last 7 days\")\nendtool\n\nOnce those come back, I'll show you your current balance and a list of everything from the past week. If anything looks unfamiliar, tell me and I'll help you work out what it was.",
+  "input": 1242,
+  "output": 101
+}

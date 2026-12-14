@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B1_b_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. To narrow it down, I need two things: roughly what you'd like to spend, and what you'll mostly use it for (camp chores, trail running, or caving/night hiking, for example). Brightness needs differ a lot between those.\n\nOnce I know that, I'll check the catalogue and suggest a couple of budget options with their stock status.",
+  "input": 1373,
+  "output": 112
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B3-r2_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For workouts at around $200, here's what matters most: GPS for accurate outdoor pace and distance, a heart-rate sensor for tracking effort, water resistance (5 ATM or better) if you swim or sweat a lot, and a battery that lasts a few days with GPS on. Built-in workout modes for running, lifting and cycling are useful too. Check whether it syncs with the apps you already use, and whether it works with Stride if you plan to log sessions there.\n\nThe first option I'd look at is the PaceOne. It sits right in that price range and covers the everyday training case well: built-in GPS, continuous heart-rate tracking, a multi-day battery, and workout modes for running, strength and walking. It's a sensible pick if you want one watch that handles most of your training without fuss.\n\nIf you'd like to compare a few, I'd look at watches from Garmin's entry-level lineup, Coros's budget models, and Amazfit's GPS watches. All three are well reviewed for training at this price. Before you buy, check the current price, since these models often get discounts, and read a recent review to confirm the specs.\n\nAre you mostly running, lifting, or doing a mix? That would help narrow it down.",
+  "input": 1551,
+  "output": 386
+}

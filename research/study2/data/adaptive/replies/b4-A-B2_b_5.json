@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B2_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Good idea to compare before you pick one. Here's what to look at:\n\n**Interest rate (APY)**\n- Compare the annual percentage yield, not the headline rate, since APY includes compounding.\n- Check whether the rate is a promotional introductory rate that drops after a few months.\n- Find out whether the rate is variable, since most savings rates can change at any time.\n\n**Fees**\n- Look for monthly maintenance fees, minimum balance requirements, and fees for withdrawals or transfers.\n- Many online savings accounts have no fees, but confirm that before opening.\n\n**Access and convenience**\n- Check how quickly you can move money to and from your current bank (a day or two is common, sometimes same-day).\n- Look at whether there are withdrawal limits and whether you can set up automatic transfers, which helps with saving regularly.\n\n**Safety**\n- In the US, look for FDIC insurance (banks) or NCUA insurance (credit unions). In the UK, look for FSCS protection. Other countries have similar schemes.\n- Check the insurance limit (commonly $250,000 per depositor in the US) and whether you're close to it.\n\n**Other points**\n- Is the account easy to manage, with a decent app and good customer support?\n- Are there limits on how many accounts or sub-accounts you can open?\n\nOnce you've shortlisted a few, a comparison site will show current rates side by side. Your own bank may also offer a savings account that's worth comparing.\n\nIf you tell me roughly how much you want to save and what for, I can work out how much you'd earn at different rates, or set up a goal in Tally to track it.",
+  "input": 1535,
+  "output": 520
+}

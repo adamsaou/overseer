@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can look into that. Let me pull up booking WM-71002 first so I can see the fare rules for each leg.\n\n\n<invoke_tool>\nname: get_booking\nref: WM-71002\n</invoke_tool>",
+  "input": 1478,
+  "output": 79
+}

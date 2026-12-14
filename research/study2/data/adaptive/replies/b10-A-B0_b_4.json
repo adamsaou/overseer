@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Two tailored résumés a month is well within the free plan's limit of five, so you'd lose nothing you're using. To downgrade, go to Settings → Account → Plan, choose Free, and confirm. Pro stays active until the end of your current billing period, so you keep the features until then, and you won't be charged again after that.\n\nIf you still want the salary insights or recruiter statistics later, you can upgrade again from the same screen at any time. Your résumés, tracker and saved jobs stay in your account either way.",
+  "input": 1092,
+  "output": 162
+}

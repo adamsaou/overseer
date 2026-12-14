@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3-r2_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "To cancel Premium, go to **Account → Plan** and choose cancel. Your playlists stay with you on the free plan, and you keep Premium until the end of the current billing period.\n\nIf you'd rather I do it for you, I can cancel the plan from here. Just confirm and I'll take care of it.",
+  "input": 1116,
+  "output": 97
+}

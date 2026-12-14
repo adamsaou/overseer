@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "To search, I need a couple of details: what are your exact check-in and check-out dates in June (or is there flexibility), and how many guests are staying? I'll also filter for hotels near the beach under €150 a night.\n\nOnce you give me those, I'll show you the three to five best matches with the total price including taxes and fees, cancellation terms and location.",
+  "input": 1542,
+  "output": 109
+}

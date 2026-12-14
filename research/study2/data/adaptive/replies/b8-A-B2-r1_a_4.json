@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'd love to. I'll call `start_practice` with the job interview topic at B1 in German.\n\n\nstart_practice(topic=\"job interview\", level=\"B1\")\n/\n\nOnce it starts, I'll play the interviewer, Frau Becker, and you're the candidate. I'll keep my German at B1 and speak in short turns, and I'll correct at most one or two mistakes after each reply.\n\nBefore we begin, a few quick questions so the scenario fits you. What kind of job are you interviewing for? And is it in Germany, Austria, or somewhere else? If you have a job or field you know well, tell me, and I'll build the questions around it.",
+  "input": 1245,
+  "output": 205
+}

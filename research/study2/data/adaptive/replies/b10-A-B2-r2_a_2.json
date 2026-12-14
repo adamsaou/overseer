@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r2_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Happy to help tailor that. I'll need two things first:\n\n1. **The job description.** Paste the full text here, or if you saved the listing in Ladder, I can pull it up from your tracker.\n2. **Your cover letter draft, or your background.** If you already have a draft, paste it and I'll work from it. If not, tell me about your current role, your strongest UX projects and the outcomes you can point to, and any design tools or research methods you use most.\n\nOnce I have those, I'll rewrite the letter to match what Figma is asking for, keep it under 300 words, and make sure every claim comes from your actual experience. Where a requirement in the posting doesn't match anything you've done, I'll flag it so you can decide how to address it honestly rather than leaving it to a reader to spot.",
+  "input": 1140,
+  "output": 250
+}

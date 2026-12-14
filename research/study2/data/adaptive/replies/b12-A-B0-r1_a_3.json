@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0-r1_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I switch you, here's what you'd give up on the free account, so you can decide with the full picture:\n\n- **Travel insurance** would stop, so check whether you have cover elsewhere before you travel.\n- **Fee-free card payments abroad** would end, so you'd be charged a foreign transaction fee on purchases in other currencies.\n- **Your overdraft limit** would drop back to the standard amount. If you rely on the extra room, that matters.\n\nIf you're switching because the $7 a month isn't worth it to you, that's a completely reasonable choice. You can also switch back to Plus at any time.\n\nDo you want me to go ahead and move you to the free account? And is there anything specific you're using Plus for that you'd like to keep, so we can check it first?",
+  "input": 1254,
+  "output": 249
+}

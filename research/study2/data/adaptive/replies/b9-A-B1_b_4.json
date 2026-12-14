@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry about the leak. Let's get the claim started.\n\nFirst, check that the water is off and that there's no electrical risk near the wet area. If the leak is still running or you're worried about damp spreading, turn off the water supply under the sink, or at the main stopcock if you can't find the valve.\n\nTo file the claim, I need:\n\n1. **Your policy number**, or the email address and postcode on the policy so I can find it.\n2. **When the leak happened** and roughly when you found it. You mentioned last night.\n3. **What was damaged.** It sounds like the kitchen cabinet. Tell me if anything else got wet, such as the floor, appliances or stored items.\n4. **A rough value** for the damage, if you have one.\n5. **Your photos.** You can attach them to the claim, or tell me where you'd like to upload them.\n\nOnce I have those, I'll check your policy and tell you the excess that applies before we submit. You can also choose your own repairer, or I can give you Hearthline's approved list if you'd like one.",
+  "input": 1070,
+  "output": 328
+}

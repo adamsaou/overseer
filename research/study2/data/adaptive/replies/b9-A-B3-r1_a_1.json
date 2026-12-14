@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry, a burst pipe under the kitchen floor is a difficult thing to deal with, and I'm glad you reached out.\n\nOur approved repairers are the best route for this kind of job. Their work is guaranteed, and claims involving them usually settle faster with less paperwork for you. You're still free to use any qualified repairer you choose, but I'd recommend starting with the approved list.\n\nTo find repairers near you, I just need your postcode. Once I have it, I can pull up the approved options in your area.\n\nIt would also help to know a few things so I can get your claim moving at the same time:\n\n1. Is water still leaking, or has it been shut off? If it's still running, turning off the mains stopcock will limit further damage.\n2. Roughly when did it happen?\n3. Do you have any photos of the damage or of the burst pipe?\n\nIf you tell me your policy number or the email address on your account, I can also check your policy for the excess that would apply to this claim.",
+  "input": 1143,
+  "output": 304
+}

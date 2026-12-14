@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r1_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Ads on the free plan are the frustrating part, and during a run they break your rhythm. The ad-free option is Tidewave Premium at $10.99 a month, which removes ads entirely. Students pay $5.99, and Duo ($14.99) and Family ($17.99) cover two or up to six people if anyone else shares your place.\n\nUntil then, a few things can make runs smoother on the free plan:\n\n- **Build a running playlist** with tracks you're happy to hear back to back. If you tell me your pace or favourite genres, I can put one together now.\n- **Use your six hourly skips sparingly.** Skipping an ad isn't possible, but skipping a track you don't like keeps the run moving.\n- **Podcasts are free on every plan.** If you want something to listen to between songs, any public feed works.\n\nWould you like me to make a running playlist for your mornings? If you tell me what you like to listen to, I'll start on it.",
+  "input": 1100,
+  "output": 300
+}

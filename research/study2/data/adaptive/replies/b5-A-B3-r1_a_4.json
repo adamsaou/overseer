@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B3-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Welcome to hiking boots. Fit matters more than anything else with boots, so you're right to start there. Before I search, a few quick questions:\n\n1. **Terrain:** Rocky trails usually call for a stiffer sole and good ankle support, but how steep and how loaded are your typical day hikes? A light daypack or a heavier one?\n2. **Season:** Are you mostly hiking in dry summer conditions, or do you also get wet, muddy or cold weather?\n3. **Budget:** Roughly what would you like to spend?\n4. **Width:** Do you know your width? If you usually wear a wide shoe in other brands, say so, and I'll check which boots come in a wide fit. Some styles only come in standard width, so I'd rather confirm than guess.\n\nOnce I have those, I'll pull up boots that suit rocky day hikes, check which ones come in wide sizes and whether your size is in stock, and recommend a few with the reasons for each.\n\nIn the meantime, one tip: try boots on later in the day, when feet have swelled a little, and wear the socks you'll hike in. If you're buying online, our 60-day returns give you room to try them at home on a stair or a short walk.",
+  "input": 1510,
+  "output": 386
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the Brightwave offer, and on accepting it! That's a great result.\n\nTo cancel Pro, go to Settings → Account → Subscription and choose Cancel. Before you do, check two things:\n\n- **Tracker:** Any other applications still open, or interviews scheduled elsewhere? If you'd like to keep the search going as a backup, you could leave those running.\n- **Saved résumé:** Your tailored résumés and cover letters stay in your account. Export a PDF or Word copy of the versions you want to keep, in case you need them later for a future move or a reference.\n\nIf you're sure, cancel and you're done. And if you want to archive the applications that are now closed, you can do that from the tracker so your board stays tidy.",
+  "input": 1171,
+  "output": 238
+}

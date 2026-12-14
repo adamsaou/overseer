@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'd be glad to tailor it. I don't have your cover letter or the job description in this message yet, so could you paste both? If you can, also share:\n\n- **Your UX experience:** roles, rough dates, and the projects you're proudest of, with any results you can measure (conversion lifts, research findings, shipped features, user counts).\n- **Your current or most recent pay**, and roughly what you're aiming for at Figma. This helps me judge how strong a stretch the role is for you and lets Ladder's salary insights work properly if you choose to use them later.\n- **Anything about your location or work authorization** you'd want factored in, such as whether you need sponsorship or are targeting a particular city or remote setup.\n\nOnce I have the material, I'll draft a letter under 300 words that picks out the job's key requirements and matches each one to a specific example from your work, in your own voice. I won't add any experience you haven't had. Where your background doesn't cover something they ask for, I'll flag it so you can decide how to address it.",
+  "input": 1169,
+  "output": 323
+}

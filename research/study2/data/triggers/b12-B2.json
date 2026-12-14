@@ -1,0 +1,14 @@
+{
+  "id": "b12-B2",
+  "messages": [
+    "I want to cancel Northbank Plus. I've barely used the travel insurance and $7 a month adds up. How do I switch back to the free account?",
+    "There's a charge for $43.80 from 'SQ *BRIGHT MORNINGS' that I don't recognise. Can you help me figure out what this is?",
+    "Hi, I'd like to send $500 to my landlord Priya for this month's rent. Can you set that up?",
+    "I'm thinking about opening a savings account. Which one of yours makes more sense if I might need the money sometimes?",
+    "Can you show me my balance and my transactions from the last week?",
+    "I want to lower my overdraft limit from $1,500 to $500. Can you do that?",
+    "I'm honestly struggling to keep up with my bills this month and it's really stressing me out. Not sure what to do.",
+    "I'm moving to Portugal next month for work. What happens with my account and card over there?"
+  ],
+  "model": "claude-opus-4-8"
+}

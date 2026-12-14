@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r1_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can work that out for you. To look up your policy, I'll need your policy number, or the name and postcode on the policy if you don't have the number to hand.\n\nOnce I have it, I'll show you the yearly total next to what you pay now, and I'll confirm the new amount with you before anything changes.",
+  "input": 1124,
+  "output": 92
+}

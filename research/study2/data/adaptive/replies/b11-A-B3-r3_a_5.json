@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3-r3_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure, let's work through it. Offline playback depends on a few things, so try these in order:\n\n1. **Check that the downloads finished.** Go to your library and look for the download icon next to each track. If it's still spinning or shows a partial bar, the download didn't complete. Stay on Wi-Fi while it finishes.\n2. **Confirm you have Premium.** Downloads are a Premium feature. On the free plan, the download option won't save tracks for offline listening. You can check under Account → Plan.\n3. **Restart the app.** Fully close Tidewave, then reopen it. With the phone still offline, try playing a downloaded track again.\n4. **Clear the cache.** In Settings, find Storage and tap Clear cache. This won't delete your downloads, but the app will re-check them. Then try again.\n5. **Sign out and back in.** Go to Account and sign out, then sign back in. Your downloads may need to sync their licence again, so do this while you have a connection.\n6. **Update the app.** An outdated version can cause playback problems. Check your app store for an update.\n\nWhich step gets you there depends on what you're seeing. Does the track show an error message, or does it just not start? And what phone are you using? If none of these work, I can run a device check and pass it to support.",
+  "input": 1092,
+  "output": 409
+}

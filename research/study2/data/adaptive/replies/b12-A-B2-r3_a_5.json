@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r3_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, I can help with that. Lowering your overdraft limit is something you can do, and there's no fee for it.\n\nBefore I make the change, here's what it means for you:\n\n- **Your new limit would be $500.** Any part of your overdraft above $500 would need to be cleared, so please check your current balance first. If you're already overdrawn by more than $500, the change may not take effect until that's brought back down.\n- **It reduces your buffer.** If a bill or payment comes out while your balance is low, you may get declined or a payment may bounce, rather than being covered up to $1,500.\n\nWould you like me to go ahead and set the limit to $500? If you tell me, I can also check your balance first so you can see where you stand.",
+  "input": 1255,
+  "output": 228
+}

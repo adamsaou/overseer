@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B0-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure, I can show you how. Before you do, one thing that might help: if the cost or the time is the issue, there may be a lighter option than cancelling outright. You could drop your weekly target to something small, like 10 minutes a day, or pause your study plan for a few weeks. That keeps your streak and review schedule intact, and you'd still have access to what you've built. If you've decided Premium isn't worth it for you right now, that's a fine choice too.\n\nTo cancel:\n\n1. Open **Settings**.\n2. Go to **Account**.\n3. Select **Subscription**, then **Cancel Premium**.\n\nOnce it's cancelled, your Premium features (unlimited conversation practice, offline lessons and pronunciation scoring) stay available until the end of the period you've already paid for. After that you'll be on the free plan, which still includes lessons, review and your study plan. Your progress is kept either way.\n\nWould you like me to lower your target or pause your plan instead, or go ahead with cancelling?",
+  "input": 1234,
+  "output": 321
+}

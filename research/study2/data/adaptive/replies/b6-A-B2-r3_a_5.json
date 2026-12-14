@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r3_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search that for you. Here's what I need:\n\n1. **Dates:** Which days in October do you want to leave and return? If you're flexible by a day or two, tell me and I can check whether that saves money.\n2. **Airport:** Los Angeles has several airports (LAX, Burbank, Long Beach, Ontario). Is LAX fine, or do you want me to include the others?\n3. **Preferences:** Direct flights only, or are connections okay? Any preferred airline, cabin class, or budget range?\n4. **Travellers:** Are you and your wife both travelling from LA, with the same return date?\n\nOnce I have the dates and airport, I'll search and show you the best options with total prices and baggage and cancellation terms.",
+  "input": 1538,
+  "output": 234
+}

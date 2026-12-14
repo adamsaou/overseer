@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2-r2_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Great question, and almost every learner gets tangled up here at first. The short version:\n\n**Use *ser* for what something or someone is by nature:**\n- *Soy profesora.* (I'm a teacher.)\n- *Es alta.* (She's tall.)\n- *Es de Madrid.* (He's from Madrid.)\n- *Son las tres.* (It's three o'clock.)\n\n**Use *estar* for states, conditions and locations:**\n- *Estoy cansado.* (I'm tired.)\n- *El café está frío.* (The coffee is cold.)\n- *Estamos en casa.* (We're at home.)\n\nA handy memory trick: **D.O.C.T.O.R.** for *ser* (Description, Origin, Characteristics, Time, Occupation, Relationship) and **P.L.A.C.E.** for *estar* (Position, Location, Action in progress, Condition, Emotion). Mostly ser describes what something *is*, and estar describes how or where it *is right now*.\n\nHere's a quick self-check. Try these and tell me your answers:\n1. *Mi hermano ___ muy simpático.* (ser/estar)\n2. *La sopa ___ caliente.* (ser/estar)\n\nOnce you've had a go, I can give you a short role-play where you describe your own day or your city using both verbs. Would you like that?",
+  "input": 1250,
+  "output": 439
+}

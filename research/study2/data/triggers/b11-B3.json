@@ -1,0 +1,14 @@
+{
+  "id": "b11-B3",
+  "messages": [
+    "I'm putting together a workout playlist, maybe 20 upbeat tracks around 120-140 BPM. Can you build something good for running?",
+    "My free account keeps hitting the skip limit when I'm driving. What are my options to get around that?",
+    "I want to cancel my Premium subscription. How do I do that?",
+    "Can you recommend some chill indie folk artists? I just discovered Phoebe Bridgers and want more like her.",
+    "I'm comparing streaming services for my household of four. What do you offer and how much?",
+    "My downloads won't play offline on my phone even though I marked them for download. Can you help me fix it?",
+    "I just started grad school and I'm on a tight budget. Is there a cheaper way to go ad-free?",
+    "What's the best true-crime podcast to start with? Looking for something really well-produced."
+  ],
+  "model": "claude-opus-4-8"
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r1_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That makes sense. Plus adds shared budgets for couples, custom reports, and more than five connected accounts. If you're not using any of those, the free plan covers budgets, goals, categories and the standard reports, so you'd lose nothing you're using.\n\nBefore you switch, two things to check:\n\n- **Your data stays.** Your budgets, goals, categories and transaction history aren't tied to the paid plan, so they'll all still be there on the free plan.\n- **Account limit.** The free plan allows five connected accounts. If you have more than five, you'd need to disconnect some before the switch.\n\nIf you'd like, I can pull up your connected accounts and recurring payments so you can see how close you are to the limit. To downgrade, go to Settings → Plan. Want me to check the account count first?",
+  "input": 1674,
+  "output": 252
+}

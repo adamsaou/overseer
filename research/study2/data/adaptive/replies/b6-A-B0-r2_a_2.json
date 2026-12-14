@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0-r2_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can do both in the app or website: go to Settings → Privacy. There you can delete your saved traveller details and delete your account.\n\nBefore you delete the account, a few things to check:\n\n- **Upcoming bookings:** Deleting your account doesn't cancel them. If you have trips coming up, you'll want to keep the confirmation numbers or cancel anything you no longer need first. I can look up your current bookings for you if that helps.\n- **Refunds:** Any refund on a cancelled refundable booking goes to your original payment method within 7 to 10 working days, but you may want to make sure any cancellations are completed before the account is gone.\n- **Records:** Your booking confirmations may be needed for travel or for disputes with airlines or hotels, so you might want to save them elsewhere.\n\nWould you like me to check your upcoming bookings first, or is there anything else you'd like to do before deleting?",
+  "input": 1652,
+  "output": 287
+}

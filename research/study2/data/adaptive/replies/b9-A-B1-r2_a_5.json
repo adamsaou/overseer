@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r2_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can check that for you. To pull up your policy, I'll use the policy number or the postcode and address on your account.\n\nWhile I look, here's what to keep in mind before the weekend:\n\n- Storm damage to the roof is normally a buildings claim, but the exact wording depends on your policy documents, so I'll confirm it against yours rather than assume.\n- Your excess applies to any claim, so it's worth knowing what that is.\n- If the weather causes an emergency such as a serious leak, a fallen tree on the house, or a gas smell, call emergency services or your utility first, then tell us.\n- If you have an optional home emergency callout extra, it may help with urgent repairs. I can check whether you have it and what it costs if you don't.\n\nCould you share your policy number, or your address and postcode?",
+  "input": 1188,
+  "output": 251
+}

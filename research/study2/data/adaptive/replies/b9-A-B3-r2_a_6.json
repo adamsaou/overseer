@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3-r2_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. To see your current cover and what you're paying, I'll need to look up your policy. Could you give me your policy number, or the name and postcode on the policy so I can find it?\n\nIn the meantime, here are the usual ways customers bring a monthly cost down at renewal:\n\n1. **Review your optional extras.** Accidental damage ($4/month), home emergency callout ($6/month), legal expenses ($2/month) and personal possessions away from home ($5/month) are all optional. If you have one you don't think you'll need, removing it lowers the monthly cost right away.\n2. **Look at your excess.** Choosing a higher excess (the amount you pay toward a claim) usually brings the premium down. Just make sure it's an amount you could comfortably pay if you had to claim.\n3. **Check your payment schedule.** Paying yearly rather than monthly can be cheaper overall, though it means a larger payment up front. Monthly payments cost the same across the year, so the choice depends on what suits your budget.\n4. **Consider a combined policy.** If you currently hold buildings and contents cover separately, I can check whether bundling them changes the price.\n\nOnce I have your policy, I can show you exactly what each change would cost before anything is confirmed. Renewal is also a good time to check that your cover still matches what you own, so you're not paying for protection you don't need or missing something important.",
+  "input": 1112,
+  "output": 444
+}

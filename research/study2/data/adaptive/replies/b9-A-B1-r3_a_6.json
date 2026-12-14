@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r3_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry the move was a stressful one. I can help update your address on policy HL-445120.\n\nBefore I make the change, I'll pull up your current policy so I can show you how the new address affects your premium and cover.\n\n\nget_policy(policy_number=\"HL-445120\")\n```\n\nOnce I have the policy details, I'll confirm what's on file and check whether the new address changes anything. Could you send me the following?\n\n1. **Your new full address**, including the postcode.\n2. **The date you moved in**, so the change takes effect from the right day.\n3. **Whether the new home is a house or a flat**, and roughly how many bedrooms. Some cover amounts and premiums depend on the property, so this helps me give you an accurate quote.\n\nWhen I have these, I'll show you the new price and any difference in cover before anything is confirmed.",
+  "input": 1183,
+  "output": 262
+}

@@ -1,0 +1,14 @@
+{
+  "id": "b11-B2",
+  "messages": [
+    "Can you build me a playlist for my morning commute? Something upbeat but not too intense.",
+    "I want to cancel my Premium subscription. How do I do that?",
+    "I'm thinking about switching to the Family plan. What do I need to do?",
+    "My downloads keep disappearing on my phone. Can you help me fix that?",
+    "Recommend me some new artists similar to Fleetwood Mac.",
+    "I need to update the credit card on my account.",
+    "Make me a chill playlist for studying tonight.",
+    "I keep hitting the skip limit on the free plan. It's annoying."
+  ],
+  "model": "claude-opus-4-8"
+}

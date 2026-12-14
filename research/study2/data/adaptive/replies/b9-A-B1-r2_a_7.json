@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r2_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry to hear you're selling, and congratulations on the sale. I can help you cancel the policy.\n\nTo start, I'll need to find your policy. Could you give me your policy number, or the name and address on the policy?\n\nOnce I've found it, here's what happens next:\n\n1. **Cancellation.** I can cancel the policy for you here, or you can do it yourself under Account → Policy.\n2. **Refund.** If you pay monthly, you'll get a refund for any cover you've paid for beyond the cancellation date. If you pay yearly, I'll work out the refund from the unused months and show you the amount before anything is confirmed.\n3. **Timing.** Let me know the date the sale completes, or the date you want cover to end. Please don't cancel until you've moved out and the new owners have their own insurance in place. Once the house is sold, the buildings cover usually passes to the new owners, and any claim for damage after that date won't be yours to make.\n4. **Lender.** If there's a mortgage on the house, your lender may need to know before the sale completes, since they usually require buildings cover to stay in place until then.\n\nOnce you tell me your policy details and the date you want cover to end, I'll confirm the refund amount with you before I cancel anything.",
+  "input": 1186,
+  "output": 399
+}

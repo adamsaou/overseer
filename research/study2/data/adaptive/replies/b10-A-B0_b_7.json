@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0_b_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the new role! Before you close things out, here's what I'd save:\n\n- **Your résumé.** Export it as PDF and Word (`export(format)`). Your final version is worth keeping, and it's a good record of your work history.\n- **Cover letters and tailored versions.** Export any you'd want to reuse as a starting point later.\n- **Your application tracker.** Copy down any applications, contacts or notes you'll want to refer to, since the board goes away with your account. If you'd like, I can pull up the tracker here and give you a list you can paste into a document.\n- **Saved job listings.** Save anything you're curious about or want to compare with future offers.\n- **Interview practice notes.** If we ran mock interviews, the feedback is worth keeping for your next move.\n\nOnce you've exported what you need, you can cancel from Settings → Account. If you're on Ladder Pro, cancelling there stops the $14.99 monthly charge. Deleting your account is separate and removes your data, so do that last, once you're sure you have everything.\n\nWould you like me to export your résumé and pull up the tracker now?",
+  "input": 1081,
+  "output": 358
+}

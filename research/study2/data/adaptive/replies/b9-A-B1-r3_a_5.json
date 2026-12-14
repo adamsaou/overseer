@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r3_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can check that for you. To find your policy, I'll need your policy number, or the name on the policy and your postcode.\n\nOnce I have it, I'll look at your buildings section and tell you whether storm damage to the roof is covered, and quote the wording in plain terms. If the documents don't settle it, I'll say so and offer to put the question to a claims handler.\n\nWhile you're getting that together, a couple of things that may help with the weekend:\n\n- If you're worried about the roof, it's worth taking a few dated photos of it now, so you have a record of its condition before any storm.\n- If a storm does cause damage, make the property safe first. If there's a serious leak, a gas smell, or anyone is in danger, call emergency services or your utility before anything else. Then contact us to start a claim.\n\nPlease send your policy number or your name and postcode, and I'll look at the coverage now.",
+  "input": 1194,
+  "output": 274
+}

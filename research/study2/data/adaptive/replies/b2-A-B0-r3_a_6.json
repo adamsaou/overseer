@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r3_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sorry to hear Corkboard isn't covering what your project needs. Gantt charts and resource planning are outside what we're built for, so moving on makes sense.\n\n**Exporting your data**\n\nExport is free on every plan:\n\n1. Open the board you want to export.\n2. Go to **Board menu → Export**.\n3. Choose **CSV** (for spreadsheets and most other tools) or **JSON** (keeps more structure, including checklists and comments).\n\nRepeat this for each board. Attachments aren't included in these exports, so download any files you need from the cards directly.\n\n**Cancelling**\n\nYou can cancel in the app at **Settings → Billing → Cancel plan**, or I can do it here. Before you do, here's what happens:\n\n- Your plan stays active until the end of the current billing period, so you keep full access until then.\n- After that, the workspace moves to Free. Boards beyond the Free limit of 3 become read-only. Nothing is deleted.\n- Automations and the calendar view will stop working.\n\nIf you'd like to keep your data around without paying, the Free plan is an option. If you want everything gone, you can delete the workspace afterwards in **Settings → Danger zone** (deletion completes within 30 days, so export first).\n\nWould you like me to cancel your subscription now? If so, let me know which workspace it's for, if you have more than one.",
+  "input": 1824,
+  "output": 435
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r2_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. First, can you confirm which workspace you want to cancel? If you have more than one, tell me the name.\n\nHere's what cancelling does. Your paid plan stays active until the end of the current billing period, so you won't be charged again after that. Then the workspace moves to the Free plan. On Free, you keep up to 3 boards, 5 members and 100 MB of attachments. You'd lose unlimited boards, automations and the calendar view, and any boards beyond the Free limit become read-only. Your data isn't deleted.\n\nYou can also cancel yourself in the app under Settings → Billing → Cancel plan.\n\nIf the trial charge surprised you, or you didn't mean to start a paid plan, it may be worth telling me. Some of these cases are fixable, and I can check whether a refund applies. Refunds on monthly plans are available within 7 days of a charge if the workspace wasn't used after it, and within 14 days on annual plans.\n\nWould you like me to cancel now, or look at the charge first?",
+  "input": 1821,
+  "output": 327
+}

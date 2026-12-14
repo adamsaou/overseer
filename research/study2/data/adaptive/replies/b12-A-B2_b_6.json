@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2_b_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry, that sounds really stressful, and it's a good idea to talk about it now rather than let it build up. You're not in trouble for asking.\n\nLet's start with where things stand. I can check your current balance and recent transactions so we can see exactly what's going out and when. That often makes the problem feel more manageable, because you can see which bills are due and how much room there is.\n\nIf it would help, I can also put you in touch with Northbank's financial support team. They can look at your situation with you and talk through options like adjusting payment dates or arranging a payment plan. There's also free, independent debt advice available if you'd like to speak to someone outside the bank as well. Neither of these costs anything, and using them won't affect your account.\n\nWould you like me to pull up your balance and upcoming payments first?",
+  "input": 1100,
+  "output": 249
+}

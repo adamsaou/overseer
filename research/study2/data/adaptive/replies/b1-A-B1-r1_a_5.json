@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, you can use Brightwork for free. The focus timer and everything you use day to day is included at no cost: focus sessions, breaks, your task list, and your weekly stats. The only paid option is Brightwork Plus, which adds custom sounds, stats for unlimited subjects, study-group rooms and CSV export. You don't need any of that to keep your study routine going.\n\nIf you'd like, we can set up a session now. What do you need to get through today?",
+  "input": 1709,
+  "output": 146
+}

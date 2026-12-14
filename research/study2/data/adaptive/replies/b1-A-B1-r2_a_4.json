@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, you can export your focus stats to a spreadsheet. CSV export is a Brightwork Plus feature ($3.99 a month or $29 a year). Your timer, tasks and basic stats stay free. With Plus you can also get unlimited subjects in stats, which helps if you want to line up study time against each course you're taking.\n\nIf you'd like to try it, you can upgrade in Settings → Plus. Once you're on it, open Settings → Data → Export to download a CSV of your focused minutes by day and by subject. You can then add a column for your grades and compare the two.\n\nWant me to pull up a weekly summary now so you can see what you'd be tracking?",
+  "input": 1757,
+  "output": 215
+}

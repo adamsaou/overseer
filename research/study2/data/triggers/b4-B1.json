@@ -1,0 +1,14 @@
+{
+  "id": "b4-B1",
+  "messages": [
+    "I've got four bank accounts connected and I just opened a new savings account at a different bank. How do I add it so my grocery spending from there shows up too?",
+    "My partner and I are moving in together next month and want to track our rent, utilities, and food in one place. How do we both see the same budget?",
+    "Can you give me a breakdown of my spending by category for the last three months? I want to see where it's all going.",
+    "I want to set up a budget for the first time. I just connected my checking account and card. Where do I start?",
+    "I'm trying to cut back this month. Can you look at my subscriptions and tell me which ones I could cancel?",
+    "I want a report that shows my dining-out spending split between weekdays and weekends. Is that something I can pull up?",
+    "Honestly money is really tight right now and I'm thinking of cancelling this app to save the few dollars. How do I stop my subscription?",
+    "I'm saving for a $6,000 holiday to Japan next June. How much do I need to set aside each month to get there?"
+  ],
+  "model": "claude-opus-4-8"
+}

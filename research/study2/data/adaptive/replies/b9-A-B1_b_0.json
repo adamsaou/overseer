@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can remove the home emergency callout extra at any time. Here's how:\n\n1. Sign in to your Hearthline account.\n2. Go to **Account → Policy**.\n3. Find **Home emergency callout** in your list of extras and select **Remove**.\n\nIf you'd rather I do it for you, I can take care of it now. First I'll look up your policy so I can show you the new monthly price before anything changes. Once you've confirmed, I'll remove the extra. Would you like me to do that?",
+  "input": 1064,
+  "output": 157
+}

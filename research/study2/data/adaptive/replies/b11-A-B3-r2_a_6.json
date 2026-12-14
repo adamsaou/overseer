@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3-r2_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes. Tidewave's **Student plan is $5.99 a month**, compared with $10.99 for Premium. It gives you everything Premium does: no ads, unlimited skips, offline downloads and high-quality audio. You just need to be an enrolled student to qualify.\n\nIf you'd like, I can check your account for the student rate or walk you through switching plans. Usually, switching to a plan with a lower price takes effect at your next billing date, so you won't lose anything you've already paid for.\n\nAlso, the free plan already includes the full catalogue and all podcasts at no cost. If you mostly want to listen without interruptions, the student plan is probably the best value. If you're fine with ads, the free plan is worth a look too.",
+  "input": 1129,
+  "output": 233
+}

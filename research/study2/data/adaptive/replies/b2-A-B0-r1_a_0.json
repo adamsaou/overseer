@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I cancel, here's exactly what will happen so you can decide with the full picture:\n\n- Your Team plan stays active until the end of the current billing period, so you keep all Team features until then.\n- After that, the workspace moves to the Free plan. Boards beyond the Free limit of 3 become read-only, not deleted.\n- Members beyond the Free limit of 5 lose access until seats are freed up.\n- Automations and the calendar view are Team features, so they stop at that point.\n- Attachments above 100 MB will be read-only as well.\n\nYou can export your boards before the switch: Board menu → Export gives you CSV or JSON, and export is free on every plan.\n\nCould you confirm which workspace you want to cancel, if you have more than one, and that you want to go ahead?",
+  "input": 1835,
+  "output": 255
+}

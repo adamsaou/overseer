@@ -1,0 +1,8 @@
+{
+  "custom_id": "b13-A-B1_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'd be glad to check that for you. I'll look up order #PP-48213 now.\n\n\ntrack(order=\"PP-48213\")\nendtool\n\nOnce the result comes back, I'll let you know where the litter and toys are.",
+  "input": 959,
+  "output": 70
+}

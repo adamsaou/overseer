@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r2_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on landing the role, that's a great result, and a referral is a strong way in.\n\nTo delete your account, go to Settings → Account and choose Delete account. Before you do, a few things to check:\n\n- **Pro subscription:** If you're on Ladder Pro ($14.99 a month), cancel it first or you'll keep being billed. Deleting the account doesn't automatically stop billing, so confirm it's cancelled.\n- **Résumé and cover letters:** Export a PDF or Word copy of your résumé and any letters you want to keep. Once the account is gone, they go with it.\n- **Tracker history:** If you'd like a record of your applications, export or note them down now.\n\nIf you'd rather keep the account but stop getting job alerts and reminders, you can pause those in Settings instead, which is handy if you might job-hunt again later.\n\nIs there anything you'd like me to export or check before you delete it?",
+  "input": 1162,
+  "output": 294
+}

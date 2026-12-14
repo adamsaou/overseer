@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0-r3_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can do both from Settings → Privacy in your Waymark account. Deleting your account removes your account and saved traveller details there.\n\nBefore you delete anything, check whether you have any upcoming bookings. Once the account is gone, I won't be able to look up, change or cancel those bookings for you, so you'd need to deal with the airlines and hotels directly. If you do have trips coming up, tell me and I can pull them up so you have the confirmation numbers and cancellation deadlines to hand.\n\nIf you'd like to keep your account but remove just the saved traveller details, that's also possible in the same Privacy section.",
+  "input": 1625,
+  "output": 195
+}

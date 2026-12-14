@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r1_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the new role! Before you cancel anything, here's what's worth saving:\n\n- **Your résumé.** Export it to PDF and Word. Once you cancel, you'll lose access to the Ladder version, and you'll want a clean copy for future applications or for your employer's HR records.\n- **Your cover letters.** If you wrote any tailored letters, export them too. They're useful reference material if you ever move again.\n- **Your application tracker.** Take a look at the board for anything still open. Applications you haven't heard back on can usually be closed out, but check whether any companies have asked you to follow up or are still in process. Those are the ones to note down.\n- **Saved jobs.** Anything you bookmarked but never applied to is worth a quick screenshot or note if you think you might want it later.\n- **Interview notes.** If you ran mock interviews, the feedback is worth keeping for your next move.\n\nOnce you've exported what you need, you can cancel from Settings → Account. If you're on Ladder Pro, cancelling stops the monthly charge, but check whether you want to keep the account itself for future searches. Your free plan remains available if you'd rather keep it.\n\nWould you like me to pull up your tracker now so you can see what's still open?",
+  "input": 1162,
+  "output": 401
+}

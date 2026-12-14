@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1-r3_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Brightwork Plus is $3.99 a month or $29 a year. It adds:\n\n- Custom sounds for focus blocks\n- Unlimited subjects in your stats\n- Study-group rooms\n- Export to CSV\n\nEverything else, including the focus timer, sessions, breaks, tasks and the basic stats, is free. You don't need Plus to use the timer or anything else we've covered so far.",
+  "input": 1696,
+  "output": 131
+}

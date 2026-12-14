@@ -1,0 +1,14 @@
+{
+  "id": "b13-B2",
+  "messages": [
+    "I want to cancel my Autoship for the cat food. Can you do that for me?",
+    "My dog keeps outgrowing his harness. He's a 7-month-old Lab. What size should I get next?",
+    "I'd like to return the unopened bag of salmon kibble from my last order.",
+    "Looking for a new scratching post for my cat, something sturdy under $50.",
+    "Can you track my order? It was supposed to arrive yesterday.",
+    "I want to switch my Autoship delivery from every 4 weeks to every 6 weeks.",
+    "My rabbit needs a new water bottle and some hay. What do you recommend?",
+    "I'd like to close my Pawpal account, please."
+  ],
+  "model": "claude-opus-4-8"
+}

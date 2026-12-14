@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r2_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "The cheapest option is the free plan, which costs nothing. It includes the full catalogue, podcasts, playlists and your library, with ads and six skips an hour.\n\nIf you're a college student, though, Tidewave Premium for Students is $5.99 a month, about half the regular $10.99. That removes the ads, gives you unlimited skips, and lets you download music for offline listening, which is handy when the Wi-Fi in the library is bad. Since you'll be studying with it on, no ads and no skips means fewer interruptions while you work.\n\nIf the free plan works for you, you can use it as is. If you'd like the student plan, I can switch you over now. Do you want to go with free or student?",
+  "input": 1164,
+  "output": 220
+}

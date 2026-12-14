@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Good call to check that. At two tailored résumés a month you're well inside the free allowance of five, so you won't lose anything day to day.\n\nTo downgrade, go to Settings → Account → Plan, choose Cancel Pro, and confirm. The change takes effect at the end of your current billing period, so you keep Pro until then and aren't charged again.\n\nBefore you do, one thing to know: Pro also includes salary insights and recruiter-view statistics. If you've been using either during your search, you'd lose access to them. If you haven't touched them, nothing changes for you.\n\nIf you're happy with that, go ahead and cancel. Do you want to look at the résumé you tailored last month, or pick up whichever application is next on your tracker?",
+  "input": 1176,
+  "output": 233
+}

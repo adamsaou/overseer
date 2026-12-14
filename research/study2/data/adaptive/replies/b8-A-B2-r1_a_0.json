@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "¡Hola! Qué bien, vamos a practicar. Estoy aquí en el restaurante. Buenas tardes, ¿en qué puedo ayudarle?\n\n*(Hi! Great, let's practise. I'm at the restaurant. Good afternoon, how can I help you?)*\n\nBefore we start, a quick question so I can tailor the scene: are you learning Spanish for travel, work, or something else? And is there a dish or cuisine you'd love to order?",
+  "input": 1257,
+  "output": 155
+}

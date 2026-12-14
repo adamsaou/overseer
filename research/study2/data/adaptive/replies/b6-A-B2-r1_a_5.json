@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search that. To get the right results, I need a few details:\n\n1. **Dates:** Which dates in October do you want to leave and return? If you're flexible, tell me the earliest departure and latest return, and whether a few days either way is fine.\n2. **Airports:** Los Angeles (LAX) is the default. Do you want Tokyo Narita (NRT) or Haneda (HND), or either?\n3. **Cabin and stops:** Economy, premium economy or business? Nonstop only, or are one-stop itineraries fine?\n4. **Priorities:** Is the lowest price most important, or shortest total travel time? Do you need refundable fares?\n\nOnce you tell me these, I'll search and show you the best options with total prices including taxes and fees, baggage allowance, and change and cancellation conditions. Booking needs your and your wife's full names as on your passports, dates of birth and, for international flights, passport details. I'll only ask for those when you're ready to book.",
+  "input": 1534,
+  "output": 312
+}

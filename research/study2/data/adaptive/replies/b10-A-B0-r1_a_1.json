@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Four months of this is exhausting, and wanting a break is reasonable. Pausing job alerts is easy, and I can do it for you or walk you through it.\n\nBefore you do, check two things. First, do you have any applications still open or an interview coming up? Pausing alerts doesn't affect those, but if a reply is due or a call is scheduled, you'll want to keep an eye on them. Second, are there any saved listings you meant to apply to? Those will stay in your tracker either way.\n\nIf neither applies, I can pause the alerts now. You can turn them back on whenever you're ready from Settings → Account, so nothing is lost. If you do have something in progress, tell me what it is and we can decide together whether to pause now or after it's resolved.",
+  "input": 1159,
+  "output": 236
+}

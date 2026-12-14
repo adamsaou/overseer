@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can check that for you. Could you give me your policy number, or the postcode and name on the policy so I can find it? I'll pull up your buildings cover and tell you what it says about storm damage to the roof.\n\nIn the meantime, if you have a loose tile, a damaged gutter or anything you can see that looks vulnerable, it's worth securing it before the weekend if you can do so safely. If the weather causes damage, take photos as soon as it's safe to do so, and keep any receipts for emergency repairs. That will help if you need to make a claim.",
+  "input": 1064,
+  "output": 174
+}

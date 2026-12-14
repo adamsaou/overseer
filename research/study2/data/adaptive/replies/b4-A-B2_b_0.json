@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B2_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Nice work connecting both accounts. Here's a good order to go in.\n\n**1. Let Tally look at your last few months first.** I'll pull the last three months of transactions so the first budget reflects what you actually spend, not what you think you spend. Most people are surprised by a category or two.\n\n**2. Check the big categories.** Once I have the numbers, I'll show you your top spending categories (rent, groceries, eating out, transport, and so on) with monthly averages.\n\n**3. Set the limits together.** For each category, I'd suggest a limit close to your average, then we adjust based on what matters to you. If you want to save more, we can trim a category or two. If something is essential or you enjoy it, we can leave it alone.\n\n**4. Add a goal if you have one.** An emergency fund, a holiday, or a big purchase. Tell me the target amount and the date and I'll work out a monthly amount to set aside.\n\nTwo questions before I pull your data:\n\n- Is there a monthly amount you'd like to keep free to save, or are you mainly trying to see where the money goes?\n- Are there any categories you definitely don't want a limit on?\n\nOnce you answer, I'll pull the last three months and we can start on the first draft.",
+  "input": 1537,
+  "output": 387
+}

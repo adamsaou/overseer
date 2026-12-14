@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r2_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. To make the bullets specific, I need a few details from that job:\n\n1. **Scale:** How many shipments, warehouses, carriers or routes did you handle? Roughly how many a week or month?\n2. **The delays:** What was causing them before you stepped in? (Carrier handoffs, paperwork errors, poor forecasting, slow dispatch, something else?)\n3. **What you changed:** Did you build a tracking process, renegotiate with carriers, rework a schedule, automate something, or train people?\n4. **The result:** Can you give a number? For example, on-time delivery going from X% to Y%, average delay cut from A days to B, or expedited shipping costs reduced. Use only figures you can stand behind. If you're unsure of the exact number, \"roughly\" or a range is fine.\n5. **Target role:** Is there a specific logistics or operations job you're applying for? If so, paste the job description and I'll weight the bullets toward what they're looking for.\n\nAlso, if you paste the current bullets, I'll rewrite them directly and tell you what I changed.",
+  "input": 1141,
+  "output": 350
+}

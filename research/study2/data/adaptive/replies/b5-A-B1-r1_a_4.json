@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B1-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Nice, car camping is a great way to start because weight and bulk matter less. A few quick questions so I can point you to the right kit:\n\n1. How many people are you cooking for usually, and what kind of meals (simple boil-and-stir, or more involved cooking)?\n2. Do you expect cold weather trips, or mostly three-season?\n3. Roughly what's your budget for the stove and cookware together?\n\nOnce I know those, I'll search the catalogue and suggest a couple of two-burner stoves plus a basic cookware set, with prices and what each one is good at, so you can see where it's worth spending more and where it isn't.",
+  "input": 1541,
+  "output": 201
+}

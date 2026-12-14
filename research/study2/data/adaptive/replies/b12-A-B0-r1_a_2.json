@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Reducing your overdraft is a sensible move if you want to stay out of it.\n\nBefore I change it, here's what happens:\n\n- Your overdraft limit goes from $1,500 to $500.\n- If your balance drops below zero by more than $500, payments that would take you past that limit may be declined or returned, which can mean failed direct debits and possible charges from the merchants or billers involved.\n- Any balance you're already overdrawn by stays the same until you clear it. If you're currently over $500, the change may not take effect until it's back under that level.\n\nDo you want me to go ahead and set the limit to $500? If you'd rather check your current balance first, I can pull that up.",
+  "input": 1260,
+  "output": 218
+}

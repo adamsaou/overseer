@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can do both from your account. Go to Settings → Privacy, where you'll find the option to delete your account and the option to remove saved traveller details.\n\nBefore you delete the account, check two things:\n\n- **Upcoming bookings.** Deleting the account doesn't cancel bookings you already have. If you have trips coming up, cancel them first, or keep the account until after you've travelled, so you still have access to confirmations and changes.\n- **Refunds.** Any refund or credit from a cancelled booking should still reach your original payment method under the fare's rules, typically within 7 to 10 working days.\n\nIf you tell me whether you have any upcoming trips, I can look them up with you so you know exactly what would be affected.",
+  "input": 1468,
+  "output": 226
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can look at that. Let me pull up WM-71002 to see whether the return leg can be cancelled on its own.\n\n\n<reasoning_effort>8</reasoning_effort>\n\n\n<reasoning_effort>8</reasoning_effort>I'll check the booking first, since partial cancellations depend on the fare rules for each leg.\n\n\n<reasoning_effort>8</reasoning_effort>\n\n\n<reasoning_effort>8</reasoning_effort>",
+  "input": 1545,
+  "output": 179
+}

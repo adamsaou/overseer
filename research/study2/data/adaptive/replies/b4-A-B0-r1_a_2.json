@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Go to **Settings → Connections**, find your Chase checking account, and tap **Disconnect**.\n\nOnce it's disconnected, Tally stops pulling new transactions from that account straight away. Your past transactions, budgets and goals stay in Tally, so you won't lose your history. If you want to remove that data as well, that's a separate step in **Settings → Privacy → Delete my data**.\n\nIf your budgets rely on Chase transactions, your category totals will stop updating until you reconnect or add another account, so you may want to check your budget limits after disconnecting.",
+  "input": 1656,
+  "output": 182
+}

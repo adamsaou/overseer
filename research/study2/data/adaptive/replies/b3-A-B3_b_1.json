@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B3_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Heart-rate zone tracking is a Stride Pro feature, so you'll need a Pro subscription ($7.99 a month or $59.99 a year). Once you have it, here's what to set up:\n\n1. **A heart-rate source.** Stride works with a connected watch or chest strap that broadcasts heart rate. Most modern GPS watches and many fitness bands do this. Pair it in the app under Settings → Devices. If your watch sends heart rate only to its own companion app, check that it can also share with Stride.\n2. **Your maximum heart rate.** Stride can estimate it from your age, but you'll need to tell it your age in Settings → Training zones. If you know your true max from a hard effort test, you can enter that instead, and it's more accurate than the estimate.\n3. **Zone preferences.** Stride uses five zones by default, based on percentages of your max. You can keep the defaults or adjust them.\n\nIf you don't want to pay for Pro, you can still run any plan. You'll just rely on how the effort feels, using the 1-to-10 scale in your logs. A simple version: easy runs should feel like you could hold a conversation, and harder sessions should feel like \"7 out of 10,\" where talking is difficult.\n\nDo you want to start with a heart-rate device you already own, or are you thinking about buying one? I can help you pick something that suits your budget.",
+  "input": 1455,
+  "output": 442
+}

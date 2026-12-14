@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry to hear you're moving to a different tool. I can help with the refund.\n\nAnnual plans are refunded in full within 14 days of the charge, so a charge from last week should qualify. Before I issue it, can you confirm which workspace the charge was for, if you have more than one? I'll look up the account now to find the invoice.\n\nAlso, should I cancel the subscription at the same time? If I refund it without cancelling, the plan would renew next year. If you'd like, I can cancel it now too, so the workspace moves to Free at the end of the current period and nothing is charged again.",
+  "input": 1898,
+  "output": 186
+}

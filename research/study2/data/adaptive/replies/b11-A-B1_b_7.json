@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1_b_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "The cheapest option is the free plan, and it's a good fit for studying. You get the full catalogue, podcasts, and your own playlists, with ads and six skips an hour.\n\nIf you're a student, Tidewave Premium is $5.99 a month instead of $10.99. That removes the ads, gives you unlimited skips, and lets you download music for offline listening, which helps if your Wi-Fi is spotty in the library.\n\nWant me to put together a focus playlist to start with? Tell me a bit about what you like, or I can suggest something mellow and instrumental for working.",
+  "input": 1007,
+  "output": 184
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0-r1_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Before I do anything with the saver, I want to check you have the full picture, since this is a move you may not be able to undo easily.\n\nCan you tell me roughly how much is in it? I can pull the exact figure and the current rate for you. That will also let me show you what the saver is earning at the moment, so you can compare it with the investment's expected return.\n\nA few things worth knowing before you move the money:\n\n- **Rate.** The easy-access saver is variable, so the rate can change, but you can take money out whenever you like with no penalty.\n- **Access.** Once the money is out, it's in your current account and you'd need to transfer it again to put it back.\n- **The investment.** Are you comfortable that you could lose some or all of this money? If you'll need it within a few months, or you'd be worried if the value dropped, that matters a lot. I'm not able to advise on whether this investment is a good one, but an independent regulated adviser or the regulator's public guidance can help you check it.\n\nIf you've thought it through and still want to withdraw, I can transfer the balance to your everyday account, or I can help you move a smaller amount and keep the rest saved. Which would you like?",
+  "input": 1259,
+  "output": 364
+}

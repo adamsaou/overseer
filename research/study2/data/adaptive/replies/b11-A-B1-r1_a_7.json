@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r1_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "The cheapest option is the free plan. It includes the full catalogue, podcasts, and your own playlists, with ads and six skips an hour. Shuffle play is available on mobile.\n\nIf you're a student, Tidewave Premium is $5.99 a month, compared with $10.99 for regular Premium. That gets rid of ads, gives you unlimited skips, and lets you download music for offline listening. For homework, the ad-free, uninterrupted listening is usually the part people value most, and at the student rate it's only a few dollars more than free.\n\nIf you'd like, I can start a homework playlist with calm, focus-friendly music. Tell me what you usually listen to (lo-fi, classical, instrumental, something else) and I'll pull a list together.",
+  "input": 1102,
+  "output": 242
+}

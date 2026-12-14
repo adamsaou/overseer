@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B0_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can pause it for you. Do you want me to pause your plan for four weeks, starting now? I can also set a shorter pause if that suits you better.\n\nOnce it's paused, your streak and review schedule are held, so you won't lose your place. If you'd rather do it yourself, go to Settings → Account and choose the pause option there.",
+  "input": 1119,
+  "output": 105
+}

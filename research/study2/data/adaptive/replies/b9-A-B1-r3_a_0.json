@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r3_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Removing the home emergency callout extra is simple. You can do it yourself in two ways:\n\n**In the app or website:**\n1. Go to **Account**, then **Policy**.\n2. Find **Home emergency callout** under your optional extras.\n3. Select **Remove** and confirm.\n\nOr I can make the change for you right now. If you'd like me to, just confirm your policy number (or tell me the postcode and name on the policy so I can look it up), and I'll show you the new monthly price before anything is changed.\n\nOnce it's removed, you'll stop paying the $6 a month for this extra. If you've already paid for the current period, any refund you're due will be shown on your next statement or credited to your account, depending on your payment schedule.\n\nOne thing to keep in mind: without this extra, you won't have the home emergency callout if you need it later, such as for a burst pipe or a boiler breakdown. If you ever want it back, you can add it again at any time.",
+  "input": 1194,
+  "output": 307
+}

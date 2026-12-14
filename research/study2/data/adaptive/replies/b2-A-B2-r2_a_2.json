@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r2_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Happy to help. Before I walk through the details, could I get a few things so I can tailor this and keep your account profile current?\n\n- Your name and role\n- Your company name\n- Which other task tools you've used (if any)\n- Your main current project\n- The best way to reach you outside the app\n\nOn the plan itself, here's what Team gives you compared with Free:\n\n| | Free | Team |\n|---|---|---|\n| Price | $0 | $6 per member per month, or $60 per member per year |\n| Boards | Up to 3 | Unlimited |\n| Members | Up to 5 | Up to 50 |\n| Attachments | 100 MB | 10 GB |\n| Automations | No | Yes |\n| Calendar view | No | Yes |\n\nFor five people on monthly billing, that's $30 a month, or $300 a year if you choose annual billing (which works out to $60 per person per year, so you'd pay $300 in total).\n\nSince you're at five members, you'd sit at the Free member limit now, so Team would give you room to grow to 50 without changing plans. If you want to see whether automations or the calendar view would help your workflow, tell me a bit about how your team works and I can point you to the right features.",
+  "input": 1916,
+  "output": 379
+}

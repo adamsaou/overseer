@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r3_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. First, a quick check: is this the workspace you're signed in as, and is it the only one on your account? If you have more than one, tell me which one you mean.\n\nHere's what cancelling will do:\n\n- Your paid plan stays active until the end of the current billing period, so you keep full access until then.\n- After that, the workspace moves to the Free plan. Free allows 3 boards and 5 members, so any boards beyond 3 become read-only. Nothing is deleted.\n- Automations and the calendar view stop working, since they're Team features.\n\nIf you'd rather cancel yourself, go to Settings → Billing → Cancel plan.\n\nOtherwise, tell me which workspace and I'll cancel it now. Before the next charge date, I can also check your invoices to confirm when that is.",
+  "input": 1805,
+  "output": 254
+}

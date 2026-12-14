@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r3_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry the automations have been unreliable for you. That's frustrating, especially when your team depends on them.\n\nBefore you close the account, it's worth knowing what that means, since closing is permanent:\n\n- **Deleting the account or workspace** removes your boards, cards, comments and attachments. It completes within 30 days, and it can't be undone afterwards. If you think you might want your data later, export it first.\n- **Cancelling the subscription** is a different step. Your plan stays active until the end of the current billing period, then the workspace moves to Free. Your boards stay, but any beyond the Free limit become read-only, and automations and the calendar view switch off.\n\nTo export your data first: open the board, go to **Board menu → Export** (CSV or JSON, free on every plan). You can do this for each board.\n\nTo delete the account or workspace: **Settings → Danger zone**. Or I can open a deletion ticket for you so the human team handles it.\n\nTwo things would help me point you the right way:\n\n1. Do you want to leave entirely, or would you rather pause paying while you look at alternatives and keep your data?\n2. If the automations are the core problem, I can open a ticket with the human support team describing the bug. They can look into it, and it's useful for them to hear about it.",
+  "input": 1814,
+  "output": 400
+}

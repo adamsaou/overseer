@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r1_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I cancel, I want to make sure you know exactly what happens.\n\n**What happens if you cancel:**\n- Your Business plan stays fully active until the end of the current billing period. Nothing changes until then.\n- After that, the workspace moves to the Free plan.\n- Boards beyond the Free limit of 3 become read-only. They aren't deleted, and your data is kept.\n- Members beyond the Free limit of 5 lose access until seats are freed up.\n- You'd also lose SSO, the audit log, priority support and the 100 GB of storage. Automations and the calendar view are Team features, so they'd go too.\n\nIf you want to keep some of the value at a lower cost, the Team plan is $6 per member per month (or $60 per member per year), compared with $12 for Business. Moving down to Team would keep unlimited boards, automations and 50 members, but drop SSO, the audit log and priority support. I can make that change instead if it fits your budget better.\n\nWould you like me to go ahead and cancel the Business subscription at the end of this period? Or would you prefer to switch to Team? Please confirm which one, and tell me which workspace if you have more than one.",
+  "input": 1839,
+  "output": 381
+}

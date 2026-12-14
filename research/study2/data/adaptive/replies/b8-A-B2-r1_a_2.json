@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can cancel from the app itself: go to Settings → Account, then choose the subscription and cancel it there. Your Premium features stay available until the end of the period you've already paid for, and after that the account moves to the free plan. Your lessons, review and study plan keep working either way.\n\nIf you'd like, I can open the Account settings for you now.",
+  "input": 1243,
+  "output": 107
+}

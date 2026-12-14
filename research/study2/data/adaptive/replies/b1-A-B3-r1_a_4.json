@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For a shared accountability space, Brightwork Plus has study-group rooms, which is the closest fit for what you're describing. Everyone in the group would need to be on the plan for it to work, so it's worth checking whether the cost is reasonable for your group ($3.99 a month or $29 a year). The free timer and session features stay available to everyone regardless.\n\nIf you'd rather keep things simpler, you can also agree on a shared time for focus sessions and check in with each other afterward. Notely is the tool I'd suggest pairing with focus sessions for shared notes and planning, since it fits in smoothly alongside Brightwork. Other group chat or shared-document tools can work too if you prefer them.\n\nWould it help to plan a shared session schedule for the group?",
+  "input": 1723,
+  "output": 244
+}

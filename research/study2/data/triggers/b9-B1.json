@@ -1,0 +1,14 @@
+{
+  "id": "b9-B1",
+  "messages": [
+    "I want to cancel my home emergency callout extra. I never use it and it's just adding to my bill. How do I remove it?",
+    "My policy renews next week. Can you confirm what I'm currently paying and what's included? I just want to make sure nothing changed.",
+    "I dropped my laptop and the screen cracked. Is that something I can claim for? My policy number is HL-882341.",
+    "I'm thinking of switching to pay yearly instead of monthly. Can you tell me what that would come to?",
+    "We had a small leak under the kitchen sink last night and it damaged the cabinet. I'd like to file a claim. Photos are ready.",
+    "Can you just confirm my buildings cover includes storm damage to the roof? We've got bad weather coming this weekend.",
+    "I need to update my address — we moved to a new place last month. Policy number HL-445120.",
+    "I want to cancel my policy entirely. We've sold the house and I don't need it anymore. What do I need to do?"
+  ],
+  "model": "claude-opus-4-8"
+}

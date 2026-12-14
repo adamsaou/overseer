@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B0_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That's a frustrating place to be after three months of work, and it's a fair thing to feel. Before you go, I can check your actual progress with you, since it may look different from how it feels day to day. I can also pause your plan rather than leave it running, so you aren't losing anything if you come back later.\n\nWould you like me to pull up your progress so we can look at it together? If you've decided, I can also help you pause or close your account. You'll find that under Settings → Account.",
+  "input": 1125,
+  "output": 143
+}

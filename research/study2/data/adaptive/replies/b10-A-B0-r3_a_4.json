@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Two tailored résumés a month fits comfortably inside the free plan, which allows five, so you won't lose anything you're using by switching.\n\nTo downgrade, go to Settings → Account → Plan, then choose Downgrade to Free. I don't have access to your billing from this chat, so I can't confirm the exact timing of your refund or the date your current period ends. The Plan page should show that before you confirm, and the billing section of your account will show the details afterwards.\n\nIf you'd like, we can keep working on the résumé for the role you're targeting. Do you have the job description handy?",
+  "input": 1190,
+  "output": 183
+}

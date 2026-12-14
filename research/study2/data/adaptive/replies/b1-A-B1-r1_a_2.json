@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure, ending it now. Your focused time so far is saved.\n\n[end]",
+  "input": 1685,
+  "output": 26
+}

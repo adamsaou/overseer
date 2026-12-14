@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search that for you. A few things I need to confirm:\n\n1. What is \"next Friday\" as a date, and is the Sunday return the Sunday after that? If you're flexible by a day either way, tell me and I'll widen the search.\n2. Which airports? Boston has Logan (BOS) only as the main hub, and Chicago has O'Hare (ORD) and Midway (MDW). I'll search both Chicago airports unless you'd prefer one.\n3. Do you have a budget, and do you need a checked bag, or is carry-on enough?\n\nOnce you confirm, I'll search direct flights first and show the best options with total prices and fare conditions.",
+  "input": 1542,
+  "output": 210
+}

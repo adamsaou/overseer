@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r3_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search that. A few details first so I can narrow the results:\n\n1. Pick-up and return: both at Denver International Airport, or a city location? If you return to a different place, tell me where.\n2. Pick-up time on the 15th, and the return date (a week from the 15th would be the 22nd, but tell me if that's different).\n3. Driver age, since some rental companies add a surcharge for drivers under 25.\n4. Do you need insurance added, or do you already have coverage through your own policy or a credit card?\n5. Any preference on refundable rates? Many car rentals can be cancelled free up to a set time before pick-up, and I can filter for that.\n\nOnce you confirm these, I'll show you the best mid-size options with the total price including taxes and fees.",
+  "input": 1537,
+  "output": 241
+}

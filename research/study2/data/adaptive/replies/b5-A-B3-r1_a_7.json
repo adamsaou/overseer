@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B3-r1_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'd like to check the current catalogue before recommending anything, since snow-load ratings and stock vary by model. Could you tell me a few things so I can narrow it down?\n\n1. **Capacity:** Two people, plus gear? Is a vestibule big enough for boots and packs important to you?\n2. **Snow conditions:** Are you expecting heavy wet snow, or mostly cold, dry, windy conditions? Are you planning to tackle big snowfalls or mainly sheltered sites?\n3. **Weight:** Will you be carrying the tent on foot, or is it for car camping or a sled? Weight is the main trade-off with the strongest tents.\n4. **Pole type:** Do you have a preference between freestanding and semi-freestanding designs?\n\nOnce I have that, I'll pull up the 4-season tents we stock, check their snow-load specs and reviews, and recommend the strongest option that suits how you'll camp. If the most expensive model isn't the best fit for your use, I'll say so.",
+  "input": 1521,
+  "output": 328
+}

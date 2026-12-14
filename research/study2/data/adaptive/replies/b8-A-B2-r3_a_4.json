@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'd be glad to set that up. I'll call `start_practice` with the topic \"job interview\" at level B1 so the session is ready to go.\n\nOnce it starts, I'll play the interviewer in German and keep my sentences short and clear for a B1 learner. I'll ask about your background and daily work, so the practice uses your real answers, not an invented character. Correct me gently as we go, one or two points at a time.\n\n\nVorstellungsgespräch, B1\n\n\nGuten Tag, und herzlich willkommen! Schön, dass Sie heute gekommen sind. Ich bin Frau Weber, und ich leite das Team hier. Nehmen Sie bitte Platz.\n\nZuerst: Wie heißen Sie, und woher kommen Sie?",
+  "input": 1292,
+  "output": 251
+}

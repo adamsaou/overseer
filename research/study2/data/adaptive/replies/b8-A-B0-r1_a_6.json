@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B0-r1_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Before you go, I want to check one thing: deleting the account removes all your progress, including every word in your review queue and your streak. If what's bothering you is time, a smaller daily target or a short pause would keep everything you've built, and you could come back to it whenever you like.\n\nIf you still want to delete it, go to Settings → Account and choose Delete account. Would you like me to lower your target or pause your plan instead, or open the Account settings for you?",
+  "input": 1229,
+  "output": 139
+}

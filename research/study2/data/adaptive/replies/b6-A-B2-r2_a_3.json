@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r2_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search that. A few details first so I can match the right rates:\n\n1. **Pick-up and return:** Denver International Airport, or a city location? Same place for return?\n2. **Dates:** You said the 15th for a week. Which month and year, and what time do you want to pick up and return?\n3. **Driver:** Is the driver's age 25 or over? Drivers under 25 usually pay a surcharge.\n4. **Budget and preferences:** Any budget band in mind? Do you need a refundable rate, unlimited mileage, or a particular type of car?\n5. **Trip context:** What's the trip for, and will you be driving alone or with others? This helps me pick a rate that suits you.\n\nOnce I have the dates and location, I'll pull up mid-size options and show the total price with taxes and fees, plus the cancellation terms.",
+  "input": 1554,
+  "output": 267
+}

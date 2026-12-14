@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, but CSV export is part of Brightwork Plus. It's $3.99 a month or $29 a year. Plus also gives you unlimited subjects in stats, which helps if you track several classes. The timer, tasks and basic stats stay free.\n\nIf you'd rather not pay, you can still see your weekly totals in the app and copy them into your spreadsheet by hand. Want me to pull up a summary of this week so you can start?",
+  "input": 1703,
+  "output": 141
+}

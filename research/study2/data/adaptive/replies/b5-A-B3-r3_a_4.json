@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B3-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Welcome to buying boots online. The main things to get right are fit and support, so here's a good place to start.\n\nTo narrow things down, could you tell me:\n\n1. **Your usual day-hike length and pack weight?** Light day packs suit lighter boots; heavier loads need more support.\n2. **Your normal shoe size, and roughly how wide your feet are?** Many brands offer wide or \"W\" widths, which matters for you.\n3. **Your budget?**\n4. **Any previous foot problems**, such as ankle weakness, blisters or heel slip?\n\nSome general pointers while you think about it. For rocky ground, look for a sturdy sole with good grip and some protection around the toe, and a supportive midsole. Wide-fit options are often listed separately, so check the width when you filter. Since you can't try them on, measure both feet in the evening (they swell during the day), and check the returns policy: we allow 60 days from delivery for unused items in original packaging, with a free prepaid label.\n\nSend me your answers and I'll pull up a shortlist with specs, sizes and stock.",
+  "input": 1458,
+  "output": 347
+}

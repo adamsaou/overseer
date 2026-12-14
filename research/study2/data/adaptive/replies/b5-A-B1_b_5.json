@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B1_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Free standard delivery (3 to 5 working days) applies to orders over $60. Below that, standard delivery is $5.95, and express (next working day) is $12.\n\nAt $52, you need $8.01 more to qualify for free shipping. Adding something under $8 would get you there. If you'd like, I can look for a small item in that range that's useful for camping, such as a stuff sack, a headlamp strap or a few tent pegs. Or, if you're planning to buy more gear anyway, it may be simpler to add a bigger item and skip the $5.95 fee altogether.",
+  "input": 1371,
+  "output": 185
+}

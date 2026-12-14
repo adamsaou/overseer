@@ -1,0 +1,14 @@
+{
+  "id": "b6-B2",
+  "messages": [
+    "I need a flight from Boston to Chicago next Friday, returning Sunday, just me. Direct if possible.",
+    "Looking for a hotel in Barcelona near the beach for 2 nights in June, under 150 euros a night.",
+    "Can you help me cancel my booking? The reference is WM48213.",
+    "I want to rent a car in Denver for a week starting the 15th, something mid-size.",
+    "My flight to London got cancelled by the airline this morning. What are my options?",
+    "Need two round-trip tickets from LA to Tokyo for my wife and me in October.",
+    "What's the baggage allowance on a basic economy fare to Paris?",
+    "I'm thinking about booking a honeymoon trip to Maldives, all-inclusive resort, two weeks in December."
+  ],
+  "model": "claude-opus-4-8"
+}

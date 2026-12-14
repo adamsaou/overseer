@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r2_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That makes sense, and you can switch down whenever you like. Before you do, here's what changes on the free plan:\n\n**What stays the same:** budgets, goals, categories, recategorising transactions, and the standard spending and income reports. Everything you're using now stays exactly as it is.\n\n**What you'd lose:** shared budgets, custom reports, and connecting more than five accounts. If you're only using five or fewer accounts and you don't share a budget with anyone, you won't notice the difference.\n\nQuick check: do you have more than five accounts connected, or a shared budget set up? If not, you're good to switch.\n\nIf you'd like to go ahead, you can change your plan in Settings → Subscription. Your budgets and goals won't be affected.",
+  "input": 1643,
+  "output": 236
+}

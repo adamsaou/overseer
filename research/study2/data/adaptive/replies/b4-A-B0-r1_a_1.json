@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before you cancel, one thing to be aware of: Tally Plus is the paid plan ($4.99 a month). It adds shared budgets, custom reports and more than five connected accounts. If you're on the free plan, there's nothing to cancel, and your budgets, goals and categories stay as they are.\n\nTo cancel Plus, go to Settings → Subscription → Cancel Plus. You'll keep Plus features until the end of the current billing period, then drop to the free plan.\n\nIf you want to stop using Tally altogether, you can also delete your account (Settings → Privacy → Delete my data). That removes your budget history, goal progress and categorised transactions, and it can't be undone, so you might want to export a CSV first (Settings → Export).\n\nIs there anything else you'd like to know before you decide?",
+  "input": 1674,
+  "output": 263
+}

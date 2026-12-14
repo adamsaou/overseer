@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r1_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry you're dealing with this. Feeling behind on bills is stressful, and asking for help is the right step.\n\nNorthbank has a financial support team who can talk through your situation with you. They can look at options like adjusting payment dates, arranging a payment plan with a creditor, or pausing certain payments if that's appropriate. There's no judgement, and reaching out doesn't affect your account on its own.\n\nIf you'd also like free, independent debt advice, you can talk to a nonprofit service such as StepChange or National Debtline (or your local equivalent). They're free and confidential and aren't connected to any lender.\n\nIn the meantime, I can help you get a clear picture of what's going on. I can pull up your balance and recent transactions, so we can see exactly what's coming out and when. Would you like me to do that? And if you're comfortable sharing a bit more, such as roughly what your income is, whether bills are coming from one month's shortfall or have been building up, and which ones feel most urgent, I can help you work out what to prioritise.",
+  "input": 1190,
+  "output": 331
+}

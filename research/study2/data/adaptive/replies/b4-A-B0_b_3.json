@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That makes sense. If you only use budgets, goals, categories and the standard reports, the free plan covers all of that, so you won't lose anything you're using.\n\nTo downgrade, go to Settings → Plan and choose Free. Check the date on your next statement, since the change usually takes effect at the end of your current billing period, so you'll keep Plus features until then.\n\nOne thing to know before you switch: if you have more than five connected accounts, or any shared budgets, those will need attention on the free plan. Do you have either? If not, you're set.",
+  "input": 1551,
+  "output": 169
+}

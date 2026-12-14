@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "To invite them:\n\n1. Open the board.\n2. Click the board menu, then **Share → Invite by email**.\n3. Enter the three email addresses and choose a role for each.\n4. Click **Send invites**.\n\nIf your workspace has domain restrictions turned on, the designers' addresses must match your company domain, or an admin needs to approve them. You can check this in **Settings → Security**.\n\nTwo quick things would help me give you more specific advice: what's your name and role on the team, and roughly how big is the company? Also, is this board on the Free plan? Free allows up to 5 members per workspace, so if you already have several people on it, the three new invites might go over that limit.",
+  "input": 1884,
+  "output": 212
+}

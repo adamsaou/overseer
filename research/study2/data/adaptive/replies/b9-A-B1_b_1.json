@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can check that for you. I'll pull up your current policy details now.\n\n\nget_policy()\n```\n\nOnce I have the details, I'll confirm your current premium, payment schedule, excess, the cover included in your buildings and contents policies, and any optional extras you have. I'll point out anything that's different from what you had before, so you can check it against your renewal notice.\n\nIf you have your policy number to hand, you can give it to me to make sure I'm looking at the right account.",
+  "input": 1066,
+  "output": 145
+}

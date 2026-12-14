@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r2_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Go to Settings → Connections, find your Chase checking account, and choose Disconnect. Tally stops pulling new data from that account straight away.\n\nDisconnecting doesn't delete the transactions and budgets Tally has already recorded. If you also want that removed, use Settings → Privacy → Delete my data. Let me know if you'd like help with anything else first, such as checking your budgets before you disconnect.",
+  "input": 1625,
+  "output": 133
+}

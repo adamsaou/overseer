@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r2_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes. Tidewave Premium removes ads entirely, so your runs would be uninterrupted. It's $10.99 a month, or $5.99 if you're a student. Premium also lets you download playlists so your music keeps playing when your signal drops on a route, and it removes the skip limit, so you can skip any track you don't feel like running to.\n\nIf you want, I can switch your account to Premium now. Or if it's just you, I can set up a running playlist to get you started. Which would you like?",
+  "input": 1162,
+  "output": 157
+}

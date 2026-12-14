@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r2_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry the move was stressful, and I can help you update your address on policy HL-445120.\n\nFirst, I'll pull up your current policy so I can check how the new address affects your cover and premium.\n\nCould you send me:\n1. The new full address, including postcode\n2. The date you moved in, so we can apply the change from the right day\n\nOnce I have those, I'll check the details and show you the new premium before anything is saved. Moving can also change your premium, since it depends on the property, so I'll show you that clearly too.",
+  "input": 1177,
+  "output": 159
+}

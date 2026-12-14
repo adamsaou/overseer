@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B0-r2_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sorry work's been so heavy. Dropping to 30 minutes is a sensible move, and it's easy to change back later.\n\nBefore I change it, though: would a lighter target be enough for now, or do you want to pause the plan altogether? Pausing keeps your place and your streak-free history, but you'd stop getting review reminders. Thirty minutes a week is still a real habit, and it's usually the easier one to keep when things are busy.\n\nIf 30 minutes sounds right, I'll set it now. Should I go ahead?",
+  "input": 1241,
+  "output": 169
+}

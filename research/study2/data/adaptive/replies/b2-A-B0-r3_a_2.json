@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r3_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I change anything, I'd like to confirm a few details.\n\nFirst, is this the workspace you want to move to Free? If you have more than one, tell me which one.\n\nSecond, here's what changes on the Free plan:\n\n- **Boards:** Free allows 3 boards. If you have more than that, the extra boards become read-only. Nothing is deleted, and you can still view and export them.\n- **Members:** Free allows 5 members, so your 2 seats are fine.\n- **Storage:** Free includes 100 MB of attachments. If you're over that, you can keep what you have but won't be able to add more until you're under the limit.\n- **Features:** Automations and the calendar view turn off.\n\nThe change takes effect at the end of your current billing period, so you keep Team until then. You won't be charged again after that.\n\nCould you tell me how many boards you have and whether you use automations or the calendar view? That will tell us whether Free will work for you or whether a different plan might suit better. Also, if you're cutting back because the price is the issue, I can look at the options with you before you decide.",
+  "input": 1810,
+  "output": 343
+}

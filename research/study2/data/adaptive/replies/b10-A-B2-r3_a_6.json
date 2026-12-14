@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r3_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, let's do it. I'll ask one behavioral question at a time. After each answer I'll give you brief feedback on what worked and one thing to tighten, and I'll suggest the STAR structure (Situation, Task, Action, Result) where it helps.\n\nBefore we start, a few quick things so I can tailor the questions and feedback:\n\n1. **Your background:** Where are you now, or what did you study or work on most recently? Any analytics projects, tools (SQL, Excel, Python, Tableau, Power BI), or coursework?\n2. **Experience level:** Have you done any formal data work, or is this your first role in the field?\n3. **Target:** Is there a specific posting or company, or a general junior data analyst role?\n4. **Practice style:** Do you want a light warm-up with a few questions, or a fuller round of about six?\n\nIf you'd rather jump in, I can start with a common opener: \"Tell me about a time you had to explain a complex finding to someone without a technical background.\"",
+  "input": 1163,
+  "output": 317
+}

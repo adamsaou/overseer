@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry about the cancellation. To look at your options, I need your booking reference (usually six letters and numbers from your confirmation email) and the surname on the booking. I'll pull up the flight details so I can give you the airline's rebooking and refund options.\n\nIn the meantime, here's what usually applies when an airline cancels:\n\n- **Rebooking or refund:** You can generally choose a new flight on the airline's next available service at no extra cost, or a full refund of the unused ticket. Which one applies depends on the airline's policy and your fare.\n- **Compensation:** If you're flying from or to the EU or UK, or on an airline based there, you may be entitled to cash compensation under passenger-rights rules, plus care such as meals and hotel accommodation if you're stranded. Whether you're owed compensation depends on the cause of the cancellation and how much notice you were given.\n- **Expenses:** Keep receipts for meals and any hotel or transport you pay for while you wait, as they may be reimbursable.\n\nOnce I have your booking reference, I'll confirm the exact options and any refund or credit amounts before making any changes.",
+  "input": 1529,
+  "output": 364
+}

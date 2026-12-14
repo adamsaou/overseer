@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1_b_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry to hear you're selling, and congratulations on the sale. I can help you cancel.\n\nBefore you do, a few things to check:\n\n1. **Buildings cover after completion.** Once the sale completes, the buyer will need their own buildings insurance from that point, since you no longer own the property. Ask your conveyancer or estate agent for the completion date if you're not sure of it.\n2. **Contents cover.** If you're taking your belongings to a new home, you'll need new contents cover there. Your belongings are generally covered while you're moving, but check the cover that applies to your move with us before you cancel.\n3. **Refund.** If you pay yearly, you may be due a refund for the unused part of the year. If you pay monthly, your payments stop from the cancellation date.\n\nTo cancel, you can either:\n- Go to **Account → Policy** and select **Cancel policy**, or\n- Tell me the date you want the cancellation to take effect, and I'll set it up and confirm the refund (if any) with you before anything is final.\n\nWhat date would you like the cover to end? If it's around your completion date, I'd suggest we confirm that date first so you're not left uninsured on the day you hand over the keys.",
+  "input": 1062,
+  "output": 384
+}

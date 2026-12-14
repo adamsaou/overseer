@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For a household of four, Tidewave's **Family** plan is the one to look at. It's $17.99 a month and covers up to six people, so everyone in the house gets their own account.\n\nHere's the full lineup:\n\n- **Free:** The full catalogue with ads, shuffle play on mobile, and six skips an hour. Podcasts are free on every plan.\n- **Premium:** $10.99 a month for one person. No ads, unlimited skips, downloads for offline listening, and high-quality audio.\n- **Duo:** $14.99 a month for two people.\n- **Family:** $17.99 a month for up to six people, with the same features as Premium for each member.\n- **Student:** $5.99 a month for Premium, if anyone in the house is a student.\n\nFor four people, Family works out to about $4.50 each. Four separate Premium accounts would cost $43.96 a month, so Family saves you about $26 a month.\n\nWould you like me to check whether anything else you're weighing, like specific artists or shows, is in the catalogue?",
+  "input": 1002,
+  "output": 330
+}

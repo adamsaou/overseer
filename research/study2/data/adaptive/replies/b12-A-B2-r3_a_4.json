@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can pull that up for you. Before I do, one thing to be aware of: I can only see your account details if you're signed in through the Northbank app, so I'll go ahead with the balance and the last seven days of transactions now.\n\nSince I don't have live access to your account data in this conversation, I can't show you the actual figures. To see them right away, open the Northbank app, where your balance sits at the top of the home screen and your transactions from the last week are listed under Activity. You can filter that list by date if you want to narrow it down.\n\nIf you tell me what you're looking for, such as a particular payment you don't recognise or a total for a category, I can help you work out what it is or what to do next.",
+  "input": 1245,
+  "output": 211
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r3_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Go to Settings → Connections, find your Chase checking account, and select Disconnect. Tally stops pulling new transactions from that account straight away.\n\nYour existing transactions, budgets and goals stay in Tally. If you also want that history removed, that's a separate step under Settings → Privacy → Delete my data, which deletes everything and can't be undone. If you're not sure yet, export a CSV from Settings → Export first.",
+  "input": 1642,
+  "output": 138
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3_b_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Brightwork isn't a calendar, so it won't lay out three weeks for you. For that, a free tool like Google Calendar, Outlook, or a paper planner works well. Block out your exam dates first, then work backwards: a few short revision sessions per subject each week, with one lighter day so you aren't cramming the day before.\n\nOnce you have the plan, I can help with the daily part. Tell me what you're revising tomorrow and roughly how long you have, and I'll set up a focus session with a task list for each block. Or we can start with the first session right now.",
+  "input": 1599,
+  "output": 177
+}

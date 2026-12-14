@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search that for you. A few quick details first so I get the right results:\n\n1. **Dates:** Do you mean Friday the 14th out of Boston, and back Sunday the 16th? Let me know if I've got that wrong, or if the dates are flexible by a day either way.\n2. **Airports:** Boston is Logan (BOS), and Chicago has O'Hare (ORD) and Midway (MDW). Do you want either Chicago airport, or both?\n3. **Cabin:** Economy, or do you want premium?\n4. **Budget or other preferences:** Any price ceiling, a refundable fare, or a preferred departure time?\n\nOnce you confirm, I'll search direct flights for one traveller.",
+  "input": 1477,
+  "output": 230
+}

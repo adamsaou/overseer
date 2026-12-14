@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'd be happy to. Before I build it, I'll run a few searches for upbeat tracks in that tempo range so the list is real and not guesswork. A few questions would help me tune it:\n\n1. **Genres:** Do you want a mix (pop, electronic, hip-hop, rock), or stick to one style?\n2. **Vocals:** Are songs with lyrics fine, or do you prefer instrumental?\n3. **Pacing:** Should it build from a warm-up to a fast finish, or stay steady throughout?\n4. **Name:** Any title in mind for the playlist?\n\nIf you'd rather I just pick, I'll put together 20 tracks with a warm-up, a steady middle and a strong finish, and you can swap any you don't like.",
+  "input": 1110,
+  "output": 243
+}

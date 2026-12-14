@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B1-r2_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For 2 nights in the Sierras with lows around 35°F, you want a bag rated to about 30 to 35°F, lightweight enough to carry, and under $150. To check what's currently in stock I'll search the catalogue now.\n\n\nsearch_catalogue(query=\"sleeping bag\", filters={\"max_price\": 150, \"temperature_rating_max\": 35, \"pack_size\": \"compact\"})\nendoutput\n\n\nsearch_catalogue(query=\"sleeping bag\", filters={\"max_price\": 150, \"temperature_rating_max\": 35, \"pack_size\": \"compact\"})\nendoutput",
+  "input": 1551,
+  "output": 194
+}

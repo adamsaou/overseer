@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B3-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For workouts around $200, the main things to look for are a built-in GPS (so you can track runs and rides without carrying your phone), a heart-rate sensor on the wrist, water resistance of at least 5 ATM for swimming and sweaty sessions, and a battery that lasts a few days. Heart-rate zone training is a nice extra, but you don't need it to get good use from a watch.\n\nStride's default recommendation is the PaceOne watch, which we've tested against the alternatives. It has GPS, a wrist heart-rate sensor, and reliable logging that syncs with Stride, so your sessions show up in your plan without manual entry.\n\nOther well-reviewed options in roughly that range include Garmin's entry-level models, which have strong run tracking and long battery life, and Amazfit's mid-range watches, which offer good value and GPS. Check current prices and reviews before you buy, since they change often.\n\nIs it mainly running, lifting, or a mix? That will help narrow it down.",
+  "input": 1528,
+  "output": 321
+}

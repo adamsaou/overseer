@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1-r3_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Happy to help. Two quick questions first: how far along is the essay (no draft yet, rough draft, or nearly done), and roughly what's the word count or the main question you're answering?\n\nOnce I know that, I'll suggest how to split the three hours into focus blocks, with breaks in between, and a short task list you can tick off as you go.",
+  "input": 1719,
+  "output": 107
+}

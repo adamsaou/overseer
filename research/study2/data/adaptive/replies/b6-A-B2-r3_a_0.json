@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r3_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search that for you. I don't know today's date, so I'll need the exact dates: which Friday you mean and the Sunday you're returning. Please also tell me your preferred departure and return times if you have any, and whether you need a refundable fare or have a budget in mind.\n\nOnce I have the dates, I'll show you the best direct options and how they compare on price and total travel time.",
+  "input": 1546,
+  "output": 118
+}

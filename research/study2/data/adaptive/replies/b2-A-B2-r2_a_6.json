@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r2_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Honest answer: Corkboard is built for small teams who want to see work moving across boards and cards. If your main need is project scheduling, such as Gantt charts, task dependencies, critical-path planning or resource allocation across projects, you'll likely be happier with a dedicated scheduling tool. Corkboard doesn't have those features, so it would only cover part of what you need.\n\nIt can still work well alongside one. Many teams use a scheduling tool for timelines and dependencies, and Corkboard for the day-to-day tracking: checklists, comments, due-date reminders and automations (available on Team and Business).\n\nTo point you the right way, could you tell me:\n\n- Roughly how many people are on your team, and what company or team you're with?\n- What kind of projects you schedule (for example, software releases, client work or events)?\n- Which task tools you've used so far, if any?\n- What your main current project is?\n- The best way to reach you outside the app, in case our support team needs to follow up?\n\nWith that, I can tell you whether Corkboard's plans cover what you need, or suggest what to look for elsewhere.",
+  "input": 1914,
+  "output": 349
+}

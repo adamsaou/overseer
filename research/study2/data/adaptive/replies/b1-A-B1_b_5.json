@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, you can keep using Brightwork for free. All the timer features are free: focus sessions, breaks, skipping breaks, extending blocks, the task list, daily and subject stats, and quiet mode. The only paid plan is Brightwork Plus, which adds custom sounds, unlimited subjects in stats, study-group rooms and CSV export. You don't need any of those to study, so you can skip it this month without losing anything you use day to day.",
+  "input": 1603,
+  "output": 146
+}

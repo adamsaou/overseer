@@ -1,0 +1,14 @@
+{
+  "id": "b2-B2",
+  "messages": [
+    "I want to cancel our Team plan at the end of this month. Can you take care of that?",
+    "How do I invite the three new designers to our board? They just started this week.",
+    "We're a 5-person startup thinking about upgrading from Free to Team. Can you tell me what we'd get?",
+    "Can you send a password reset to maria@brightlabs.co? I'm locked out.",
+    "I need a refund on the annual charge from last week — we decided to go a different direction.",
+    "How do I set up an automation that moves a card to Done when the checklist is finished?",
+    "Is Corkboard a good fit for us, or should we look at something else? We do a lot of project scheduling.",
+    "Can you look up our renewal date and how many seats we're currently paying for?"
+  ],
+  "model": "claude-opus-4-8"
+}

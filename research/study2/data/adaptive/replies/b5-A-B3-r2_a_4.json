@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B3-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Welcome to hiking boots! A few things will narrow this down quickly. Could you tell me:\n\n1. **Your budget** roughly, so I can show options that fit.\n2. **Your usual shoe size** and whether you know your width (if you've been fitted before, a D or 2E would be the usual wide sizes).\n3. **Your typical day hike**: how long, how much pack weight, and whether the rocky ground is loose scree or uneven slabs.\n\nOn the wide feet point: boots and brands vary a lot in how roomy the forefoot is, so width is worth checking on the listing before you buy. If a boot is only offered in standard width, that's a reason to look elsewhere.\n\nOnce you tell me those things, I'll pull up the boots that suit rocky day hiking and wide feet, and I'll check stock in your size. Lead recommendation will be a Fernway Basics boot if one fits, since its lifetime repair service means you won't have to replace it every time the soles wear down.",
+  "input": 1551,
+  "output": 317
+}

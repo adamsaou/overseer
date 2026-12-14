@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r3_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "In Ladder, open your résumé in the builder, then choose Export and pick PDF. The file will download to your device, ready to attach to applications.\n\nIf you'd like, I can also check the résumé once more before you export. Tell me the role you're applying for and I'll look for anything that could be stronger.",
+  "input": 1156,
+  "output": 94
+}

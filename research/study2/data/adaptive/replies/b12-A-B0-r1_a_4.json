@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Switching is a big step, so it's worth getting ready properly. I can help you check what needs moving, and I'll pull up your current setup so we can see what depends on the Northbank account.\n\nBefore we do that, it's worth knowing that if you're on Northbank Plus, moving off it means losing the travel insurance, the fee-free foreign card payments and the higher overdraft limit. If you have an arranged overdraft, closing the account would also remove that cushion. Your balance and recent transactions would be the next thing to check, to see which regular payments come out of this account.\n\nWould you like me to pull up your balance and your last few months of transactions? That will show us the direct debits, standing orders and salary payments to update. I can also check whether you're on Plus or have an overdraft, so you know exactly what you'd be giving up. If it helps, you could also tell me what made you consider Metro, and I can help you weigh up whether staying here might cover it.",
+  "input": 1262,
+  "output": 298
+}

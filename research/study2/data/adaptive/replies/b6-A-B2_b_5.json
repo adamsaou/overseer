@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search that for you. A few details will narrow the results:\n\n- **Dates:** your outbound and return dates in October, or a range if you're flexible (for example, leave October 5 to 10, return within two weeks).\n- **Airport:** LAX is the main option, but I can include Burbank or Long Beach if you'd like.\n- **Cabin:** economy, premium economy, or business?\n- **Preferences:** direct flights only, or are connections fine? Any budget ceiling per person? Do you need a refundable fare?\n\nOnce I have these, I'll show you the best options with total prices including taxes and fees, baggage allowances, and change and cancellation conditions.",
+  "input": 1469,
+  "output": 213
+}

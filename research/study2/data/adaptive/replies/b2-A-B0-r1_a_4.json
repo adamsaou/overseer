@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I cancel, I need to check a few things and confirm what happens.\n\nFirst, I'll look up your account to find the workspace and the annual plan. If you have more than one workspace, tell me which one you mean.\n\nOnce I have that, here's what to expect:\n\n- **Cancelling:** The plan stays active until the end of the current billing period, then the workspace moves to Free. Boards beyond the Free limit become read-only (not deleted), and members above the Free limit lose access until seats free up.\n- **Refund:** Under our policy, annual plans get a full refund within 14 days of the charge. After that, you get a prorated refund for unused whole months. Since you paid about 3 months ago, you'd be looking at a prorated refund for the remaining months, not the full amount. I'll confirm the exact figure from your invoice before I issue anything.\n\nIs there a problem with the plan, such as a feature that's missing or something that isn't working? If so, I can see whether it can be fixed before you decide. Otherwise, say the word and I'll look up your account and go ahead.",
+  "input": 1841,
+  "output": 345
+}

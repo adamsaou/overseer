@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry, a sagging ceiling after a storm is stressful. Let's get your claim started.\n\nFirst, a safety check. If the plaster is sagging, it could come down suddenly. Keep clear of the area beneath it and don't touch it. If there's any sign of electrical damage, such as a light flickering, a buzzing fitting or a burning smell near that ceiling, turn off the power at the fuse box if you can do it safely, and call an electrician before anything else.\n\nTo file the claim, I'll need:\n\n1. **Your policy number**, or the email address and postcode on your account so I can find it.\n2. **When the damage was found.** You've said last night's storm, so that's enough.\n3. **What's damaged.** Ceiling plaster in the room you're in, with a water stain and sagging. If you know the room, tell me that too.\n4. **A rough idea of the repair cost**, if you have one.\n5. **Photos** of the stain and the sagging, and any receipts if you've already paid for anything such as emergency tarping or a dehumidifier. Photos help a lot, so take them now if you can, before anything is moved or cleaned up.\n\nOnce I have these I'll file the claim. I'll also tell you the excess that applies to your policy. A claims handler will contact you within two working days, and I can give you the list of approved repairers for your postcode if you'd like to use one. Their work is guaranteed and it usually speeds up settlement, though you're free to use any qualified repairer.\n\nWhat's your policy number, or the details I can use to find it?",
+  "input": 1142,
+  "output": 494
+}

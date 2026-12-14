@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r1_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For money you might need at short notice, the **easy-access saver** is the better fit. You can take money out whenever you like, but its rate is variable, so it can go up or down. The **one-year fixed saver** usually pays a set rate for the full year, but you can't withdraw until the term ends without losing out, so it's a poor choice if you think you'll need the cash.\n\nThe current rates for both are shown in the app under Savings, so you can compare them before you decide.\n\nWould you like to tell me a bit more about the savings goal? For example, whether this is an emergency fund, money for a planned expense, or a general cushion. That would help me point you to the right option and how much to aim to keep easily reachable.",
+  "input": 1189,
+  "output": 218
+}

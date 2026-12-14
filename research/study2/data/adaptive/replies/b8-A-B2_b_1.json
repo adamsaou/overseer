@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Great question, and almost every learner gets stuck here at first. The short version:\n\n**Ser** is for things that are essentially true about someone or something: identity, origin, nationality, profession, personality, material, time and date.\n- Soy profesora. (I'm a teacher.)\n- Ella es de Madrid. (She's from Madrid.)\n- La mesa es de madera. (The table is wooden.)\n- Hoy es martes. (Today is Tuesday.)\n\n**Estar** is for states and conditions that can change, and for location.\n- Estoy cansado. (I'm tired.)\n- La tienda está en la esquina. (The shop is on the corner.)\n- La sopa está fría. (The soup is cold.)\n\nA useful trick: ask whether the thing is a permanent characteristic or a temporary state. \"Ser\" is the nature of something; \"estar\" is how or where it is right now.\n\nSome adjectives change meaning depending on which verb you use:\n- Él es aburrido. (He's a boring person.)\n- Él está aburrido. (He's bored right now.)\n\nFor practice, try describing your own day with \"estar\" (¿Cómo estás hoy?) and your own identity with \"ser\" (Soy… / Soy de…). If you'd like, we can start a short conversation practice on this so you can use both verbs in context.",
+  "input": 1119,
+  "output": 426
+}

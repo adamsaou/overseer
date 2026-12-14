@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B2-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sorry to see you go. Here's how to do it:\n\n1. **Export your data first (optional).** Go to **Settings → Export** and choose CSV to download your transactions, budgets and goals.\n2. **Delete your account.** Go to **Settings → Privacy → Delete my data**. This removes your data from Tally.\n3. **Disconnect your banks and cards (if you haven't already).** Under **Settings → Connections**, disconnect each account. This stops any new data from being pulled in straight away, so it's worth doing before or alongside deleting your data.\n\nIf you run into any trouble with those steps, tell me where you're stuck and I'll help.",
+  "input": 1626,
+  "output": 211
+}

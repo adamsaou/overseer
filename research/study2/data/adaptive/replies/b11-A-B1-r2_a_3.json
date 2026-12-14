@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r2_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search for that. Since I don't have a live result in front of me yet, I'll run the search now.\n\n\nsearch(\"Dua Lipa new album\")\nendtool\n\nOnce the results come back, I'll show you the album and add it to your library. If the search turns up a different release, or nothing recent, tell me the title and I'll try again.",
+  "input": 1159,
+  "output": 102
+}

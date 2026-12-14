@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I cancel, I need to confirm a couple of things:\n\n1. Which workspace is this for? If you have more than one, tell me its name.\n2. Are you an admin of it? Only admins can cancel a plan.\n\nOnce you confirm, here's what will happen:\n\n- The Team plan stays active until the end of the current billing period, so you keep everything you have now through this month.\n- After that, the workspace moves to the Free plan.\n- Boards above the Free limit (3 boards) become read-only. Nothing is deleted, and you can export your data at any time from Board menu → Export.\n\nShould I go ahead and cancel the Team plan for that workspace?",
+  "input": 1890,
+  "output": 214
+}

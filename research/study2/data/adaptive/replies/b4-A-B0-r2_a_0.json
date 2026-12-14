@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r2_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes. Here's how to export your data before deleting your account:\n\n1. Open **Settings → Export**.\n2. Choose **CSV**. This includes your transactions, categories, budgets and goals.\n3. Save the file somewhere safe. Check that it opened correctly before you move on, because deletion is permanent.\n\nOnce the export is saved, you can delete everything from **Settings → Privacy → Delete my data**.\n\nTwo things to know before the weekend:\n\n- **Disconnecting your bank accounts** stops Tally from receiving any new data straight away. You can do this in **Settings → Connections** before you delete, if you'd like the bank link gone first.\n- **Budgets and goals** are included in the CSV export, but they won't carry over if you come back later. If you might return, it's worth noting your current budget amounts and goal targets somewhere.\n\nIf there's something you're unsure about, such as what's included in the export or whether you'd rather keep the account but stop the bank connections, tell me and I'll help you work it through.",
+  "input": 1629,
+  "output": 326
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r2_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Happy to help with that. Before you close it, you should know what you'd be leaving behind, and then you can decide.\n\nYour résumé versions, saved jobs, and application tracker are all in your account. Deleting the account removes them, so it's worth exporting anything you want to keep first. You can export your résumé as PDF or Word, and I can help you pull your tracker into a list you can carry over to LinkedIn.\n\nIf you're on Ladder Pro, cancel the subscription before deleting, or you'll keep getting charged.\n\nTo close the account, go to Settings → Account. If you tell me what's prompting the switch, I can also suggest ways to make LinkedIn work harder for you, like which fields to fill in and how to tailor your profile for the roles you're after. Do you want to export your résumé and tracker first?",
+  "input": 1161,
+  "output": 260
+}

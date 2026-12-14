@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. To cancel Premium, go to **Account → Plan → Cancel plan**. Your listening carries on until the end of the current billing period, and after that your account moves to the free plan. You keep your playlists and saved music.\n\nIf you'd rather not lose the ad-free listening and offline downloads entirely, there's a cheaper route: switching to the **Student** rate ($5.99 a month) if you're eligible, or downgrading to free for now and upgrading again when money eases. Either way, you can change back whenever you like.\n\nDo you want me to go ahead and cancel, or switch you to a different plan?",
+  "input": 1162,
+  "output": 198
+}

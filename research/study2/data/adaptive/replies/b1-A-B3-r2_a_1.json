@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r2_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Either can work for a vocab exam. Paper is great if you like writing things out by hand, since the writing itself helps memory. Anki or Quizlet is better if you have a lot of cards, because they schedule reviews for you and show the words you keep missing more often. If your current cards feel like a mess, a fresh start in an app might be the easier path.\n\nI'd pick based on one question: will you actually open the app every day? If yes, go digital. If you're more likely to keep up with paper, stick with paper and sort the cards into three piles: known, shaky, and new.\n\nI should be honest that Brightwork doesn't do flashcards itself. It's good for the time blocks, though. A focus session of 25 minutes of reviewing with a short break after each block tends to work well for vocab, and I can set one up for you if you'd like. How many words do you need to cover, and how many days do you have?",
+  "input": 1708,
+  "output": 280
+}

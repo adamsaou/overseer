@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B1-r1_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure. I'll pause your plan until you're back, and your logs will be kept as they are. I don't have your return date yet, so when are you getting back? If you'd rather not set an end date, I can pause it open-ended and you can resume whenever you're ready.\n\nAlso, if you'd like to keep training while you're away, Stride Pro's offline downloads let you save workouts ahead of time so they work without signal. Without Pro, you can still do bodyweight sessions from the written exercise descriptions. Have a great trip.",
+  "input": 1585,
+  "output": 167
+}

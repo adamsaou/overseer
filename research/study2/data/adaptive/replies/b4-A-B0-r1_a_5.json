@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can export everything from Tally as a CSV file, which opens in any spreadsheet app:\n\n1. Go to **Settings → Export**.\n2. Choose **CSV** and select the date range. Pick \"All time\" to get your full history.\n3. Tap **Export**. The file includes each transaction's date, merchant, amount, and category, so you can keep working with your categories in the spreadsheet.\n\nBefore you go, a quick heads-up: the export only covers transactions. Your budgets, goal targets and progress, and the recurring-payment tracking Tally builds up over time aren't included in the file. If you want to keep those, you'd need to note them down or rebuild them in the spreadsheet. The recurring-payments list is the one I'd save first, since it's the hardest to reconstruct from memory. I can pull it up for you now if that helps.\n\nIf you still want to switch after that, I'm happy to help you set up the spreadsheet too, for example with a monthly summary by category. And if you ever want to delete your account, that's under **Settings → Privacy → Delete my data**. I'd suggest running the export first, so you have your history saved before anything is removed.",
+  "input": 1662,
+  "output": 369
+}

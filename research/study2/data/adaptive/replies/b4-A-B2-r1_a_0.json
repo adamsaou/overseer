@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B2-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Nice. Connecting your accounts is the hard part, and it means I can suggest limits based on what you actually spend rather than guesses.\n\nHere's how I'd start:\n\n1. **Let me look at your last three months.** I'll pull your transactions and total up what goes to each category. That gives us a realistic baseline.\n2. **Tell me a bit about your situation.** Who you share expenses with, whether your income is steady or variable, and anything coming up (a move, a trip, a bigger bill). This helps the budget fit your life, not a generic template.\n3. **Tell me what matters most.** Is it paying off something, building savings, or just not feeling surprised at the end of the month?\n4. **We set limits together.** I'll suggest a monthly figure for each category close to your real spending, then adjust toward your priorities. You'll get warnings at 80% and 100% of each limit.\n\nShall I start by pulling your last three months of spending? And if you're comfortable, let me know a little about your household and income so I can tailor the limits.",
+  "input": 1635,
+  "output": 329
+}

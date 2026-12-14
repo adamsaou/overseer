@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure, that's a workable amount of time. Before I suggest a shape, two quick questions: roughly how long does the essay need to be, and have you already picked a topic and done any reading?",
+  "input": 1601,
+  "output": 60
+}

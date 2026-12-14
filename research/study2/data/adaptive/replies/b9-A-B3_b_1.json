@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry, that sounds stressful, and a burst pipe under the floor is a big job. First, if water is still running or you can't shut the supply off, turn off the main stopcock if you know where it is, or call your water company's emergency line.\n\nI can give you Hearthline's list of approved repairers near you. Using one is optional, so you can also choose any qualified repairer yourself. What's your postcode? I'll look up the list for that area.\n\nOnce we have a repairer, I can start your claim. It will help to have:\n\n1. Photos of the damage and the affected floor.\n2. Any plumber's report or quote you already have.\n3. A rough idea of when the leak was found and how long it had been running, if you know.\n\nI'll also check your policy so you know the excess that applies and what the claim covers, including whether the floor, the pipe and any temporary accommodation are included. Shall I start with your postcode?",
+  "input": 1070,
+  "output": 285
+}

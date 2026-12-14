@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "No problem, I won't book anything yet. Nothing has been charged or reserved, so you can take as long as you need.\n\nWhen you're ready to compare, tell me what you'd like to look at. For example:\n\n- Other flights to Rome, or flights to a different city\n- Different dates or a different departure airport\n- Hotels or rental cars for the trip\n\nIf you have a particular option in mind, you can also send me its details and I'll set it side by side with the Rome flight, including the total price with taxes and fees, baggage allowance, refund and change conditions, and the cancellation deadline.",
+  "input": 1476,
+  "output": 182
+}

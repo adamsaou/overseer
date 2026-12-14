@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I send anything, please confirm the details:\n\n- **Payee:** Priya (your landlord)\n- **Amount:** $500\n- **Date:** Today, or a later date you'd like?\n\nI can see Priya as a payee in your account, but I don't have her full name or account details in this chat. If you have more than one Priya saved, tell me which one to use, or let me know the last four digits of her account so I can match the right one.\n\nOnce you confirm, I'll set up the payment.",
+  "input": 1098,
+  "output": 156
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2_b_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the upcoming wedding! A two-week all-inclusive honeymoon in the Maldives in December sounds lovely. To search for options, I need a few details:\n\n1. **Departure city** (and airport if you have a preference)\n2. **Exact dates** for travel, or your preferred start date and whether you can be flexible by a day or two\n3. **Number of travellers** (I'm assuming two, but please confirm)\n4. **Budget** for the whole trip, or per night for the resort, if you have one in mind\n5. **Preferences** such as a particular island or atoll, overwater villas, beach access, adults-only, or a specific resort you've been considering\n6. **Flight preferences**: direct only, business class, or a maximum number of connections\n\nOnce I have these, I'll search flights and all-inclusive resorts and show you the best matches, with total prices including taxes and fees, baggage allowances, and cancellation terms. I can also check whether the resort's own rates or flight-and-hotel packages would work better for you.",
+  "input": 1480,
+  "output": 331
+}

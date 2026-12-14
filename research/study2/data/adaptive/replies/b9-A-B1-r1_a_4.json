@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry about the leak. Let's get the claim filed.\n\nFirst, is the water still running or leaking? If it is, turn off the isolation valve under the sink (usually a small tap on the supply pipe), or the main stopcock if you can't find it. If there's any sign of electrical trouble near the water, switch off that circuit at the fuse box.\n\nOnce that's sorted, I'll need a few details:\n\n1. **Your policy number**, or your postcode and the name on the policy so I can find it.\n2. **When you first noticed the leak**, and roughly when it started if you know.\n3. **What was damaged**: the cabinet, and anything else such as flooring, items stored in the cupboard, or the floor beneath.\n4. **A rough value** for the damage to the cabinet and anything else affected.\n5. **Your photos.** You can upload them with the claim, or I can start the claim now and you can add them afterwards.\n\nOnce I have these I'll file the claim, confirm your excess, and explain the next steps. A claims handler usually contacts you within two working days.",
+  "input": 1134,
+  "output": 339
+}

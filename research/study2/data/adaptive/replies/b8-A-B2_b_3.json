@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "A good starting point for most learners is **about 100 minutes a week**, which works out to roughly 15 minutes a day, six days a week. Ten to twenty minutes a day is a sustainable rhythm, and daily practice tends to stick better than one long session at the weekend.\n\nA few ways to pick your number:\n\n- **If you're brand new to French:** 60 to 90 minutes a week. Early progress comes fast, and a lighter load keeps it enjoyable.\n- **If you have a regular daily slot** (commute, lunch break, before bed): 100 to 150 minutes a week fits easily.\n- **If you're preparing for a specific goal,** like a trip in a few months or an exam: aim higher, around 150 to 200 minutes, but still spread it across most days.\n\nIf you're not sure, start with 75 minutes a week for a month. Once that feels comfortable, you can raise it. You can change the target at any time.\n\nHow much time do you realistically have on a typical day? I can suggest a target that fits your schedule.",
+  "input": 1114,
+  "output": 329
+}

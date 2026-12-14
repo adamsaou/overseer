@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, you can export to a spreadsheet, but that's a Brightwork Plus feature. Plus ($3.99 a month or $29 a year) adds CSV export along with unlimited subjects in your stats and custom sounds. The timer, sessions, tasks and basic stats stay free.\n\nIf you'd like to track focus minutes next to your grades, the Plus export would make that easy, since you could open the CSV in any spreadsheet and line up the dates with your grade records. Without Plus, you can still check your focused minutes per day and per subject on the stats screen and type the numbers in yourself.\n\nWould you like me to pull up a summary of your past week so you can see what's there?",
+  "input": 1715,
+  "output": 219
+}

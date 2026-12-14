@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B1_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can pause it until you're back. I just need your return date so I can set the pause to end then. What day do you get home?\n\nYour logs and plan stay saved while it's paused, so nothing is lost. When you're back, tell me and we can pick up where you left off or adjust the plan for your first week home.",
+  "input": 1470,
+  "output": 93
+}

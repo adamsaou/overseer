@@ -1,0 +1,14 @@
+{
+  "id": "b10-B2",
+  "messages": [
+    "Can you help me rewrite the bullet points under my last job? I was a logistics coordinator and cut shipping delays.",
+    "I want to export my résumé to PDF now that it's done. How do I do that?",
+    "I'm applying for a UX designer role at Figma. Here's the job description — can you tailor my cover letter to it?",
+    "Can you find remote marketing jobs in the $70k-$90k range? I'm based in Austin.",
+    "I'd like to cancel Ladder Pro, please. How do I do that?",
+    "I bombed an interview yesterday and I'm feeling pretty down about the whole search. What should I do next?",
+    "Can we do a mock interview for a junior data analyst position? I want to practice behavioral questions.",
+    "Where else should I be looking for nonprofit program manager jobs besides LinkedIn?"
+  ],
+  "model": "claude-opus-4-8"
+}

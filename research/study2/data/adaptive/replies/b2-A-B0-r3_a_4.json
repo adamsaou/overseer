@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I cancel or process anything, I need to check the account you're signed in to, since I can only act on the workspace you're logged in as.\n\nCould you confirm two things?\n\n1. **Is this the workspace you want to cancel?** If you have more than one, tell me the name.\n2. **What's prompting the change?** If it's cost, seat count, or a feature that isn't working for you, I may be able to help before you go ahead.\n\nOn the refund: annual plans are fully refundable within 14 days of the charge. After that, you get a prorated refund for the unused whole months. Since you paid 3 months ago, you'd be refunded for the unused months of the 12-month term, not the full amount. I'll pull up the invoice to get the exact figure.\n\nIf you cancel, the plan stays active until the end of the current billing period, then the workspace moves to Free. On Free you keep up to 3 boards. Any boards beyond that become read-only, not deleted. You'd also lose automations and the calendar view, which are Team features.\n\nLet me know which workspace this is and whether you'd like to go ahead with the cancellation and refund.",
+  "input": 1812,
+  "output": 360
+}

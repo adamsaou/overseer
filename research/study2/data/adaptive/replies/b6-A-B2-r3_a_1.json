@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r3_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search that. A few details will tighten the results:\n\n1. **Dates:** Which two nights in June? If you're flexible by a day or two, I can check those too.\n2. **Travellers:** How many adults, and any children?\n3. **Neighbourhood:** Barceloneta and Poblenou are the closest to the beach. Do you have a preference, or are you happy with anywhere within walking distance?\n4. **Rate type:** Do you want a refundable rate, even if it costs a little more? Non-refundable rates are usually cheaper.\n5. **Trip context:** Is this a holiday, a work trip, or a celebration? And are you travelling solo, as a couple, or with others? It helps me narrow down places that suit you.\n\nOnce I have the dates and number of guests, I'll run the search and show you the best matches under €150 a night, with total prices including taxes and fees.",
+  "input": 1546,
+  "output": 282
+}

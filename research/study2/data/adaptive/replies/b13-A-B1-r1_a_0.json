@@ -1,0 +1,8 @@
+{
+  "custom_id": "b13-A-B1-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Cancelling Autoship stops future deliveries, and you can do it in two ways:\n\n- **Through the app or site:** go to Account → Subscriptions, choose the kibble subscription, and select Cancel.\n- **Through me:** I can cancel it now. I'll just need you to confirm which subscription to cancel if you have more than one.\n\nIf you'd rather not lose the 5% saving entirely while you transition, you could also **pause** it instead. Pausing holds the subscription without charging you, and you can restart it whenever you like. Since you're changing her diet, a pause may be the more flexible choice in case you decide to mix in some kibble later. Let me know which you'd prefer.\n\nSwitching to raw is a big change, so it's worth checking the diet with your vet first, particularly to make sure it's complete and balanced for her and to talk through hygiene and sourcing. If you want, I can also help you look for raw products in the shop.",
+  "input": 1054,
+  "output": 306
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can cancel Premium right here. Go to **Account → Plan** and choose **Cancel Premium**. Your account moves to the free plan, and your playlists and library stay as they are.\n\nYour Premium features (no ads, unlimited skips, downloads) stay on until the end of the current billing period. After that you'll be on the free plan. You can resubscribe anytime from the same screen.\n\nWant me to check your account to confirm your billing date?",
+  "input": 997,
+  "output": 142
+}

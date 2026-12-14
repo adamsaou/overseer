@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry about the cancellation. To look at your options, I need your booking reference (it's usually six letters and numbers, in your confirmation email). Once I have it, I'll pull up the booking and check the flight status.\n\nIn general, when an airline cancels a flight, you usually have these options:\n\n- **Rebooking** on the airline's next available flight at no extra cost.\n- **A full refund** to your original payment method, even if your fare was non-refundable, since the airline cancelled rather than you.\n- **Compensation**, if the flight is covered by passenger-rights rules. For example, EU, UK or other comparable rules can entitle you to a payment depending on the flight distance, the notice you were given, and the reason for the cancellation. Extraordinary circumstances like severe weather can exempt the airline.\n\nOnce I have your reference, I'll set out exactly what your fare and the airline's policy allow, and I can search alternative flights to London if that would help you get there sooner.",
+  "input": 1550,
+  "output": 311
+}

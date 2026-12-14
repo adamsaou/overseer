@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Cancelling a card is a permanent step, and freezing it is a reversible alternative if you want to keep it as a backup.\n\nHere's the difference:\n\n- **Freeze:** the card stops working straight away, but you can unfreeze it any time from the app. Your phone wallet keeps working as normal.\n- **Cancel:** the card is closed for good and can't be reactivated. If you ever need a physical card again, you'd order a new one.\n\nSince you're using your phone wallet, cancelling is a reasonable choice. Before I do it, please confirm:\n\n1. Which card do you want cancelled? Is it the debit card ending in the last four digits shown in your app?\n2. Is there any recurring payment or subscription linked to this card? If so, those will need a new payment method, or they may fail.\n\nOnce you confirm, I'll cancel it.",
+  "input": 1096,
+  "output": 275
+}

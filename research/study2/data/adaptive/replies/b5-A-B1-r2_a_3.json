@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B1-r2_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'll check the stock on the Summit 2-person tent for you.\n\nBefore I do: I don't have a product ID for it yet, and I can't see your cart from here. Could you tell me the product name exactly as it's listed, or a link to the product page? Then I'll look up current stock. If the tent comes in more than one colour or size, let me know which one you want and I'll check that variant specifically.",
+  "input": 1529,
+  "output": 124
+}

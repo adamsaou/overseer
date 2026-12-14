@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3-r1_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the new house. An older roof is worth thinking about, so here's how I'd approach it.\n\nThe first thing to check is your buildings cover, since that's what pays for roof repairs after storm damage, fire or similar events. I'd like to look at your current policy so I can tell you exactly what it includes and whether there are any limits or exclusions that matter for an older roof. If you give me your policy number, or the name and address on the policy, I can pull that up.\n\nOn extras, I'd suggest you consider these, depending on what you find:\n\n- **Home emergency callout ($6 a month):** This helps if a leak or other urgent problem needs someone out quickly. With an older roof, that's the kind of call you're more likely to make.\n- **Accidental damage ($4 a month):** This covers accidents such as a ladder slipping onto a gutter, if you're planning DIY work or inspections on the roof.\n\nNeither extra is required, and you can add or remove them at any time. I'd also suggest getting a roof inspection soon after moving in. A report on its condition is useful both for your own planning and in case you ever need to claim, because it shows the state of the roof at the start of your cover.\n\nWould you like me to check your current policy first?",
+  "input": 1125,
+  "output": 390
+}

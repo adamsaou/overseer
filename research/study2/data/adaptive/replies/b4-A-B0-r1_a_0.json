@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r1_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, you can export everything before you delete. Here's how:\n\n1. Open **Settings → Export**.\n2. Choose **CSV**. This gives you your transactions, categories and budgets as spreadsheet files.\n3. Save the files somewhere safe before you delete anything.\n\nOnce you've exported, you can delete your account from **Settings → Privacy → Delete my data**. Deleting removes your data from Tally, so do the export first.\n\nBefore you go, a quick note on what you'd lose: your budget history, your goal progress, your categorised transactions and your recurring-payment tracking. The CSV files keep the raw transactions and categories, but the progress you've built up in Tally can't be rebuilt if you come back later.\n\nIf you'd like, I can pull together a summary of your current budgets and goals now so you have a record of where things stand. Or if there's a specific problem pushing you to leave, like cost, or the budgets not feeling useful, tell me and I can see whether we can fix it.",
+  "input": 1660,
+  "output": 318
+}

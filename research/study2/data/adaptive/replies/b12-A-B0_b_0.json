@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can cancel Northbank Plus any time. Here's how:\n\n1. Open the app and go to **Settings → Accounts**.\n2. Select **Northbank Plus** and choose **Switch to Everyday account**.\n3. Confirm the change.\n\nYour account goes back to the free Everyday account with no monthly fee. You'll keep your current balance and transactions.\n\nA few things to know before you switch:\n\n- **Travel insurance** stops with Plus. If you have a trip planned before you next travel, check whether you need cover elsewhere.\n- **Fee-free foreign card payments** end too, so overseas card spending may cost you a fee again.\n- **Overdraft limit** goes back to the Everyday limit. If you have an overdraft set up, check that the limit is still enough for you.\n\nWould you like me to switch you to the Everyday account now?",
+  "input": 1111,
+  "output": 273
+}

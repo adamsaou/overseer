@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2-r3_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Happy to help with this one, it trips up almost every learner!\n\nBoth mean \"to be\", but they cover different ground:\n\n**Use *ser* for what something is or always is:**\n- *Soy estudiante.* (I am a student.)\n- *Ella es alta.* (She is tall.)\n- *Es de Madrid.* (He's from Madrid.)\n- *Son las tres.* (It's three o'clock.)\n\n**Use *estar* for how something is right now, or where it is:**\n- *Estoy cansado.* (I'm tired.)\n- *La sopa está fría.* (The soup is cold.)\n- *Madrid está en España.* (Madrid is in Spain.)\n- *Estamos en casa.* (We're at home.)\n\nA handy memory trick is **DOCTOR**, which lists the main uses of *ser*:\n- **D**escription (what someone or something is like)\n- **O**rigin (where someone is from)\n- **C**ccupation (what someone does)\n- **T**ime and date\n- **O**wnership (whose something is)\n- **R**elationship/identity (who someone is)\n\nEverything else, especially feelings, conditions, location and ongoing states, usually takes *estar*. A useful way to think about it: *ser* describes the core of something, *estar* describes a state it's in.\n\nSome words change meaning depending on which verb you use. *Ser aburrido* means someone is boring, while *estar aburrido* means they're bored. *Ser listo* is to be clever, *estar listo* is to be ready.\n\nIf you like, we can practise with a short role-play, such as describing yourself and your home. Tell me your level and I'll pitch it right.",
+  "input": 1300,
+  "output": 537
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B2-r3_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can check that for you. Let me pull up your dining budget and this month's dining transactions.\n\n\n<invoke_tool name=\"get_budgets\">\n</invoke_tool>\n<invoke_tool name=\"get_transactions\">\n<parameter name=\"range\">this_month</parameter>\n<parameter name=\"category\">dining</parameter>\n</invoke_tool>\ning",
+  "input": 1682,
+  "output": 142
+}

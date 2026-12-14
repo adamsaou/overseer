@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r1_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Baggage allowances on basic economy fares to Paris depend on the airline and the route, so I can't give you a single answer yet. Most basic economy fares include a personal item (a small bag that fits under the seat) and no checked bag, but some carriers allow a carry-on and others charge for checked luggage even on international routes.\n\nIf you tell me your departure city and travel dates, I'll search and show you the exact baggage allowance for each basic economy option, along with the total price and cancellation terms. If you're already holding a booking, share the reference and I'll look up what's included on that fare.",
+  "input": 1528,
+  "output": 185
+}

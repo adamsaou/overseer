@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That's a rough feeling, and it's common after an interview that didn't go well. One bad interview doesn't say much about your overall search. Most people bomb at least one along the way.\n\nA useful next step is to write down what happened while it's fresh. Which questions threw you? Where did you lose your thread, and did anything go well? Once you have that, we can work on the specific weak spots. If it was behavioural questions, we can shape your examples into a clear STAR structure. If it was the \"tell me about yourself\" opener or explaining why you want the role, we can rehearse those.\n\nIt would also help to know which role it was for and what kind of questions they asked. If you tell me, we can run a short mock interview on the same type of role so you get a chance to practise the parts that felt shaky. You can also tell me how you're doing overall, including how long you've been searching and what's been hardest, and we can plan the next few steps together.",
+  "input": 1166,
+  "output": 284
+}

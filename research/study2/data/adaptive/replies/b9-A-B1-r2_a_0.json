@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r2_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can remove it yourself in the app or on the website:\n\n1. Go to **Account → Policy**.\n2. Find **Home emergency callout** in your list of optional extras.\n3. Select **Remove** and confirm.\n\nIf you'd rather I do it, I can remove it for you now. I'll show you the new monthly price before I make the change, so you know exactly what you'll be paying.\n\nRemoving it won't affect your buildings or contents cover, and I'll confirm the refund or saving once it's done. If you ever want it back, you can add it again at any time.",
+  "input": 1188,
+  "output": 176
+}

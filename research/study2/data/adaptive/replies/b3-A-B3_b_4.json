@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B3_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That's a decision I can help you think through, but the answer depends on what you want from training, so let's look at a few things.\n\nKeep the gym if you regularly lift heavier than bodyweight allows, want to progress on barbell lifts or machines, or find the gym environment motivating and you'd miss it. Cancel if you're getting consistent sessions at home, your bodyweight work is still giving you progress, and the membership cost is better spent elsewhere, like on a pair of adjustable dumbbells or a resistance band set.\n\nA few questions that might help:\n- How often have you been going to the gym in the last month?\n- Is there a specific goal bodyweight training isn't meeting, like building strength in your legs or upper body, or getting more running endurance?\n- Could you get what you need from a home setup for under the cost of a few months' membership?\n\nIf bodyweight is working and you just need a little more load, adjustable dumbbells or bands often cover most of what a basic gym offers. If you tell me your goal and roughly how many days a week you can train, I can build a plan that works from home, and you can decide about the membership with that in hand.",
+  "input": 1478,
+  "output": 356
+}

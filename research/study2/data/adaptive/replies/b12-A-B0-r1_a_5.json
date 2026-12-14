@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I cancel it, a quick heads-up: cancelling the physical card won't remove the card from your phone wallet unless it's linked to the same card. If your phone wallet is tied to this debit card, it will stop working too once the card is cancelled. Check in your wallet app (Apple Pay or Google Pay) to see which card it's using.\n\nThere are a couple of ways to go:\n\n- **Cancel the card** if you're sure you don't need it. I'll use `freeze_card()` first so it can't be used while we sort this out, and then you can confirm the cancellation.\n- **Freeze it instead** if you want to keep it as a backup. Nothing gets lost, and you can unfreeze it any time.\n\nYour Everyday account stays open either way, so your balance and direct debits aren't affected. Do you want me to freeze the card now, or cancel it? And is your phone wallet set up with this card?",
+  "input": 1257,
+  "output": 295
+}

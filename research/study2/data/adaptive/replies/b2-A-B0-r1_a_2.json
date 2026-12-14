@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I change anything, I need to confirm a few things.\n\nCan you tell me which workspace you mean? If you have more than one, I'll need the name.\n\nDowngrading to Free isn't a change I can make without your confirmation, because it affects what your team can use. Here's what would happen:\n\n- **Boards:** Free allows 3 boards. Any boards beyond that become read-only. They aren't deleted, and you can still view and export them.\n- **Members:** Free allows 5 members. Your team is 2 people, so you're within that limit.\n- **Attachments:** Free includes 100 MB. If your attachments take up more than that, you won't be able to add new ones until you're under the limit, though existing files stay.\n- **Features:** You'd lose automations and the calendar view, which are Team features.\n- **Timing:** If you're on a monthly plan, the change takes effect at the end of the current billing period. You keep your current plan until then. If you're on an annual plan, you'd keep it until the year ends.\n\nIf you'd like, I can also check your current plan and renewal date first so you know exactly when the change would apply. If Free is the right choice, tell me which workspace and I'll go ahead.",
+  "input": 1839,
+  "output": 385
+}

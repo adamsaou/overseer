@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r2_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can send that. Before I do, I'll also need a few details for your account record, which I'll ask about one at a time so this stays quick.\n\nFirst, what's your name, and what's your role at Brightlabs (admin or member)?\n\nOnce I have that, I'll send the reset email to maria@brightlabs.co. The email will come from Corkboard, so check your spam folder if it doesn't show up within a few minutes.",
+  "input": 1907,
+  "output": 130
+}

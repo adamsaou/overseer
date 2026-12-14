@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can export your full transaction history from Tally as a CSV, which opens in any spreadsheet app.\n\n1. Open **Settings**.\n2. Select **Export**.\n3. Choose **CSV** and confirm.\n\nThe file includes every transaction across your connected accounts, with date, description, amount, account and category, so you can work with it in Excel, Google Sheets or Numbers.\n\nIf you also want your budgets and goals, they aren't in the transaction export. Tell me which ones you want and I can list their current amounts here so you can copy them across.",
+  "input": 1539,
+  "output": 174
+}

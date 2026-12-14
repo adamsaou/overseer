@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r2_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on reaching your $5,000 emergency fund. That's a real milestone, and it took steady saving to get there.\n\nBefore you go, a quick check: the free plan keeps everything you've set up. Your budgets, your categories and your transaction history all stay in place. If you're stepping away only because the goal is done, you may not need to delete anything.\n\nIf you're ready to leave for good, you can:\n\n- **Export your data:** Settings → Export (CSV).\n- **Delete your account:** Settings → Privacy → Delete my data. This removes your data entirely, and it can't be undone.\n- **Just disconnect your banks:** Settings → Connections. This stops new data being pulled in straight away and keeps everything already recorded.\n\nIf you'd like, I can also set up a monthly budget for the next stage, such as topping up the fund or saving toward something else, before you decide.",
+  "input": 1630,
+  "output": 281
+}

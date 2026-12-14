@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2-r2_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Welcome to Parlo, and good choice! Japanese is a rewarding language to start with, and you'll begin with the writing systems, which is a big first step.\n\n**Where to begin:**\n\n1. **Learn hiragana first.** It's the basic Japanese phonetic alphabet, with 46 core characters. Most learners get through it in one to two weeks with about 15 minutes a day. Everything else builds on it.\n2. **Then katakana.** It's used mainly for foreign loanwords (coffee is コーヒー, \"kōhī\"). It has the same sounds as hiragana, so it goes quickly once you know hiragana.\n3. **Start simple vocabulary and greetings** once you can read the kana: こんにちは (konnichiwa, hello), ありがとう (arigatō, thank you), はい / いいえ (hai / iie, yes / no).\n4. **Basic sentence patterns**, like \"I am ___\" (わたしは___です, watashi wa ___ desu).\n\n**A simple plan for week one:** 15 minutes a day, split between hiragana and a few greetings. Short, daily sessions work better than one long session a week.\n\nWould you like me to set a daily target for you? Tell me how many minutes a day feels realistic, and I'll set it up. I can also start with a short greeting practice so you can hear how it sounds in conversation.",
+  "input": 1249,
+  "output": 441
+}

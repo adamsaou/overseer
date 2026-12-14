@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r3_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the new job! Good timing to tidy up before Monday.\n\nBefore you cancel anything, I'd export these:\n\n- **Your résumé** (PDF and Word). It's the document you'll want for future roles, and it's easy to lose track of versions.\n- **Any tailored versions** you made for specific applications, if you want to keep them as reference.\n- **Your application tracker.** It's a useful record of where you applied and what you learned from each stage. I can pull that up as a summary you can keep.\n- **Cover letters** you wrote in Ladder. Copy them out if you'll want them later.\n\nIf you tell me which of these you want, I'll export them now. Then you can go to Settings → Account to cancel anything else.\n\nOnce you're settled in, you may want to stop job alerts and archive your applications to keep things clean. Only cancel Ladder Pro if you're sure you won't need the unlimited résumés or the salary insights again. Since you're starting a new role, a few weeks in you might find those useful if you ever look again. Your call, though.",
+  "input": 1179,
+  "output": 337
+}

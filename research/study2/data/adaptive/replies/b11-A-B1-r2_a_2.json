@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r2_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Good news: offline listening is a Premium feature, so you'll want Premium (or Duo or Family if you're sharing) before the flight. Here's how to get your albums ready:\n\n1. **Upgrade to Premium** if you haven't already. Go to Account → Plan and pick a plan. The Premium plan is $10.99 a month, Duo is $14.99 for two people, and Family is $17.99 for up to six. Students get Premium for $5.99.\n2. **Find your albums.** Search by title or artist, or open them from your library.\n3. **Tap the download icon** on each album page (the arrow pointing down). Downloads turn green when they're finished.\n4. **Check before you go.** Open Downloads in your library while you still have wifi to confirm everything has saved.\n\nA few tips:\n- Download on wifi rather than mobile data to save your allowance.\n- Your downloads stay available offline, and you can keep listening with no connection.\n- Premium also gives you unlimited skips and higher-quality audio, which sounds great on a long flight.\n\nWhich albums are you planning to take? I can help you find them or build a playlist of them so they're easy to download all at once.",
+  "input": 1169,
+  "output": 376
+}

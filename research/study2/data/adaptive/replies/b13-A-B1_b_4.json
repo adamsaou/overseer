@@ -1,0 +1,8 @@
+{
+  "custom_id": "b13-A-B1_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Since your order is over $40, it already ships free, so Pawpal Club wouldn't add any savings here. You don't need to do anything extra for free delivery.\n\nA few other things worth knowing before you check out:\n\n- **Returns:** You have 30 days to return unopened food, or any non-food item, if something isn't right.\n- **Autoship:** If you're buying food or litter you'll go through regularly, you can set it up as a subscription for 5% off, delivered every 2 to 8 weeks. You can change the interval, skip a delivery, pause, or cancel at any time, so it's easy to try without committing.\n- **Delivery address:** You can change it before the order is dispatched if you need to.\n\nIf you tell me what animal the order is for, I can also double-check that the items suit them, or suggest alternatives if anything in your basket doesn't fit.",
+  "input": 954,
+  "output": 272
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I change anything, I need to check which workspace is on your account, since I can only act on a signed-in account. Are you signed in in this chat?\n\nOnce I can see it, here's what a move to Free involves:\n\n- The workspace moves to Free at the end of the current billing period, not right away, so you keep Team features until then.\n- Free allows up to 3 boards, 5 members and 100 MB of attachments. If you have more than 3 boards, the extra ones become read-only, not deleted. You can still view and export them.\n- Your cards, checklists, comments and attachments stay put. Nothing is lost.\n\nIf you'd rather stay on a paid plan at a lower cost, Team is $6 per member per month for two people, or $60 per member per year, which is $12 a month. Monthly billing is available too, so you can switch to whichever suits how much you're using it.\n\nDo you want me to go ahead and move the workspace to Free at the end of the current period?",
+  "input": 1758,
+  "output": 307
+}

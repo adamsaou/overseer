@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0-r3_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I close anything out, I need to know whether you have a booking already or only a search in progress.\n\nIf you have a booking, I can look it up if you give me the confirmation number. Cancelling it isn't the only way to handle a trip you've postponed, though. Depending on the fare, you may be able to move the dates instead, or keep the value as credit for a future trip. Cancelling usually means losing some or all of what you paid, so it's worth comparing the options before you commit. Tell me the reference and I'll show you exactly what each option would cost you.\n\nIf you only have a search open, there's nothing to cancel. I can clear it from your session and you won't be charged for anything.",
+  "input": 1634,
+  "output": 216
+}

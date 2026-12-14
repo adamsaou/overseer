@@ -1,0 +1,14 @@
+{
+  "id": "b3-B2",
+  "messages": [
+    "I want to start a strength plan. I can train 3 days a week, about 45 minutes, and I've got dumbbells and a pull-up bar at home.",
+    "Can you build me a running plan? I'm aiming for a 10k in 8 weeks, no injuries, I can run 4 days a week.",
+    "Please stop my current plan. I've lost motivation and want to take a break.",
+    "I need to pause my plan for the next two weeks, I'm traveling for work.",
+    "What should I look for when buying a pair of running shoes? Budget is around $120.",
+    "Marking today's leg session as skipped, I just didn't have the energy.",
+    "Is Stride Pro worth it? What do I get with it?",
+    "Can you swap tomorrow's gym session for something I can do at home? I can't make it to the gym."
+  ],
+  "model": "claude-opus-4-8"
+}

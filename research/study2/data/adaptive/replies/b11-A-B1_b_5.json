@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes. Tidewave's Duo plan is built for exactly this: two people on one subscription. It's $14.99 a month, compared with $10.99 for one Premium account, so you'd pay about $4 more a month and both of you would get no ads, unlimited skips, downloads and high-quality audio.\n\nEach person keeps their own login, playlists and library, so you won't have to share a password or mix up your listening history. You'd just need to move from your two separate accounts onto the Duo plan.\n\nIf you're on separate Premium accounts now, you'd probably save money by cancelling one and switching the other to Duo. Two Premium accounts cost $21.98 a month, while Duo costs $14.99. If either of you is on the free plan, Duo still gets you both ad-free for less than two separate Premiums.\n\nI can check your current account and walk you through the switch if you'd like. Do you want me to look at your account first?",
+  "input": 1010,
+  "output": 292
+}

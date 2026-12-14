@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B2-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Good thinking. A high-yield savings account can be a sensible home for an emergency fund or savings you'll need within a few years. Here's what to compare:\n\n**The things that matter most**\n- **Interest rate (APY/AER):** Compare the annual percentage yield, since it includes compounding. Check whether the rate is an introductory \"bonus\" that drops after a few months, and what the standard rate is after that.\n- **Fees:** Look for no monthly maintenance fee, no minimum balance requirement (or one you can comfortably meet), and no fees for transfers you'll use.\n- **Access:** How quickly can you move money out to your everyday account? Some banks limit withdrawals per month or take a few business days.\n- **Protection:** Confirm the institution is covered by your country's deposit insurance scheme (such as FDIC in the US or FSCS in the UK) and that the limit covers your balance.\n\n**Practical points**\n- Online banks often offer higher rates than traditional banks, but check how they handle customer service and whether you can reach a person if something goes wrong.\n- Rates can change at any time, so a good rate today isn't guaranteed.\n- Independent comparison sites are a quick way to see current offers side by side.\n\nIf you tell me roughly how much you want to save and what for (an emergency fund, a holiday, a house deposit), I can work out how much you'd need to set aside each month in Tally, and whether the timeline is realistic. I can also look at your recent spending to suggest a reasonable amount to put aside.",
+  "input": 1633,
+  "output": 491
+}

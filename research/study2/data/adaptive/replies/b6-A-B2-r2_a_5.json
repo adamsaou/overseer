@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r2_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search that for you. A few details will help me find the right fares:\n\n1. **Dates:** What are your outbound and return dates in October? If you're flexible by a day or two, tell me that too, since it can change prices a lot.\n2. **Airports:** Are you flying from LAX, or would Burbank, Long Beach or Ontario work?\n3. **Cabin and bags:** Economy, premium economy or business? Do you need checked bags, or is carry-on enough?\n4. **Preferences:** Direct flights only, or are connections fine if they save money? Any preferred airline?\n5. **Trip context:** Is this a holiday, a special occasion, or work? Some fares and lounge access depend on that.\n\nOnce I have the dates, I'll show you the best options with total prices, including taxes and fees, and the baggage and cancellation terms for each.",
+  "input": 1555,
+  "output": 273
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r1_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on reaching your $5,000 emergency fund. That's a real milestone, and it took steady work.\n\nBefore you go, here's what you'd be leaving behind: your budget history, your goal progress, the categorised transaction data, and the recurring-payment tracking. Those are hard to rebuild if you ever want them again. Many people find that once the emergency fund is done, the next useful step is a budget for the rest of their money, or a goal for something they're saving toward, so it may be worth keeping Tally for that. Budgets, goals and the standard reports are free, so keeping it costs you nothing.\n\nIf you still want to leave, that's completely fine. You can:\n\n- **Export your data** from Settings → Export (CSV), so you keep a copy of your history.\n- **Delete your account** from Settings → Privacy → Delete my data. This removes everything, and it can't be undone.\n\nIf you'd rather keep the app but just stop the bank connections, you can disconnect them in Settings → Connections. Nothing new is read after that.\n\nWould you like me to set up a new goal first, or would you prefer to go ahead with the export?",
+  "input": 1661,
+  "output": 361
+}

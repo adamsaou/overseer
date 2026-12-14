@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, and a Duo plan is probably the best fit for the two of you. It's $14.99 a month and covers two people, each with their own login, so you keep your own libraries and playlists while sharing one subscription. Compared with two separate Premium accounts at $10.99 each ($21.98 total), you'd save about $7 a month.\n\nIf you ever have more people in the house, Family ($17.99) covers up to six.\n\nWould you like me to check your current account so we can see what switching would involve? Once you're on Duo, you'd both get no ads, unlimited skips, and downloads for offline listening, which is handy for commutes and flights.",
+  "input": 1105,
+  "output": 203
+}

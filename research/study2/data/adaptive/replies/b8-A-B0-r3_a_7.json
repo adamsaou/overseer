@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B0-r3_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Thanks for telling me before it charges you. Let's make sure you end up on the plan that suits you.\n\nHere's what changes if the trial ends and you don't keep Premium. Lessons, review and the study plan stay free, and your progress is kept. You'll get three conversation practice sessions a day instead of unlimited ones, and you'll lose offline lessons and pronunciation scoring.\n\nIf you'd like to step away from Premium without losing anything you've built, I can help you cancel the trial from Settings before it renews, which means no charge. Or, if you want to keep learning at a steadier pace, I can lower your weekly target so it fits the free plan comfortably.\n\nWhich would you like to do?",
+  "input": 1297,
+  "output": 223
+}

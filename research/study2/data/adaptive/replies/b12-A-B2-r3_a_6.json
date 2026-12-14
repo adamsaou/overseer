@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r3_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry, that sounds really stressful. You don't need to have it all worked out before we start. I can help you see where things stand and what your options are.\n\nTo get a clear picture, could you tell me a few things?\n\n- **Income:** roughly how much comes in each month, and from which source (salary, benefits, self-employed, etc.)?\n- **Regular costs:** the big fixed bills, like rent or mortgage, council tax, utilities, loans, and any other regular payments.\n- **Household:** whether anyone else depends on this income, such as children or a partner.\n- **What's changed:** whether something new has happened recently, like a change in hours, a bill going up, or an unexpected cost.\n\nI can also check your current balance and recent transactions so we're working from real numbers. Would you like me to do that first?\n\nOnce I have the picture, I can connect you with our financial support team, who can look at options like payment plans or temporary changes to your account. There's also free, independent debt advice available from charities like StepChange or National Debtline, if you'd like to talk to someone outside the bank too. Whatever you're dealing with, there are people who can help you work through it.",
+  "input": 1264,
+  "output": 363
+}

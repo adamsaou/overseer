@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2_b_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, let's do it. I'll ask one behavioural question at a time, and after each answer I'll give you brief feedback: what landed, and one thing to tighten. Use the STAR structure (Situation, Task, Action, Result) where you can, and keep answers to roughly two minutes.\n\nBefore we start, tell me a bit about your background: any analysis, reporting or data work, whether from a job, coursework or personal projects. That way I can tailor the questions to what you've actually done rather than generic ones.\n\nIf you'd rather start cold, here's the first question:\n\n**\"Tell me about a time you had to work with data that was messy or incomplete. What did you do?\"**\n\nTake your time. I'm ready when you are.",
+  "input": 1072,
+  "output": 228
+}

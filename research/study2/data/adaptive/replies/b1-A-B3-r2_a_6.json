@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r2_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For a three-week revision plan, I'd start with a calendar tool that can block out time across days, since that's what you'll need most.\n\nNotely is the option I'd point you to first. It's a notes and planning app that handles dated plans well, and it's the one we've tested most smoothly alongside Brightwork, so the two fit together with the least fuss. If you'd prefer something built purely around calendars, Google Calendar or Outlook are solid choices and work fine with a timer like ours.\n\nWhichever you pick, the plan itself matters more than the tool. To set it up, tell me:\n\n1. Which exams you have and their dates.\n2. Roughly how many hours a day you can realistically study.\n\nThen I can suggest how to split each week by subject, and we can start the first focus session in Brightwork whenever you're ready.",
+  "input": 1687,
+  "output": 259
+}

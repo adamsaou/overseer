@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r3_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can export everything from Settings → Export. Choose CSV, and it will include your full transaction history across all connected accounts, along with your categories.\n\nBefore you go, here's what you'd be leaving behind in Tally, so nothing surprises you later:\n\n- **Budgets:** any monthly limits you've set per category. The CSV won't include these, so you'd need to note them down or recreate them in your spreadsheet.\n- **Goals:** any savings targets, their dates and your monthly amounts.\n- **Custom categories and recategorisations:** the export will show your transactions with the categories you've assigned, but the category list and the rules behind them stay in Tally.\n- **Recurring payment tracking:** the subscriptions list Tally has built up.\n- **Connections:** your linked bank and card accounts. These stop being read by Tally once you disconnect them, and any new transactions won't reach your spreadsheet automatically.\n\nIf you tell me which budgets and goals you have, I can list them here so you can copy them across. Once you've exported and checked the file, you can decide whether to delete your account. Would you rather pause and come back later instead? Your data stays put if you do that.",
+  "input": 1648,
+  "output": 373
+}

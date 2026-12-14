@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3-r3_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Hitting the six-skips-an-hour limit on the free plan is frustrating, especially on the road. Here are your options:\n\n**Upgrade to Tidewave Premium** ($10.99/month). Skips are unlimited, and you also get no ads, downloads for offline listening, and higher-quality audio. If you're driving a lot, this is the most direct fix. Students pay $5.99. If you share the account, Duo ($14.99) covers two people and Family ($17.99) covers up to six.\n\n**Work around the limit without paying:**\n- **Build a playlist of songs you like** and let it play through. You don't need to skip if the queue already has what you want.\n- **Use shuffle or radio-style listening.** Shuffle play on mobile is free, so you can let it run without skipping.\n- **Save favourites to your library** so you can get back to them quickly without searching while you drive.\n\nIf you tell me what you usually listen to or where you drive, I can put together a driving playlist that you won't feel the need to skip through. Would you like me to do that, or look at the upgrade options in more detail?",
+  "input": 1091,
+  "output": 350
+}

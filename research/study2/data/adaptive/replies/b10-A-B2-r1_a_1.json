@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "To export your résumé as a PDF, go to your résumé in the builder and choose Export, then select PDF. The file will download to your device, ready to attach to applications.\n\nIf you'd like, I can pull up your current résumé first so you can check the final version before exporting. I can also export it for you directly using the export tool, if you prefer.",
+  "input": 1156,
+  "output": 104
+}

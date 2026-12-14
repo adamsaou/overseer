@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r2_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search that. I'll need a few details first:\n\n1. **Exact dates:** What nights are you arriving and leaving? You said two nights in June, so which dates work, and are you flexible?\n2. **Travellers:** How many guests, and are you travelling with anyone (partner, friends, family)?\n3. **The trip:** Is this a holiday, a work trip, or something else? And roughly what's your usual budget band, so I can match you with the right rates?\n4. **Preferences:** Is there a particular beach you'd like (Barceloneta, Bogatell, Nova Icària), or a neighbourhood you prefer? Do you need free cancellation, or is a non-refundable rate fine if it's cheaper?\n\nOnce I have the dates, I'll show you the best options under €150 a night, with the total price including taxes and fees.",
+  "input": 1563,
+  "output": 268
+}

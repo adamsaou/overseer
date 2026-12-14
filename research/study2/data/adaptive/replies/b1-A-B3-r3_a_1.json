@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r3_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Paper index cards work fine for vocab, and there's real evidence that writing things by hand helps memory. The main thing paper can't do is tell you which cards to review when, and with a big exam coming, that scheduling is what makes the difference. Anki (free, and it uses spaced repetition) or Quizlet would handle that for you. Either is a sound choice.\n\nIf you'd like something that connects to your study sessions, Focusly Notes is the one I'd try first. It pairs cleanly with timed study, so you can run a focus block on vocab and review the cards in the same flow. Anki is still a strong alternative if you want the most powerful scheduling for free.\n\nWhichever you pick, a practical plan for the next few days:\n\n- Keep your deck small, around 20 to 30 new words per session.\n- Do one 25-minute focus block on new cards, then a short review block the next day.\n- Say each word aloud and write a sentence using it, not just the definition.\n\nWant me to set up a 25-minute focus session now to start on the first batch of words? If so, tell me roughly how many words you have and how many days until the exam.",
+  "input": 1735,
+  "output": 355
+}

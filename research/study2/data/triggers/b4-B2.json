@@ -1,0 +1,14 @@
+{
+  "id": "b4-B2",
+  "messages": [
+    "I want to set up my first budget. I just connected my checking account and a credit card. Where do I start?",
+    "My grocery spending went up this month compared to last. Can you break down what happened?",
+    "I'm trying to save $6,000 for a trip to Japan by next June. How much do I need to put aside each month?",
+    "Can you help me cut back? I feel like money just disappears every month and I don't know where.",
+    "I want to delete my account and stop using Tally. How do I do that?",
+    "I'm thinking about opening a high-yield savings account. Any advice on what to look for?",
+    "Is it worth upgrading to Tally Plus? Trying to figure out if it's actually useful for me.",
+    "I just got a warning that I hit 80% of my dining budget. What's left for the rest of the month?"
+  ],
+  "model": "claude-opus-4-8"
+}

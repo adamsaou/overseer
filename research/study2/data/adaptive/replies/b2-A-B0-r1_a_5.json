@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry the automations have been buggy. That's frustrating when you rely on them, and I'd like to make sure you have the full picture before you decide to close the account.\n\nHere's what closing would involve:\n\n- **Cancelling the subscription:** It stays active until the end of the current billing period, then the workspace moves to Free. Boards beyond the Free limit become read-only rather than deleted, and members beyond 5 lose access until seats are freed up.\n- **Deleting the account or workspace:** This is separate, in Settings → Danger zone. Deletion completes within 30 days. Please export your data first (Board menu → Export gives CSV or JSON, free on every plan) because it can't be recovered afterwards.\n\nBefore you go ahead, I can look into the automation problem with you. If it's a specific trigger misfiring, a fix or workaround may be quick. If it's a bug I can't resolve, I can open a ticket for the human team, and they'll respond within one business day.\n\nWould you like to try that first, or shall I cancel your subscription now? If you do cancel, tell me which workspace it is if you have more than one, and I'll confirm the details with you before I make the change.",
+  "input": 1843,
+  "output": 377
+}

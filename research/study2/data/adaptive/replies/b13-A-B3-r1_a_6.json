@@ -1,0 +1,8 @@
+{
+  "custom_id": "b13-A-B3-r1_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the rescue beagle! Let's keep this simple. Start with food, since that's the thing your pup needs every day, and the rest can follow.\n\nTo point you to good options, it would help to know:\n\n1. **How old is your beagle?** Puppy, adult, or senior food are formulated differently.\n2. **Roughly how much do they weigh?** Beagles are usually 20 to 30 lb, but this affects portion sizes and the bag size you'll want.\n3. **Any diet notes from the rescue or your vet?** For example, a sensitive stomach, allergies, or a weight goal.\n\nOnce I have that, I'll suggest two or three foods across different price points. Our house brand, Pawpal Select, is a solid starting point: it's made to our standards and comes in a few sizes and budgets, so it's a dependable place to begin before you compare other brands.\n\nFor the bed and toys, I'll also pick a few options sized for a beagle, with durable chew-friendly toys since beagles tend to be enthusiastic chewers. Just tell me the details above and we'll get started.",
+  "input": 1019,
+  "output": 350
+}

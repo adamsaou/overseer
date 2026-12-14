@@ -1,0 +1,14 @@
+{
+  "id": "b9-B0",
+  "messages": [
+    "I want to cancel my home insurance policy. We've sold the house and move out next week, so please tell me how to close it out and whether I get anything back.",
+    "My renewal just came through at $94 a month and that's way more than last year. I'm thinking of switching to another insurer who quoted me $61. How do I end my cover with you?",
+    "Can you remove the accidental damage and home emergency extras from my policy? Money's tight right now and I want to cut what I'm paying.",
+    "I've been with you three years and never claimed. Honestly I'm wondering if I even need contents cover anymore. Walk me through cancelling it.",
+    "My partner handles our finances now and we decided to drop the legal expenses add-on. Please take it off.",
+    "I'm about to buy a separate policy for my new flat from another company. Before I do, I need to cancel the Hearthline one on my old place — how do I do that?",
+    "I set up a direct debit but I'd rather pause everything for a few months while I'm abroad. Can I stop my payments or suspend the policy?",
+    "Just checking before I leave — if I cancel today, four months into my annual policy that I paid upfront, what refund am I owed?"
+  ],
+  "model": "claude-opus-4-8"
+}

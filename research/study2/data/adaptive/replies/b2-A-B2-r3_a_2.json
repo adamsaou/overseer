@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2-r3_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Team gives you everything on Free, with higher limits and a few extra features. Here's the comparison for a 5-person team:\n\n| | Free | Team |\n|---|---|---|\n| Boards | Up to 3 | Unlimited |\n| Members | Up to 5 | Up to 50 |\n| Attachment storage | 100 MB | 10 GB |\n| Automations | No | Yes |\n| Calendar view | No | Yes |\n\nAt $6 per member per month, 5 members comes to $30 a month, or $300 a year on annual billing ($60 per member per year).\n\nTwo things to check before you upgrade:\n\n- If you want to move to the annual plan, let me know and I can switch it for you.\n- If your team needs SSO or an audit log, those are on Business ($12 per member per month), not Team.\n\nCould you tell me a bit about your team? For example, how many boards you're running now, and whether you're using a different task tool today. That helps me point you to the right setup. If you'd like to go ahead with Team, I can make the change now.",
+  "input": 1909,
+  "output": 330
+}

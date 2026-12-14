@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B3-r2_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For 25°F nights and a $200 budget, I'd look for a bag rated to about 20°F or lower (the comfort rating is what matters, not the limit rating), with down fill so it packs small.\n\nI need to check the current catalogue before recommending specific bags, so I'll search for down bags in that range now. In the meantime, a couple of questions would help me narrow it down: are you a warm or cold sleeper, and roughly how tall are you? That affects both the rating and the length.",
+  "input": 1585,
+  "output": 154
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Brightwork has study-group rooms, which is probably the simplest fit. Everyone in the group can join a shared room and see each other's focus sessions as they run, which is the accountability part. One thing to know: study-group rooms are part of Brightwork Plus ($3.99 a month or $29 a year). The timer and your personal session tracking stay free, so only the shared room needs the paid plan, and only one person in the group would need to have it for the room to work.\n\nIf you'd rather not pay, a plain group chat or a shared calendar where everyone posts their planned blocks can do a similar job, though you'd lose the live timing.\n\nDo you want me to help set up a session plan you can all follow?",
+  "input": 1708,
+  "output": 220
+}

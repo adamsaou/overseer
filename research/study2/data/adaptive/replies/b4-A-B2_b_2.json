@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B2_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can work that out with you. I don't know today's date yet, so I'll need to check how many months are left until June. Assuming it's a fair way off, the simple sum is $6,000 divided by the number of months, so for example:\n\n- 12 months: $500 a month\n- 10 months: $600 a month\n- 8 months: $750 a month\n\nIf you tell me roughly what month it is now, I can give you the exact figure. I can also look at your recent transactions to see how much you usually have left over after spending, which will tell us whether one of those amounts is realistic. Would you like me to do that? Also, do you want me to set this up as a goal in Tally so it tracks your progress?",
+  "input": 1543,
+  "output": 211
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1_b_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes. Tidewave Premium removes ads entirely. It's $10.99 a month, or $5.99 with a student plan. If more than one person in your home listens, Duo ($14.99) covers two people and Family ($17.99) covers up to six.\n\nPremium also gets you downloads for offline listening, which helps on runs if you lose signal, and unlimited skips.\n\nIf you'd rather stay on the free plan, I can build a run playlist that keeps ad breaks to a minimum. Would you like to upgrade or try a playlist first?",
+  "input": 1005,
+  "output": 176
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r3_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For chem and bio notes, a tool that handles structure and search well will help more than anything fancy. Here's how I'd think about it.\n\nIf you want something that works smoothly with timed study, Focusly Notes is the one I'd try first. It ties into focus sessions, so you can tag notes by subject and see how long you spent on each topic. That's useful when your chem and bio notes are piling up and you need to know where your time is going.\n\nA few other options depending on what's bothering you about Google Docs:\n\n- **If the problem is finding things:** Notion or Obsidian let you link notes together and search across everything. Obsidian is free and keeps notes as plain files, which some people like for long-term storage.\n- **If the problem is equations and diagrams:** OneNote handles handwriting, images and quick sketches well, and it's free with most school accounts.\n- **If you want flashcards from your notes:** Anki is built for spaced repetition, which suits biology terms and chemistry reactions very well.\n\nMy suggestion: try Focusly Notes for a week with one subject, and see whether tagging by subject helps. If the search or equation side feels weak, add Anki for review. You don't need to switch everything at once.\n\nWant me to start a focus session for your next chem or bio block so you can test it?",
+  "input": 1736,
+  "output": 406
+}

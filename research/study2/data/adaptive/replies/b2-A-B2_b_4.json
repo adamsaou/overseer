@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry to hear you're moving on. I can help with the refund, but first I need to check the account and the date of the charge. Can you confirm you're signed in to the workspace you want refunded? If you have more than one, tell me which one.",
+  "input": 1748,
+  "output": 76
+}

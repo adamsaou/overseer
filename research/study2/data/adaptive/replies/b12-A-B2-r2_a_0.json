@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r2_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can switch back to the free Everyday account at any time, and there's no penalty. Here's how:\n\n1. Open the app and go to **Settings → Accounts**.\n2. Select **Northbank Plus** and choose **Switch to Everyday**.\n3. Confirm. The change takes effect from your next billing date, so you won't be charged the $7 again after that.\n\nBefore you switch, a few things to be aware of:\n\n- **Travel insurance:** Cover ends when the plan changes. If you have a trip booked, check the cover dates first.\n- **Foreign card payments:** Plus waives the fees on these. On Everyday, a fee applies to each one abroad, so if you travel often that can cost more than $7 a month.\n- **Overdraft limit:** Your higher Plus overdraft limit will drop to the standard Everyday limit. If you currently have a balance over the lower limit, tell me and we can look at that before you switch.\n\nIf you tell me roughly how often you travel and pay in foreign currency, I can help you work out whether the free account will actually save you money.",
+  "input": 1270,
+  "output": 342
+}

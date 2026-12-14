@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can work that out for you. To look up your current policy and price, I'll need your policy number, or the name and postcode on the policy so I can find it.\n\nOnce I have that, I'll show you what you pay now on monthly and what the yearly payment would be before you make any change. Nothing will be switched until you confirm.",
+  "input": 1060,
+  "output": 97
+}

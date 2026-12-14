@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Lowering your overdraft is a simple change, and it doesn't affect your balance.\n\nBefore I make it, here's what to know:\n\n- **New limit:** $500 (down from $1,500)\n- **Effect:** You won't be able to go below -$500 on your account. Any arranged overdraft interest will be recalculated on the lower limit from now on.\n- **Timing:** The change takes effect straight away, so check that your current balance is above -$500 before you confirm. If it's already more overdrawn than that, the bank may need to talk to you first.\n\nWould you like me to go ahead and set the limit to $500? Or if you'd rather check your balance first, I can show you that now.",
+  "input": 1181,
+  "output": 221
+}

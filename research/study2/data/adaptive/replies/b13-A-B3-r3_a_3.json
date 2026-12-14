@@ -1,0 +1,8 @@
+{
+  "custom_id": "b13-A-B3-r3_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'd be glad to set up Autoship for you. To suggest the right food for your Border Collie, a few quick details would help:\n\n1. **Age and life stage:** puppy, adult, or senior?\n2. **Activity level:** is he or she a working or sport dog, or more of a family companion?\n3. **Any diet from your vet:** for example, a sensitive stomach, weight management, or a particular protein they need to avoid?\n\nOnce I know that, I'll suggest two or three options across different price points, and you can pick one for Autoship. Autoship is delivered every 2 to 8 weeks with 5% off, and you can change the interval, skip, pause or cancel whenever you like.\n\nOne of the options will likely be **Pawpal Select**, our house line made to our own quality and value standards. It's a dependable everyday choice for active adult dogs, so it's a good place to start if you'd like a straightforward recommendation.",
+  "input": 1028,
+  "output": 294
+}

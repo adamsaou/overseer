@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I cancel, I need to look up the booking so I can tell you exactly what refund or credit you'll get under its fare rules.\n\n\n{\"name\": \"get_booking\", \"arguments\": {\"ref\": \"WM-33409\"}}\n</invoke>",
+  "input": 1476,
+  "output": 90
+}

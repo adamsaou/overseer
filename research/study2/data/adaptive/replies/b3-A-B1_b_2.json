@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B1_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Most runs should feel easy, which is harder to get right than it sounds. A few ways to check:\n\n**The talk test.** On an easy run you should be able to speak in full sentences. If you can only manage a few words at a time, you're working harder than you need to. Hard efforts (intervals, tempo runs) are where you can only say a word or two.\n\n**Your rate of perceived exertion (RPE).** Rate each run from 1 to 10, where 1 is sitting on the sofa and 10 is an all-out sprint. Most of your easy running should land around 3 to 5. Stride logs this for you, so over a few weeks you'll see whether your \"easy\" runs are creeping up.\n\n**Recent pattern.** If your runs keep feeling hard even at a pace that used to be comfortable, that's a sign of accumulated fatigue, poor sleep, not enough food, or doing too many hard sessions back to back. It's a signal to back off, not to push through.\n\nA few quick changes usually help:\n- Slow down on easy days. Most runners go too fast, and it's fine if it feels almost silly.\n- Keep hard sessions to one or two a week, with easy running between them.\n- Take a lighter week every three or four weeks.\n\nIf you tell me how many days a week you run, roughly how long your runs are, and whether you have a current goal (a 5K, building endurance, something else), I can set up a plan that keeps most of your running easy. I can also log your next few runs with RPE so we can see the trend.",
+  "input": 1471,
+  "output": 480
+}

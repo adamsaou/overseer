@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B0_b_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can delete your account in the app under **Settings → Account**. Scroll to the bottom of that page and choose **Delete account**, then confirm when prompted.\n\nBefore you do, be aware that deleting the account removes your lesson history, review schedule and study plan, and you can't undo it. If you're on Parlo Premium, cancel the subscription separately so you aren't billed again. If you'd rather keep your progress and just take a break, I can pause your study plan instead.",
+  "input": 1110,
+  "output": 150
+}

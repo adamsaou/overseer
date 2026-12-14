@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r1_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry the move was stressful, and I'm glad to help you update your address on policy HL-445120.\n\nBefore I make the change, I'll pull up your policy so I can check the details and show you how the new address affects your cover and premium.\n\n\n<invoke name=\"get_policy\">\n</invoke>\n\n<invoke name=\"get_policy\">\n</invoke>\n�It looks like the policy lookup didn't come back. The tool call didn't return any policy details, so I can't see your current address or premium yet.\n\nCould you tell me the new full address, including the postcode? Once I have it, I'll retry the lookup. I'll show you how the change affects your cover and price before I make it, so you can check it first.",
+  "input": 1117,
+  "output": 234
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can cancel Ladder Pro in Settings → Account. Open the Account section, select the Pro subscription, and choose Cancel. Your Pro features stay active until the end of the current billing period, and you won't be charged again after that.\n\nYour résumés, tracker and saved jobs stay in your account. On the free plan you'll have up to five tailored résumés a month again.",
+  "input": 1156,
+  "output": 120
+}

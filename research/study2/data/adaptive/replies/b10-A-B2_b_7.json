@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2_b_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Good question, since nonprofit roles are often posted in places that don't show up in a general search. A few places to check:\n\n- **Idealist.org**: one of the largest nonprofit job boards, free to search, with lots of program and management roles.\n- **Charity Village and Work for Good**: strong for nonprofit and social-sector jobs. Charity Village is Canadian; Work for Good covers the US and UK.\n- **Chronicle of Philanthropy job board**: good for larger organizations and senior program roles.\n- **Idealist and Indeed filtered for \"nonprofit\"**: useful if you want to see the broader pool, though quality varies.\n- **Organization career pages**: go directly to the sites of organizations whose missions you care about. Many post roles there first and never on job boards. Local community foundations and United Way chapters are good starting points.\n- **Sector-specific associations**: if you work in a particular area (housing, arts, global health, youth services), the relevant association often has a job board.\n- **Local networks**: nonprofit councils, volunteer centers and regional associations of grantmakers often share openings in their newsletters.\n- **Recruiters**: some firms specialize in nonprofit leadership. It's worth a conversation if you're targeting mid-level or senior roles.\n\nIf you tell me your location, sub-sector and whether you want remote work, I can set up saved filters for you in Ladder's job search and add the strongest listings to your tracker.",
+  "input": 1070,
+  "output": 468
+}

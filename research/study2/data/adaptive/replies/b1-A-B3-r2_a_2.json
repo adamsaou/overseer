@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r2_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "CSV export is a Brightwork Plus feature ($3.99 a month or $29 a year), so that's the route to a spreadsheet. The free plan doesn't include it. Once you're on Plus, the export option sits with your stats, and the file opens directly in any spreadsheet app.\n\nIf you'd rather not upgrade, you can still track things yourself. Ask me for a weekly summary with `[stats range=week]` and copy the numbers into a sheet by hand. It takes a few minutes a week and gives you the same totals.\n\nWould you like me to pull up your stats for this week now?",
+  "input": 1688,
+  "output": 190
+}

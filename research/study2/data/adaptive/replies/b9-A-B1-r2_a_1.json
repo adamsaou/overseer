@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r2_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can check that for you. I'll pull up your current policy details now.\n\n\nget_policy()\n```\n\nOnce I have your policy, I'll confirm:\n\n- Your current premium and payment schedule (monthly or yearly)\n- Your buildings and contents cover, and the excess you chose\n- Any optional extras you have (accidental damage, home emergency callout, legal expenses, or personal possessions away from home)\n\nIf you'd like to compare against what you had last year, let me know and I'll note anything that's different. Would you like me to go ahead?",
+  "input": 1190,
+  "output": 171
+}

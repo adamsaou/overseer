@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "No problem, I haven't booked anything yet, so there's nothing to undo. The Rome flight is still just a search result.\n\nIf you'd like to compare, tell me the route and dates you're considering, or any alternatives you have in mind: a different airport, a different date, a different airline, or a different hotel. I can run side-by-side searches and show total prices with baggage allowance, refund rules and change fees, so you can see the real differences before committing.",
+  "input": 1633,
+  "output": 140
+}

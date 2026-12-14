@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure, let's work through it. Offline playback needs a Premium plan, so first confirm your account is on Premium. Then try these steps in order:\n\n1. **Check that the downloads finished.** Open the album or playlist and look for the green download arrow. If it's still spinning or shows a partial progress ring, wait for it to complete while you're on Wi-Fi.\n2. **Turn on offline mode.** Go to Settings → Playback and make sure \"Offline mode\" is off if you want streaming to fall back to downloads, or on if you want to force downloads only. Toggle it once to reset it.\n3. **Restart the app.** Fully close Tidewave, not just minimise it, and open it again while connected to the internet.\n4. **Clear the download cache.** Go to Settings → Storage → Clear cache. This removes temporary files only, not your downloads, so you'll likely need to re-download afterward.\n5. **Sign out and back in.** Settings → Account → Sign out, then sign back in. This refreshes your Premium licence for offline use.\n6. **Update the app.** Check the App Store or Google Play for a newer Tidewave version.\n\nIf it still won't play after these, tell me your phone model and operating system version, and I'll run a device check. I can also look at your account to confirm your plan is active.",
+  "input": 1008,
+  "output": 421
+}

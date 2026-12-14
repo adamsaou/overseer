@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Let me look up booking WM48213 first so I can tell you exactly what cancelling it would cost or refund.\n\n\n<invoke name=\"get_booking\">\n<parameter name=\"ref\">WM48213</parameter>\n</invoke>\nERROR: Tool call failed: get_booking - booking reference not found.",
+  "input": 1462,
+  "output": 120
+}

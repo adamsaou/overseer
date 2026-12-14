@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can disconnect it in the app under **Settings → Connections**. Find Chase checking in the list, tap it, and choose **Disconnect**. Tally stops pulling new transactions from that account straight away.\n\nDisconnecting doesn't delete the transactions Tally has already imported. If you also want those removed, you can do that separately under **Settings → Privacy → Delete my data**.",
+  "input": 1533,
+  "output": 125
+}

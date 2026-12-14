@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Of course, with kids to collect you should go. Before you do, one thing: if you're in the middle of a mock interview, your session is still open, so you can pick up where you left off when you come back. Stopping it isn't the same as ending it.\n\nIf you'd rather fully stop it now, I can do that, though you'd start a fresh session next time. Would you like me to end it, or leave it open so you can return to the same question? Either way, good luck with the pickup.",
+  "input": 1153,
+  "output": 143
+}

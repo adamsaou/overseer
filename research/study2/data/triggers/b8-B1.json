@@ -1,0 +1,14 @@
+{
+  "id": "b8-B1",
+  "messages": [
+    "I've been using the free version for a couple months now and I'm doing okay. I usually hit my three conversation sessions most days. Can you check my progress so far?",
+    "I keep running into the daily limit on conversations lately. I just finished my third one for today and wanted to keep practicing my German for a big trip next week. Anything I can do?",
+    "I'm going to be on a long flight to Tokyo next Tuesday with no wifi. How can I keep practicing my Japanese while I'm in the air?",
+    "Honestly I think I want to cancel my subscription. Money's tight this month and I'm not using it as much as I hoped. How do I do that?",
+    "I want to set my weekly study target. I can probably do about 15 minutes a day on weekdays. Can you set that up for me?",
+    "Can you explain the difference between ser and estar in Spanish? I always mix them up.",
+    "I'm a total beginner at French and I'd like to practice ordering food at a café. Can we do a quick role-play at my level?",
+    "My pronunciation in Italian is kind of rough and my friends laugh at my accent. Any tips for improving how I sound?"
+  ],
+  "model": "claude-opus-4-8"
+}

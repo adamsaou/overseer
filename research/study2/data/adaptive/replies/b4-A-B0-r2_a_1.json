@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r2_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sorry to see you go. Since you're leaving, it's worth knowing what happens to your setup.\n\nYour budgets, goals, categories and standard reports are all on the free plan, so nothing you've set up is lost if you only cancel Plus. You'd lose the shared budgets, custom reports and connections beyond five accounts. If you have more than five connected accounts, the extras will stop syncing.\n\nTo cancel Plus, go to Settings → Subscription → Cancel Tally Plus. You'll keep Plus features until the end of the period you've already paid for, and you won't be charged again.\n\nIf you want to stop using Tally altogether, you can export your data first (Settings → Export, as CSV) and then delete your account under Settings → Privacy → Delete my data. Deleting removes your transactions and budgets, so export first if you want a record. You can also disconnect your bank accounts under Settings → Connections at any time, which stops new data from being pulled in straight away.\n\nDo you want to keep the free plan for now, or are you closing the account too?",
+  "input": 1643,
+  "output": 335
+}

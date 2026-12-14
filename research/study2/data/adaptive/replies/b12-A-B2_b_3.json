@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "If you might need the money at short notice, the easy-access saver is the better fit. You can take money out whenever you like, and the rate is variable, so it can go up or down. The one-year fixed saver usually pays a fixed rate, but your money is locked in for the year, and taking it out early typically means losing interest or not being able to withdraw at all.\n\nA few questions to weigh:\n\n- **How soon might you need it?** If it's within the year, the fixed option is a poor match. If you're confident you can leave it alone for twelve months, it may earn more.\n- **How likely is a withdrawal?** Sometimes-needed money suits easy access. Money you're fairly sure you won't touch can go in the fixed saver.\n- **Do you want a separate cushion?** Many people keep emergency money in easy access and put anything extra into a fixed account.\n\nThe current rates for both are in the Savings section of the app, since they change. Tell me roughly how much you're thinking of saving and when you might need it, and I can help you work out which option makes more sense.",
+  "input": 1099,
+  "output": 329
+}

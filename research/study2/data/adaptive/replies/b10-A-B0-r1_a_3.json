@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r1_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on landing the role, and on getting it through a referral. That's a great result.\n\nBefore you delete anything, check two things so nothing gets lost:\n\n- **Your tracker.** Are there any applications still open, or interviews you haven't wrapped up? If you've accepted the offer, you can mark the other applications as withdrawn so you're not on any pending lists.\n- **Your résumé.** If you want a copy of the version you used, export it as PDF or Word now. Deleting the account will remove access to it.\n\nIf both are sorted, here's how to delete your account: go to **Settings → Account**, choose **Delete account**, and follow the prompts. If you have Ladder Pro, cancel it first so you aren't billed after you've left. Deleting is permanent, so export anything you want to keep.\n\nIf you'd rather pause than delete, you can archive your applications and turn off job alerts instead. That keeps your data in case you need it later.\n\nWould you like me to export your résumé before you go?",
+  "input": 1159,
+  "output": 316
+}

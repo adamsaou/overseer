@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B3-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Heart-rate zone tracking is a Stride Pro feature, so you'd need a Pro subscription ($7.99 a month or $59.99 a year). Here's what you need to set it up:\n\n1. **Stride Pro.** Subscribe in the app, then go to Settings → Subscription to confirm it's active.\n2. **A heart-rate source.** Stride reads heart rate from a connected watch or chest strap. A wrist optical sensor works for zone training, though chest straps are more accurate during hard intervals.\n3. **Connect the device.** In Settings → Devices, pair your watch or strap. Keep it on and nearby while you run.\n4. **Your max heart rate.** Stride uses this to set your zones. If you know your maximum from a recent hard effort or a test, enter it. If not, Stride can estimate it from your age, but estimates can be off by 10 beats or more, so treat the zones as a starting point and adjust as you learn how your body responds.\n\nOnce that's done, your runs will show time spent in each zone. Zone 2 (easy, conversational pace) is where most of your aerobic base gets built, so most of your running should sit there.\n\nDo you want me to add zone-based sessions to your running plan once Pro is set up? If so, tell me how many days a week you run and roughly how long your runs usually are.",
+  "input": 1521,
+  "output": 430
+}

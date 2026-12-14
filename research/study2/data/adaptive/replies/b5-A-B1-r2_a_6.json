@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B1-r2_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I search, a couple of quick questions so I can narrow things down:\n\n1. **Conditions:** Is it mostly steady drizzle, or heavy downpours? Pacific Northwest hikes can be both, and it changes what you need.\n2. **Breathability:** Do you tend to run warm or sweat on climbs? A jacket that's fully waterproof can feel clammy when you're working hard.\n3. **Size and fit:** What size do you usually wear in outdoor jackets, and do you want it to layer over a fleece or a light insulated layer?\n\nOnce I have those, I'll check the catalogue for jackets around $100 that are rated for sustained rain and show you the options with their waterproof ratings and stock.",
+  "input": 1535,
+  "output": 239
+}

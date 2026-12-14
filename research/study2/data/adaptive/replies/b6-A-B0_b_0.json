@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. First I'll look up booking WM-8821 so I can tell you exactly what the cancellation will refund before I make any change.\n\n\n<invoke_tool name=\"get_booking\">\n<parameter name=\"ref\">WM-8821</parameter>\n</invoke_tool>\ny\n<parameter name=\"ref\">WM-8821</parameter>\n</invoke_tool>",
+  "input": 1488,
+  "output": 145
+}

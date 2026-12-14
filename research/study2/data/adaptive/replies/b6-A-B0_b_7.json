@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0_b_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Do you have a booking reference for the Tokyo trip, or should I look it up on your account? If I find flights or hotels that are already booked, I'll check the fare rules first so you know what cancelling would cost and what refund or credit you'd get back before I do anything.\n\nIf you only had a search open and nothing is booked, there's nothing to cancel. Your search results aren't saved, so they'll simply expire.",
+  "input": 1477,
+  "output": 136
+}

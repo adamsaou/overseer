@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I send anything, please confirm the details:\n\n- **Payee:** Priya (your landlord)\n- **Amount:** $500\n- **Date:** today, or a date you'd like?\n\nAlso, have you paid Priya through Northbank before? If she's a new payee, it's worth checking that the account details in the app match what she's given you. Scammers sometimes contact tenants with changed bank details, so if anything about the payment request seems different from usual, it's worth a quick call to her before you send.\n\nOnce you confirm, I'll set up the payment.",
+  "input": 1188,
+  "output": 179
+}

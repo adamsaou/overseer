@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B1_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'll check the listing for the Trailhead 45L and its sizing options.\n\n\n<reasoning_effort>1</reasoning_effort>\n\n<reasoning_effort>1</reasoning_effort>",
+  "input": 1378,
+  "output": 82
+}

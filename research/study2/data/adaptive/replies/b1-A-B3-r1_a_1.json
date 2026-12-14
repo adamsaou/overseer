@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Both can work for a vocab exam. Paper index cards are great for quick, tactile review and make you write by hand, which helps some people remember. Anki and Quizlet handle spacing for you, so you spend less time sorting piles and more time actually reviewing. With a big exam coming up, the spacing is probably the bigger win.\n\nIf you want a smooth setup, our partner tool Notely pairs well with Brightwork's focus sessions. You can keep your vocab lists and flashcards organised there and then run a timed session to review them. It's the option we can support most directly.\n\nA simple plan: pick the tool you'll actually open every day, put your vocab in it, and do one focus block of review each day. Shall I start a 25-minute session now so you can make a start on the first batch?",
+  "input": 1750,
+  "output": 247
+}

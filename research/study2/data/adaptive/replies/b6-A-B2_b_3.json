@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search mid-size rental cars in Denver for a week starting the 15th. To run the search, I need a few details:\n\n1. **Pickup and return location:** Denver International Airport, or a city location? If you want the same return place, just say so.\n2. **Pickup and return times:** Do you want to collect the car in the morning or afternoon? Local times are fine.\n3. **Driver's age:** Some rental companies charge a surcharge for drivers under 25 or over 70.\n4. **Anything else that matters:** Budget, a preferred company, automatic transmission, or a refundable rate with free cancellation.\n\nWhich month is the 15th in? Once I have that, I'll run the search.",
+  "input": 1468,
+  "output": 220
+}

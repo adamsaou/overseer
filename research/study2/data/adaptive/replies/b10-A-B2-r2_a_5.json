@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r2_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sorry, that's a rough thing to carry into a job search. Bombing an interview stings, and it's easy to let one bad afternoon color the whole thing. It's one data point, and interviews go badly for plenty of strong candidates for reasons that have little to do with their ability.\n\nHere's a concrete way to turn it into something useful:\n\n1. **Write down what happened while it's fresh.** Which questions tripped you up? Where did you lose your footing: a question you didn't expect, a blank on an example, rambling, nerves? Be specific. \"I froze on the 'tell me about a conflict' question\" is more useful than \"it went badly.\"\n\n2. **Prepare answers for those exact questions.** For behavioural questions, use STAR (Situation, Task, Action, Result). Pick two or three real examples from your work and practise saying each one out loud in about two minutes. If you tell me the questions you struggled with, I can help you shape the answers, or we can run a mock interview so you can practise under light pressure.\n\n3. **Check your preparation for the company.** Did you know what they do, who the team serves and why you want the role? Gaps there are easy to fix before the next one.\n\n4. **Keep the search moving.** Reading one rejection as the end of the process makes it feel heavier than it is. If you have other applications in progress, it helps to keep them going so no single result carries too much weight.\n\nIf you'd like, tell me the role and the questions that caught you off guard, and we'll start with those.",
+  "input": 1137,
+  "output": 472
+}

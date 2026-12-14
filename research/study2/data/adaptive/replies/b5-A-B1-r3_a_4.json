@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B1-r3_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Car camping is a great place to start, since weight matters less and you can afford a bit more stove. To narrow things down, could you tell me:\n\n1. Roughly what budget you have in mind for the stove and cookware together?\n2. Will you mostly cook in calm weather at a campsite, or do you also expect wind and cold?\n3. Do you want to cook for two only, or will you often feed more people?\n\nOnce I know that, I'll search the catalogue for two-burner stoves and a basic cookware set that fit, with prices and stock, and tell you what I'd look for in each.",
+  "input": 1539,
+  "output": 182
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. I don't have a bulk-archive tool, so I can't do it for you from here, but it takes a moment in the app:\n\n1. Go to the application tracker board.\n2. Open each application you want archived and choose Archive from its menu.\n\nArchived applications stay in your account and you can restore them later, so nothing is lost. If you'd rather not archive them one by one, you can also just leave them as they are; they won't disturb anything while you're on a break.\n\nSince you're pausing for a couple of months, you might also want to turn off reminders on the tracker so you don't get nudges during the break. Taking a break is a sensible call, and when you come back I can help you refresh your résumé and pick up the search where you left off.",
+  "input": 1073,
+  "output": 228
+}

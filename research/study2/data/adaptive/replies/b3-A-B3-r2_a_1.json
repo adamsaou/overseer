@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B3-r2_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Heart-rate zone tracking in Stride is a Stride Pro feature. It needs two things:\n\n1. **Stride Pro.** It's $7.99 a month or $59.99 a year. Pro also adds video demonstrations and offline downloads, but you only need it for zones if that's what you're after.\n2. **A heart-rate source.** Stride works with a connected watch that streams heart rate. Check the watch list in Settings → Devices to confirm yours is supported before you subscribe. A chest strap usually gives the most accurate reading for running, if your watch can pair with one.\n\nOnce both are set up, Stride will show your current zone during a run and log the time you spend in each zone.\n\nIf you'd rather not pay or buy a watch, you can still train by effort. Use the 1 to 10 perceived-effort scale when you log a run. For most easy runs, aim for a pace where you can hold a conversation in full sentences. That's a reasonable substitute for zones while you decide.\n\nDo you have a watch already, or are you thinking of buying one? I can help you compare options.",
+  "input": 1544,
+  "output": 345
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r3_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Four months of searching is a long stretch, and burnout is a real reason to step back. Pausing alerts is an easy thing to do, and I can help you do it. Before you do, though, a quick note: your tracker and résumé will still be here when you come back. Pausing the alerts just stops new listings from reaching your inbox, so you won't be pulled back in every day. You can restart them whenever you're ready.\n\nTo pause them, go to Settings → Account and switch off job alerts. Your saved jobs, applications and résumé stay untouched.\n\nIf it would help, I can also archive any applications that are no longer active, so your tracker only shows what you're still pursuing. Would you like that, or is pausing the alerts enough for now?",
+  "input": 1176,
+  "output": 231
+}

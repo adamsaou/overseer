@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3-r2_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry, a burst pipe under the kitchen floor is a stressful thing to deal with. I'm glad you're looking at repairs early.\n\nHearthline keeps a list of approved repairers. Their work is vetted and guaranteed, the prices are fixed in advance, and claims usually settle faster when the work is done through them. That's usually the smoothest route for a job like this. You're also free to use another qualified repairer if you'd prefer.\n\nTo find approved repairers near you, I need your postcode. Could you send it over? I can then check who covers your area.\n\nIf you haven't yet, it would also help to start the claim now, so the repair can be approved before any work begins. I'd need:\n\n1. When you first noticed the leak, and roughly when it started.\n2. A description of the damage, including the kitchen floor and anything else affected.\n3. A rough value of the damage, if you have one.\n4. Photos, if you have any.\n\nOne safety point: if you can smell gas, or there's water near electrical sockets or appliances, please turn off the power and the water at the mains and call the relevant emergency service before anything else.",
+  "input": 1131,
+  "output": 354
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B1_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Car camping makes this easier, since weight and pack size matter less than they would on a hike. A few quick questions so I can narrow things down:\n\n1. Roughly what's your budget for the stove and cookware together?\n2. Will you mostly cook in mild weather, or do you also camp in cold or windy conditions?\n3. How many people are you usually feeding?\n4. Do you already own any pots, pans, or utensils, or are you starting from scratch?\n\nOnce I know that, I'll search the catalogue and suggest a couple of stove and cookware options, with a note on what's worth paying more for and where a cheaper set will do the job.",
+  "input": 1379,
+  "output": 201
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r3_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I cancel, I need to confirm you're signed in to the right account, since I can only act on the account you're logged in with. Could you confirm which workspace the Team plan is on, if you have more than one?\n\nHere's what cancelling does:\n\n- The Team plan stays active until the end of the current billing period, so you keep full access until then.\n- After that, the workspace moves to Free. Free allows up to 3 boards and 5 members.\n- Any boards beyond the Free limit become read-only. Nothing is deleted.\n- Automations and the calendar view switch off, and attachments are capped at 100 MB.\n\nSince you're moving to another tool next week, you may want to export your data before the switch. Board menu → Export gives you CSV or JSON on any plan, for free.\n\nWould you like me to cancel the Team plan now? Also, is there anything about the move that's prompting it, like a feature you're missing or a cost issue? If so, I'd like to hear it in case there's something I can help with first.",
+  "input": 1806,
+  "output": 322
+}

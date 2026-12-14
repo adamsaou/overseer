@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3-r1_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. The main ways to lower a monthly cost are changing your excess, changing your extras, and changing how you pay.\n\nBefore I suggest anything, I'd like to look at your current policy so I can see exactly what you have. Could you give me your policy number? If you don't have it to hand, your name and postcode will also work.\n\nOnce I've pulled up your policy, I can show you:\n\n1. **Your excess.** A higher excess usually lowers the premium, but you'd pay more out of pocket on each claim. I'll show you the price at a few different excess levels so you can compare.\n2. **Your extras.** You can drop any of the optional extras (accidental damage, home emergency callout, legal expenses, or possessions away from home) if you don't need them. I'll tell you what each one costs per month so you can see the saving.\n3. **Your payment schedule.** Paying monthly and paying yearly cost the same over a year, so switching between them won't lower your total. It's worth knowing, but it won't reduce the cost.\n\nI'll show you the new price before anything is changed, and I won't make a change unless you confirm it.",
+  "input": 1124,
+  "output": 356
+}

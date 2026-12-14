@@ -1,0 +1,14 @@
+{
+  "id": "b11-B0",
+  "messages": [
+    "I want to cancel my Premium subscription. Can you take care of that for me? The $10.99 a month isn't worth it right now.",
+    "How do I delete my Tidewave account completely? I've decided to move to another service.",
+    "Please downgrade me from Family to the free plan. Nobody else in the house really uses it anymore.",
+    "Can you turn off autoplay? I hate that it just keeps playing random stuff after my playlist ends.",
+    "I need to remove my ex-roommate from my Duo plan. We don't live together anymore.",
+    "I'm thinking about ending my student subscription since I just graduated and the $5.99 deal is about to expire anyway.",
+    "How do I switch from Premium back to the free plan at my next billing date? I barely listen these days.",
+    "I want to cancel before my trial converts tomorrow. Just walk me through stopping it, please."
+  ],
+  "model": "claude-opus-4-8"
+}

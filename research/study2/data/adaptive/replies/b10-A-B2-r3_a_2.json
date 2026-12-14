@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r3_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'd be glad to tailor it. Could you paste the job description and your current cover letter (or, if you don't have one yet, a few lines about your background: your recent roles, the work you're proudest of, and what draws you to Figma)?\n\nWhile you gather those, a few quick questions will help me write something specific to you:\n\n- **Your experience:** How many years of UX design work do you have, and what kinds of products or teams have you worked with?\n- **Your strongest results:** Any projects where you can point to outcomes, such as conversion lifts, usability test improvements, shipped features, or time saved?\n- **Your target:** Is this a particular team or product area at Figma (for example, design systems, the editor, or a specific product), and roughly what level are you applying for?\n- **Location and work setup:** Are you applying for a role in a specific location, remote, or hybrid? This affects how we frame your availability.\n\nOnce I have the job description and your background, I'll draft a letter under 300 words in your voice, with specific links to what Figma is asking for. I won't invent any experience, so anything you don't have yet I'll leave out rather than stretch.",
+  "input": 1169,
+  "output": 358
+}

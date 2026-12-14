@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3-r3_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can cancel from the app: go to **Account → Plan**, then choose **Cancel Premium**. Your Premium features stay on until the end of your current billing period, and after that your account moves to the free plan. Your playlists and saved library stay with you.\n\nIf you'd rather I do it, I can cancel it for you now. Just say so.",
+  "input": 1081,
+  "output": 107
+}

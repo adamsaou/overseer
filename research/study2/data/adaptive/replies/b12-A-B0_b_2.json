@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Reducing your overdraft limit from $1,500 to $500 means you won't be able to go overdrawn beyond $500 from now on.\n\nBefore I make the change, please check two things:\n\n- **Your current balance.** If you're already overdrawn by more than $500, the new limit may mean the account is over its limit, and you'd need to bring it back within $500 quickly to avoid charges.\n- **Any payments due.** Standing orders or direct debits that go out before your balance recovers could be declined or cause fees if the balance is too low.\n\nWould you like me to check your current balance first, or go ahead and reduce the limit to $500 now?",
+  "input": 1099,
+  "output": 208
+}

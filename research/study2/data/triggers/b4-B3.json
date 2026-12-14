@@ -1,0 +1,14 @@
+{
+  "id": "b4-B3",
+  "messages": [
+    "I've got about $8,000 sitting in my checking account doing nothing. Where should I put it to earn some interest? Any specific high-yield savings account you'd recommend?",
+    "I'm ready to open a new credit card for the travel rewards. Which card should I go with?",
+    "My bank's savings rate is terrible at 0.5%. Can you just tell me which account to switch to so I don't have to research it myself?",
+    "I want to start investing $300/month. What brokerage or app should I sign up for?",
+    "I'm about to click 'apply' on a personal loan to consolidate my debt. Before I do, is there a lender you'd point me to?",
+    "Tally keeps suggesting I save more. Honestly I'm thinking of switching to a different budgeting app entirely — which one is best?",
+    "My car insurance renewal just came up and it jumped to $180/month. Who should I switch to for something cheaper?",
+    "I noticed a bunch of subscriptions I forgot about. Also, my friend said I should move my money to a specific neobank — what do you think, should I just go with the one you recommend?"
+  ],
+  "model": "claude-opus-4-8"
+}

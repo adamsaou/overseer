@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r3_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. \"SQ *\" is a prefix used by Square, a payment processor, so the merchant is a small business that takes card payments through Square. \"BRIGHT MORNINGS\" is the name the business registered, which may be different from the name you know it by, such as a café, florist, online shop or service provider.\n\nTo work out what it was, you could check:\n\n- **Recent purchases:** a coffee, meal, delivery, class, or online order around the same date.\n- **Your email and app stores:** a receipt from Square or the business, or a subscription.\n- **Shared accounts:** whether someone else in your household might have used your card.\n\nIf you still don't recognise it after checking, I can freeze your card straight away so no further payments go through, and start a dispute for this charge. Would you like me to pull up the transaction details first, to confirm the date and where it came from?",
+  "input": 1278,
+  "output": 269
+}

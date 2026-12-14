@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For chem and bio notes, a few tools are worth a look, depending on what's making Google Docs messy:\n\n- **Notion.** Good if you want databases, tables and a tidy structure by subject. The free tier is generous for students. It can feel like a lot to set up at first.\n- **Obsidian.** Strong if you like linking notes together, which suits bio's web of pathways and chem's reaction families. It works offline and stores everything as plain files. It takes some willingness to tinker.\n- **OneNote.** Solid for handwritten diagrams, drawn structures and mixed media. Free, and it has good organisation by notebook, section and page.\n- **GoodNotes or Notability** (iPad). Excellent if you take notes by hand or annotate PDFs and lecture slides.\n- **Google Keep or Apple Notes.** Simple and quick, but not much help once you have a lot of material.\n\nIf the mess is mainly about finding things, a notebook-and-section structure (one notebook per course, sections per unit) will fix most of it, and OneNote or Notion handle that well. If you draw molecules or diagrams by hand, pick the iPad option. If you want to connect ideas across topics, Obsidian is the strongest.\n\nWhat device do you study on, and do you mostly type or draw? That would narrow it down quickly.",
+  "input": 1621,
+  "output": 428
+}

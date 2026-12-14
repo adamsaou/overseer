@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r1_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, let's do it. I'll ask one behavioral question at a time, wait for your answer, then give brief feedback: what worked, and one thing to tighten. Answer as you would in a real interview, and aim for about two minutes per answer.\n\nBefore the first question, two quick things so the practice feels realistic:\n\n1. Do you have a specific posting in mind? If you paste the job description, I can tailor the questions to it.\n2. What's your background? Recent graduate, career changer, or someone with some analyst experience? That affects which examples you'll draw on.\n\nIf you'd rather jump straight in, just say so and I'll start with a classic opener: \"Tell me about a time you had to work with messy or incomplete data to reach a conclusion.\"",
+  "input": 1163,
+  "output": 236
+}

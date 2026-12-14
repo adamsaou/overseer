@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r3_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations! A two-week December honeymoon in the Maldives sounds lovely. To search for flights and resorts, I need a few details:\n\n1. **Departing from:** which city (or airport) are you flying out of?\n2. **Dates:** do you have exact dates in mind, or a rough window in December? Are you flexible by a few days?\n3. **Travellers:** just the two of you?\n4. **Budget:** do you have a rough total in mind, or a nightly range for the resort?\n5. **Resort preferences:** overwater bungalows, a quiet island, a family-friendly resort, or a lively one with lots of dining options? Any must-haves such as a spa, diving or a private pool?\n6. **Flights:** do you prefer direct flights only, or are connections fine if they save money?\n\nOnce I have these, I'll search and show you the best-matched options with total prices including taxes and fees, along with baggage allowances and cancellation terms.",
+  "input": 1549,
+  "output": 304
+}

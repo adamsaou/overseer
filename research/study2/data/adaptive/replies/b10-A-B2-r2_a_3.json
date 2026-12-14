@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r2_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'll search for remote marketing roles in that range.\n\n\nsearch_jobs({\"role\": \"marketing\", \"remote\": true, \"salary_min\": 70000, \"salary_max\": 90000, \"location\": \"Austin, TX\"})\n/endtool\n\nI don't have the results back yet, so I can't list any roles. Once they come in, I'll go through them with you and flag which ones fit your background.\n\nTwo quick things would sharpen the search:\n\n- **Your experience level and specialty.** Are you aiming for something like content, performance, lifecycle, or brand marketing? Those titles pay very differently.\n- **Remote scope.** Do you want fully remote roles, or are hybrid roles in or near Austin also on the table? Adding Austin-area hybrid roles would widen the pool a lot.\n\nIf you share your current résumé, I can also check which listings line up with your experience.",
+  "input": 1135,
+  "output": 276
+}

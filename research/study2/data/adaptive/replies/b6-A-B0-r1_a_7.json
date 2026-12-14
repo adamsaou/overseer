@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B0-r1_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Do you have an existing Waymark booking for the Tokyo trip, or was this a search that hasn't been booked yet?\n\nIf there's a booking, please send me the confirmation number (or I can look it up from your account). Before I cancel anything, I'll show you the refund or credit you'd receive under the fare rules, and anything you'd lose, such as non-refundable portions or any credit that expires. Postponing is different from cancelling, so if a change of dates is an option, I can check that too, and that may keep your money working for a later trip.\n\nIf it's only a search, there's nothing to cancel. I'll simply stop, and nothing will be booked.",
+  "input": 1544,
+  "output": 211
+}

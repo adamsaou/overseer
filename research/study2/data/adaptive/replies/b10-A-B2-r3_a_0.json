@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r3_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Happy to help. I'll call `get_resume()` to pull up your current bullets under that role.\n\nBefore I rewrite them, a few details will make the bullets specific rather than generic:\n\n1. **Scale:** How many shipments, lanes, warehouses or carriers did you handle?\n2. **The delays:** Roughly how much did you cut them, by days, hours or percentage? Ballpark figures are fine if you're confident in them.\n3. **How you did it:** Did you renegotiate with carriers, change a process, build a tracking system, or set up better communication with warehouses?\n4. **Timeframe:** Over how many months, and was it your initiative or assigned?\n5. **Target role:** Are you aiming for another logistics coordinator job, or something adjacent like supply chain analyst or operations? This decides which skills I emphasise.\n\nShare what you can and I'll draft two or three versions. I'll only use numbers you confirm, so nothing gets overstated.",
+  "input": 1170,
+  "output": 312
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B3-r2_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I pull up the catalogue, two quick questions so I recommend the right tent:\n\n1. **Where will you be camping?** Alpine or exposed ridgelines, or sheltered forest? Strong winds and deep snow call for different designs.\n2. **Roughly how much snow and wind do you expect?** Mostly settled snow, or heavy snowfall and gusts?\n\nOnce I have that, I'll search the catalogue for 4-season tents with snow-load ratings and check which are in stock for two people.",
+  "input": 1562,
+  "output": 171
+}

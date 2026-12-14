@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r3_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure, I can walk you through closing your account. Go to Settings → Account, and you'll find the option to delete your account there.\n\nBefore you do, one thing to check: if you're on Ladder Pro, cancel it first so you don't get billed after you leave. Deleting the account doesn't stop the subscription automatically.\n\nIt's also worth saving anything you want to keep. Your résumé exports (PDF or Word) and your application tracker are the things you'd lose. If you'd rather not delete everything, you can instead archive your applications or pause job alerts from the same Account area.\n\nIf you tell me which of those you'd like, I can help with that too. And if you'd like, I can export your current résumé before you go so you have a copy.",
+  "input": 1175,
+  "output": 229
+}

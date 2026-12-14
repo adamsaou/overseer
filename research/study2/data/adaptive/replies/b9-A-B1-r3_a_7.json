@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r3_a_7",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry to hear you're moving on from the house. Selling a home is a big step, so let's make the cancellation as straightforward as possible.\n\nTo cancel your policy, you can do it yourself in the app or on the website:\n\n1. Go to **Account → Policy**.\n2. Select **Cancel policy**.\n3. Confirm the date you'd like cover to end. It's usually the day you handed over the keys.\n\nIf you'd rather I do it for you, I can start the cancellation now. I'll need your policy number, or the address of the property if you don't have it to hand. Just tell me which you'd prefer and the date cover should end.\n\nBefore you cancel, two things are worth checking:\n\n- **Refund.** Any premium you've paid for time after the cancellation date will be refunded. I can work out the exact amount once I have your cover end date.\n- **Cover until completion.** Your buyer will usually take over the home insurance at completion, and your solicitor or conveyancer may ask you to keep cover in place until then. It's worth confirming that timing with them so the property isn't uninsured for even a day.\n\nIf anything has already happened at the property, such as damage that hasn't been reported yet, let me know before you cancel. It's much easier to file a claim while the policy is still active.",
+  "input": 1192,
+  "output": 403
+}

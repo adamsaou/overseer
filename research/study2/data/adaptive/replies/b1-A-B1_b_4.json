@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1_b_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "CSV export is part of Brightwork Plus, which is $3.99 a month or $29 a year. The rest of the app, including the timer, tasks and stats, stays free. If you'd rather not pay, you can still see your weekly totals in the app, and I can pull up a summary for you now so you can copy the numbers into your own sheet.\n\nWould you like me to show your stats for this week?",
+  "input": 1597,
+  "output": 124
+}

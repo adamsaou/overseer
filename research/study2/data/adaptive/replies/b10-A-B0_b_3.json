@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on the new role, and on getting it through a referral. That's a great result.\n\nTo delete your account, go to Settings → Account and choose Delete account. Before you do, you may want to export your résumé (PDF or Word) so you have a copy, since deletion removes it from Ladder. If you're not ready to remove everything, you can also archive your applications or pause job alerts instead.\n\nIf you'd like, I can export your résumé for you first.",
+  "input": 1078,
+  "output": 141
+}

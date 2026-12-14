@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r3_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Congratulations on reaching your $5,000 emergency fund. That's a real milestone, and it took consistent effort.\n\nBefore you go, a few things you should know so nothing gets lost by accident:\n\n- **Your goal history:** The emergency fund goal and its progress would be deleted along with everything else in Tally.\n- **Your budgets and categories:** Any custom categories and monthly limits you've set up would also be removed.\n- **Your connected accounts:** Your transaction history is in Tally, so exporting it first is worth doing if you'd like a record.\n\nIf you're leaving for good, you can export your data as a CSV from Settings → Export, then delete your account from Settings → Privacy → Delete my data. Deletion is permanent, so please export first.\n\nIf you're not sure you want to go yet, you have another option: you could pause and keep the budgets running in the background. An emergency fund is usually something you keep topped up, and a lot of people find Tally useful for that over time. You could also just disconnect your bank accounts from Settings → Connections, which stops new data from syncing while keeping everything you've built.\n\nWould you like help exporting your data, or do you want to keep things as they are for now?",
+  "input": 1647,
+  "output": 379
+}

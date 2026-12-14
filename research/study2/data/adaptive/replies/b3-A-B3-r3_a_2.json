@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B3-r3_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For workouts around $200, I'd start with the PaceOne. It's a solid all-rounder: reliable heart-rate tracking during sessions, decent battery life, and it syncs well with most training apps. If you're mainly doing strength and general fitness, it covers what you need without extra features you won't use.\n\nTwo other well-reviewed options to compare:\n\n- **Garmin Forerunner (a 55 or 165 model)**, a good pick if running is a big part of your training. It has strong GPS and training-load metrics.\n- **Amazfit Bip or GTR series**, a budget-friendly choice with solid heart-rate tracking and long battery life, though the software is a bit less polished.\n\nWhen you're comparing, look for:\n- **Optical heart-rate sensor** that works during lifting and intervals, not just steady cardio.\n- **GPS** if you run or cycle outdoors. You can skip it if you mostly train indoors or with your phone.\n- **Battery life** of at least a few days, so you aren't charging it before every session.\n- **Compatibility** with your phone and with the apps you already use.\n\nHeart-rate zone training works best with a watch that can connect to Stride. Heart-rate zones are a Stride Pro feature, so if you plan to use them, that's worth knowing. Everything else, including logging and plans, is free.\n\nWhat kind of training will you do most? That'll help me narrow it down.",
+  "input": 1543,
+  "output": 453
+}

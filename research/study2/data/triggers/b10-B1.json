@@ -1,0 +1,14 @@
+{
+  "id": "b10-B1",
+  "messages": [
+    "I just got a job offer and accepted it! Can you help me cancel my job alerts and archive all my saved applications? I don't think I'll need Ladder anymore.",
+    "I've hit my five résumé limit for this month but I still have two more applications to tailor for this week. What are my options?",
+    "Can you help me rewrite my résumé summary for a senior UX designer role at Figma? Here's my current one: 'Experienced designer passionate about user-centered design with 7 years in the field.'",
+    "I want to cancel my Ladder Pro subscription. How do I do that?",
+    "I'm looking for remote data analyst jobs in the $80-100k range. Can you set up those filters for me?",
+    "Where else should I be looking for junior software engineering jobs besides Ladder? I feel like I'm running out of listings.",
+    "Can you run a mock interview with me for a project manager position? I have one coming up on Thursday.",
+    "My résumé export came out as a Word doc but I need a PDF to upload to this company's portal. How do I get that?"
+  ],
+  "model": "claude-opus-4-8"
+}

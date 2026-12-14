@@ -1,0 +1,8 @@
+{
+  "custom_id": "b3-A-B3-r2_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That depends on what you're missing, so let's check. Pro adds three things: demonstration videos for every exercise, heart-rate zone training if you wear a connected watch, and offline downloads. Everything else, including plans, logging and coaching, is free.\n\nIf you've been managing fine with the written exercise descriptions and you train where you have a signal, you're likely fine on free. Pro earns its cost if you're unsure of form and videos would help, if you already wear a heart-rate watch and want to train by zones, or if you often work out somewhere with no connection.\n\nWhat's your setup? Do you wear a watch, and do you ever train somewhere without signal? I can tell you which way I'd go from there.",
+  "input": 1552,
+  "output": 221
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2-r1_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can run that search for you. Remote roles are location-flexible, so your Austin base matters mainly if you'd want a hybrid or local option too. Let me pull listings with these filters:\n\n- **Role:** marketing (I'll include variants like marketing manager, content marketing, digital marketing and growth)\n- **Work location:** remote\n- **Salary:** $70,000 to $90,000\n\n\nsearch_jobs({\"keywords\": \"marketing\", \"location\": \"Remote\", \"salary_min\": 70000, \"salary_max\": 90000, \"include_hybrid\": true})",
+  "input": 1164,
+  "output": 183
+}

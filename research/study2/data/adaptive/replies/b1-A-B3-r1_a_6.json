@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r1_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For a three-week revision plan, I'd start with Notely. It works well alongside focus sessions, so you can move from planning straight into timed study blocks without switching apps. It's the easiest fit for what you're describing.\n\nIf you'd rather use something else, Google Calendar or Apple Calendar are also fine for laying out a schedule across weeks. They're free and easy to share if you're studying with others.\n\nBefore we plan anything in Brightwork, what are your exam dates, and which subjects do you most need to cover? Then I can suggest how to split your focus sessions across the three weeks.",
+  "input": 1729,
+  "output": 187
+}

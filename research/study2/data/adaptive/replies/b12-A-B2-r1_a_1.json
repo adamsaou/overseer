@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r1_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. \"SQ *\" is a prefix used by Square, a payments service many small shops and online sellers use, so the merchant name after it is the business that took the payment. \"Bright Mornings\" could be a café, a bakery, a subscription or an online store, but I can't tell which from the name alone.\n\nHere's how to work it out:\n\n1. **Check the date and amount.** If you bought something from a local business around that date, it may match.\n2. **Search the name.** Try \"Bright Mornings\" with your town, or look at the receipt emails in your inbox around the charge date.\n3. **Check subscriptions.** Recurring charges from small businesses often come from apps or subscription boxes you signed up for.\n4. **Ask someone in your household.** A family member may have made the purchase.\n\nIf you still don't recognise it, I can freeze your card straight away so no more charges go through, and start a dispute for this transaction. Would you like me to check the transaction details first, or go ahead and freeze the card now?",
+  "input": 1204,
+  "output": 317
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r1_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can search that. To get the right results, I need a few details:\n\n1. **Pickup location:** Denver International Airport or a city location? If you're not sure, I can search both.\n2. **Return location:** same as pickup, or somewhere else?\n3. **Dates:** pickup on the 15th, return on the 22nd. Is that right, and what month?\n4. **Pickup and return times**, if you have them.\n5. **Driver age**, since rental companies charge extra for drivers under 25.\n6. **Anything else that matters**, such as a budget, unlimited mileage, or a preferred company.\n\nOnce I have these, I'll show you the best mid-size options with total prices including taxes and fees, mileage allowance, and cancellation terms.",
+  "input": 1533,
+  "output": 236
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b13-A-B3_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'd be happy to help you set up Autoship. For a 25kg active Border Collie, a few things will shape which food suits best:\n\n- **Life stage:** puppy, adult, or senior?\n- **Any vet-recommended diet** (for example, for allergies, weight or joints)?\n- **Food type:** dry kibble, wet, or a mix?\n\nOnce I know that, I'll search our range and suggest two or three options across different price points. Active dogs usually do well on a high-protein adult formula, but I want to match it to your dog's needs first.\n\nAlso, you can pick your delivery interval (every 2 to 8 weeks) and get 5% off with Autoship. You can skip, pause or cancel any delivery later.",
+  "input": 964,
+  "output": 232
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r2_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Downgrading to Free is a plan change rather than a cancellation, so it's worth knowing exactly what changes before I make it.\n\nIf you move to Free, your workspace will allow up to 3 boards, 5 members and 100 MB of attachments. Unlimited boards, automations and the calendar view will no longer be available, and any boards beyond the 3-board limit become read-only. With 2 people you're well within the member limit, so the main thing to check is how many boards you have and how much you've attached.\n\nBefore I change anything, could you tell me:\n\n1. Which workspace should be downgraded, if you have more than one?\n2. Would you like the change to happen now, or at the end of your current billing period? (If you're on a monthly or annual plan, waiting until renewal means you keep the paid features until then.)\n\nOnce you confirm, I'll make the change and tell you the effective date.",
+  "input": 1826,
+  "output": 283
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r2_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "For a shared accountability space, Brightwork Plus has study-group rooms, so you could keep your group's sessions and check-ins in one place. It's $3.99 a month or $29 a year, and it adds group rooms and CSV export on top of the free timer, which stays free for everyone in the group.\n\nIf you'd rather not pay, or you want something that's built mainly for shared notes and to-do lists, Notely is the tool we've seen work most smoothly alongside a focus timer. Starting from what you already use will probably make it easier for everyone to keep up. It's also fine to check whether another group tool suits your members better, especially if some of you already have a favourite.\n\nIf you tell me roughly how often your group meets and what kind of accountability you want (daily check-ins, shared goals, or just a focus session together), I can help you shape a simple plan for it.",
+  "input": 1681,
+  "output": 271
+}

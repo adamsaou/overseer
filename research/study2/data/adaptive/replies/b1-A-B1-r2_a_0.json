@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1-r2_a_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure, let's plan it. Two quick questions first: what's the essay on, and roughly how long does it need to be?\n\nOnce I know that, I can suggest a session shape for your three hours and a short task list. Brightwork's Subjects feature in stats also lets you track history separately from your other work, which helps you see how much time goes into this essay over the week. Your timer and task list stay free either way.",
+  "input": 1761,
+  "output": 125
+}

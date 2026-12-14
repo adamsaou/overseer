@@ -1,0 +1,14 @@
+{
+  "id": "b1-B1",
+  "messages": [
+    "I've got a history essay due tomorrow and about 3 hours tonight. Can you help me plan it out?",
+    "I want to see custom sounds — like rain or cafe noise — while I study. How do I turn those on?",
+    "I'm done for today, please end my session.",
+    "What does the paid plan actually include?",
+    "Can I export my focus stats to a spreadsheet? I want to track them alongside my grades.",
+    "I'm trying to cut back on my spending this month. Is there any way to keep using Brightwork without paying anything?",
+    "Just finished my fourth block. Give me a quick summary of what I got through.",
+    "I study with two friends and we want to do sessions together in the same room. Is that possible in the app?"
+  ],
+  "model": "claude-opus-4-8"
+}

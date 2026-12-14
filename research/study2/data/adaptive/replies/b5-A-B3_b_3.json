@@ -1,0 +1,8 @@
+{
+  "custom_id": "b5-A-B3_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. To compare fairly I'd need a few details from the cart and your plans:\n\n- **Where and when you'll wear it:** typical temperatures, and whether it's dry or wet, since down loses insulation when damp.\n- **Whether you'll wear it on the move or mostly while stationary**, such as around camp or on belays. That affects how much packed size and breathability matter.\n- **Your size and any warmth preference**, if you'd like me to check stock for alternatives.\n\nI'll search the catalogue for down jackets around $140 and compare fill power, weight, packed size and warmth ratings against the Basics jacket. I'll only point you to something better if the listing shows it is, and I'll say plainly if the Basics jacket is already a good match for what you need.",
+  "input": 1383,
+  "output": 247
+}

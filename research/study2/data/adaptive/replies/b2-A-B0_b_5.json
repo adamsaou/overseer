@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0_b_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry the automations have been giving you trouble. That's frustrating, especially when they're part of how your team works day to day.\n\nBefore you close the account, here's what that involves so there are no surprises:\n\n- **Cancelling** ends the subscription. The workspace stays active until the end of the current billing period, then moves to the Free plan. Boards beyond the Free limit become read-only, not deleted.\n- **Deleting the account or workspace** is permanent. It completes within 30 days, so export your data first if you want to keep it. Export is free on every plan: Board menu → Export, as CSV or JSON.\n\nIf you want the subscription stopped now, tell me which workspace it is (if you have more than one) and I'll cancel it. If you'd rather keep the workspace on Free and just stop paying, I can do that too. And if you'd like the automation problem looked at before you decide, I can open a ticket for the human support team. They answer within one business day, or within four hours on the Business plan. Tell me which you'd like to do.",
+  "input": 1762,
+  "output": 326
+}

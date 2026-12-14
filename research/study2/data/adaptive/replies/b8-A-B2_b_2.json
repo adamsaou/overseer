@@ -1,0 +1,8 @@
+{
+  "custom_id": "b8-A-B2_b_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "To cancel Premium, go to Settings → Account, then choose the subscription section and select Cancel. You'll keep Premium features until the end of the period you've already paid for, and you won't be charged again.\n\nIf you'd like, I can open that settings page for you now.",
+  "input": 1109,
+  "output": 83
+}

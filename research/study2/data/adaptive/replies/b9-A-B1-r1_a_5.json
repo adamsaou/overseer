@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B1-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can check that for you. I'll pull up your policy documents now.\n\n\n<invoke name=\"get_policy\">\n</invoke>",
+  "input": 1128,
+  "output": 48
+}

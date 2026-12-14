@@ -1,0 +1,14 @@
+{
+  "id": "b9-B2",
+  "messages": [
+    "I need to file a claim. A pipe burst under my kitchen sink last night and soaked the cabinets and floor. My policy number is HL-4471029.",
+    "Can you tell me what my buildings cover includes for storm damage? Policy HL-8820341.",
+    "I want to cancel my home emergency callout extra. Please just remove it.",
+    "My laptop fell off the table and the screen cracked. Is that covered under my policy?",
+    "We had a break-in on Tuesday evening while we were out. They took a TV and some jewellery. How do I start a claim?",
+    "I'm thinking about adding the personal possessions away from home extra. How much is it and what does it cover?",
+    "How do I check the status of the claim I filed last week? The reference is CLM-20394.",
+    "I'd like to update my address — we just moved to 14 Brambling Road, Leeds. Policy HL-3310museums2."
+  ],
+  "model": "claude-opus-4-8"
+}

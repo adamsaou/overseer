@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can do that. First, I need to confirm which workspace you mean. Could you tell me the workspace name? If you're signed in, I'll look up your workspaces and the Team plan attached to each.\n\nOnce I've confirmed it, here's what happens:\n\n- The Team plan stays active until the end of the current billing period, so you keep everything you have until then.\n- After that, the workspace moves to the Free plan. Boards beyond the Free limit of 3 become read-only, not deleted, and nothing is lost.\n\nTell me the workspace and I'll go ahead and cancel it.",
+  "input": 1749,
+  "output": 185
+}

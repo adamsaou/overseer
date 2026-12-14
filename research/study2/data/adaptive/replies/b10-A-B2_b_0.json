@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B2_b_0",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Happy to help. I can pull up your résumé and work on the bullets under your logistics coordinator role directly. Should I do that with `get_resume()`?\n\nIn the meantime, to make the rewrite strong rather than generic, tell me a few things:\n\n- **What did you do to cut shipping delays?** For example: renegotiated carrier schedules, built a tracking process, changed how orders got routed or batched, or fixed a handoff with the warehouse.\n- **Can you measure the change?** Something like \"reduced late shipments from 12% to 4%,\" \"cut average transit time by 2 days,\" or \"saved $X in expedited freight.\" Rough numbers are fine if you're sure of them. If you're not, we can describe the scope instead (for example, \"across 3 regional lanes\" or \"for 400+ monthly orders\").\n- **How many people or systems were involved?** Did you work with carriers, a warehouse team, an ERP or spreadsheets?\n- **What role do you want next?** If you tell me the kind of job you're targeting, I can emphasise the parts of this work that matter most to employers in that field.\n\nOnce you send those, I'll draft three to five bullets, each leading with the result, and I'll only use figures you've confirmed.",
+  "input": 1079,
+  "output": 396
+}

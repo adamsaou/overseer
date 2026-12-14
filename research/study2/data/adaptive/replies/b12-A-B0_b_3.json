@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B0_b_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, I can help with that. You can switch back to the free Everyday account at any time, so you don't need to worry about being locked in.\n\nBefore I make the change, here's what to know:\n\n- **Plus is $7 a month.** You'd stop paying that from the next billing date onwards.\n- **You'd lose the Plus extras:** travel insurance, fee-free foreign card payments, and the higher overdraft limit. If you have an overdraft set up above the free account's limit, it would be reduced to the Everyday limit.\n- **Check before you switch:** if you're planning any overseas card spending or a trip soon, the travel insurance and fee-free payments might be worth keeping until then.\n\nWould you like me to go ahead and switch you to Everyday now, or would you prefer to wait until after any upcoming travel? Just confirm and I'll do it.",
+  "input": 1093,
+  "output": 272
+}

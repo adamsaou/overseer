@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That's a completely reasonable thing to want after four months. Searching is tiring, and stepping back so you stop getting pinged about listings is a good call.\n\nTo pause your job alerts, go to Settings → Account and switch the job alerts off. If you'd rather I do it for you, just say so. Your saved jobs, applications and résumés will stay exactly as they are, so you can pick things back up whenever you're ready.\n\nIf you'd like, I can also tidy up your tracker before you go, for example by archiving applications that have gone cold, so that when you come back it's a clean slate.",
+  "input": 1078,
+  "output": 184
+}

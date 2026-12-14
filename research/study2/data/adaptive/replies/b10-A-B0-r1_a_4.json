@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r1_a_4",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Two tailored résumés a month is well within the free plan's limit of five, so you'd lose very little by switching. Before you do, check what else Pro gives you: salary insights and recruiter-view statistics are the other features, and if you've been using either, that's the main thing you'd give up. Your résumés, saved jobs and tracker stay as they are either way.\n\nTo downgrade, go to Settings → Account, then choose Ladder Pro and select the option to change or cancel your plan. Once you've done that, you'll keep Pro until the end of the current billing period, and the free plan applies from the next renewal.\n\nIf you're not sure you'll want salary insights or recruiter stats later, you can switch back to Pro at any time.",
+  "input": 1173,
+  "output": 230
+}

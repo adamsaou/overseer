@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0_b_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure, here's how to close your Ladder account:\n\n1. Open Settings.\n2. Go to Account.\n3. Choose the option to delete your account and confirm.\n\nBefore you do, two things to check:\n\n- **Your résumés and tracker data will be removed with the account.** If you want copies, export them first. You can export your résumé as PDF or Word from the résumé builder, and your application tracker is worth noting down or saving before you go.\n- **If you're on Ladder Pro, cancel the subscription first** (in the same Account area) so you aren't billed after closing. Deleting the account doesn't automatically stop a paid plan, so I'd check your billing status before confirming.\n\nIf you want, I can export your résumé for you now, or give you a quick summary of your tracker so you have it for reference. Good luck with the LinkedIn search.",
+  "input": 1077,
+  "output": 267
+}

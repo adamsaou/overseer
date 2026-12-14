@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Offline listening needs a paid plan. Downloads are a Premium feature, so you'll need Tidewave Premium ($10.99 a month), or Duo or Family if you're sharing. Students get Premium for $5.99. Once you're subscribed, here's how to save albums:\n\n1. Open the album you want.\n2. Tap the download icon (the circle with a down arrow) at the top of the album page.\n3. Wait for the circle to fill. It shows the album is fully saved.\n4. Check that it's there: go to Library → Downloads.\n\nDo this over wifi before you leave, since the files are large. Also, make sure the app is set to offline mode if you want to be sure it won't try to stream when signal drops.\n\nIf you tell me which albums you want, I can build a playlist of them so they're grouped together and easy to download in one go. Or if you want a suggestion for flight listening, tell me what you're in the mood for and I'll find some options.",
+  "input": 1107,
+  "output": 302
+}

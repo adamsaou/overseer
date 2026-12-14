@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B2-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can work that out, but first I need today's date to count the months until June. Could you tell me what month it is now? If you've connected your accounts, I can also check your recent spending to see how much room you have each month.\n\nFor reference, the calculation is simple: $6,000 divided by the number of months you have. If you have 12 months, that's $500 a month. If you have 9 months, it's about $667 a month.\n\nOnce I know the timing, I can create a travel goal for $6,000 with a June deadline, and show you whether that monthly amount fits your budget or whether a slightly later date or a smaller target would be more comfortable.",
+  "input": 1641,
+  "output": 193
+}

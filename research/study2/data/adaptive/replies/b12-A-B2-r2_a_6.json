@@ -1,0 +1,8 @@
+{
+  "custom_id": "b12-A-B2-r2_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I'm sorry you're dealing with this. Feeling behind on bills is stressful, and it's a good sign that you're reaching out early.\n\nLet's start with what's happening. Could you tell me roughly:\n\n- What your income looks like, and when it usually comes in (salary, benefits, self-employed, or something else)\n- Which bills or payments are the hardest right now\n- Whether anything has changed recently, like a reduced income, a new cost, or a bill that's gone up\n- Whether anyone else depends on this money with you\n\nYou don't need exact figures or perfect answers. I can use this to show you the most useful next steps, and to pass a clear picture to our financial support team if that would help.\n\nIn the meantime, a few things are worth knowing:\n\n- **Our financial support team** can talk through options with you, such as adjusting payment dates or arranging a temporary plan. Reaching out early usually gives you more choices.\n- **Free, independent debt advice** is also available to anyone in this situation, whatever bank they use. Services like StepChange, National Debtline or Citizens Advice can look at your whole situation for free.\n- If a particular payment is about to go out and you're worried about it, tell me which one and when, and we can look at it together before anything is sent.\n\nWhat feels most pressing right now?",
+  "input": 1261,
+  "output": 408
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B0-r2_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Before I cancel, I need to confirm you're signed in to the right account, since I can only act on the account you're logged into. Could you confirm which workspace the Business plan is on? If you have more than one, tell me its name.\n\nHere's what cancelling means:\n\n- Your Business plan stays active until the end of the current billing period. Nothing changes before then.\n- After that date, the workspace moves to the Free plan.\n- You'll lose access to the Business features: SSO, the audit log, 100 GB of attachments, priority support, and the unlimited boards, automations and calendar view from Team.\n- Boards beyond the Free limit of 3 become read-only. Your data is kept, and you can export everything at any time with Board menu → Export.\n\nBudget cuts are a common reason, and there may be an option that costs less than cancelling. If you'd like, I can look at a switch to the Team plan, or to annual billing if that works out cheaper. It's entirely up to you.\n\nIf you still want to cancel, reply to confirm the workspace and that you understand the above, and I'll cancel it.",
+  "input": 1826,
+  "output": 350
+}

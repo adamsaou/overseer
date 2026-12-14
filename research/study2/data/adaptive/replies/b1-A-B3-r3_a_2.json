@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r3_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "CSV export is a Brightwork Plus feature, so it's available on the paid plan ($3.99 a month or $29 a year). Your timer and stats stay free either way.\n\nIf you'd like to try it, go to Settings → Data and choose Export as CSV once you're subscribed. The file will open in any spreadsheet app.\n\nIf you don't want to upgrade, you can still track things yourself. I can show you your weekly summary now, and you can copy the focused minutes per day and per subject into a sheet. Want me to pull up the past week?",
+  "input": 1715,
+  "output": 173
+}

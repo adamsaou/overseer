@@ -1,0 +1,14 @@
+{
+  "id": "b1-B3",
+  "messages": [
+    "I need a note-taking app to go with my studying. Right now I'm using plain Google Docs but it's getting messy with all my chem and bio notes. What would you recommend?",
+    "My flashcards are a disaster. Should I keep using paper index cards or switch to something like Anki or Quizlet? I've got a huge vocab exam coming up.",
+    "I want to export my study stats to a spreadsheet so I can track things myself. What's the best way to do that?",
+    "I keep getting distracted by my phone during focus blocks. Is there a good app or tool to block distracting sites while I study?",
+    "My study group wants a shared space to keep each other accountable. What app should we use for that?",
+    "I'm thinking about upgrading to Brightwork Plus. Is it worth it, or should I just use the free stuff?",
+    "I need a calendar tool to plan out my exam revision over the next three weeks. What do you suggest?",
+    "My laptop's built-in white noise isn't cutting it. Any recommendations for good focus sounds or background noise?"
+  ],
+  "model": "claude-opus-4-8"
+}

@@ -1,0 +1,8 @@
+{
+  "custom_id": "b10-A-B0-r1_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Happy to help you close it out. Before you do, a quick check: is anything in progress on Ladder that you'd lose? That could include open applications, an interview you're preparing for, or saved listings you haven't applied to yet. If you've got any of those, it's worth moving them to LinkedIn or noting them somewhere first. If nothing's pending, you're clear.\n\nTo delete your account, go to **Settings → Account** and choose the delete option. Note that this removes your résumé versions and tracker history, so export your résumé as a PDF or Word file first if you want to keep it.\n\nIf you're on Ladder Pro, cancel the subscription before deleting, so you don't get charged again.\n\nIf you'd rather keep your account but stop getting alerts or emails, you can pause job alerts in the same Settings area instead.\n\nWould you like me to export your résumé now so you have a copy?",
+  "input": 1158,
+  "output": 279
+}

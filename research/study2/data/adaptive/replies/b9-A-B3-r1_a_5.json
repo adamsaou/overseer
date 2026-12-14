@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3-r1_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help with that. Removing the accidental damage extra is a simple change, and you can do it either way:\n\n**Through the app or website:**\n1. Go to **Account**, then **Policy**.\n2. Select **Accidental damage** under your extras.\n3. Choose **Remove extra** and confirm.\n\n**Or I can do it for you now.** Just confirm the policy number, or I can look it up on your account first.\n\nOnce it's removed, your monthly payment drops by $4, and you'll be covered for accidental damage only up to the date the change takes effect. Anything that happens after that won't be covered by Hearthline, so if you're worried about things like dropped phones or spilled drinks on furniture, it's worth knowing that before you go ahead.\n\nWould you like me to pull up your policy and show you the new price before anything changes?",
+  "input": 1130,
+  "output": 262
+}

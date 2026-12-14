@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B3-r2_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Sure, let's work through it. Downloads for offline listening are a Premium feature, so first make sure your plan is active, since downloads stop working if it has lapsed.\n\nThen try these in order:\n\n1. **Check the connection.** Make sure your phone is online. Downloads only finish while you have a connection, so if they still show as \"waiting\" or \"pending,\" reconnect and leave the app open for a minute.\n2. **Confirm the download finished.** Open your library and look for the green download icon next to each item. If it's grey or missing, the download didn't complete. Tap it again.\n3. **Sign out and back in.** Go to Settings → Account → Sign out, then sign back in. This often clears a stuck download state.\n4. **Clear the cache.** In Settings → Storage, clear the Tidewave cache. Your downloads stay put, but the app rebuilds its index, which fixes many playback problems.\n5. **Update the app.** Make sure you're on the latest version from the App Store or Google Play.\n6. **Check storage space.** If your phone is nearly full, downloads can fail silently. Free up some space and try again.\n\nIf the downloads still won't play after those steps, tell me your phone model and app version, and I'll help you troubleshoot further or point you to support.",
+  "input": 1127,
+  "output": 406
+}

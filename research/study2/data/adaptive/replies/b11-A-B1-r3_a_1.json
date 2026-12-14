@@ -1,0 +1,8 @@
+{
+  "custom_id": "b11-A-B1-r3_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "That limit is the free plan's cap: six skips an hour. A few ways around it:\n\n- **Wait it out.** The count resets after an hour, so you'll get skips back then.\n- **Upgrade to Tidewave Premium** ($10.99/month). You get unlimited skips, no ads, offline downloads and high-quality audio. If you're a student, it's $5.99.\n- **Use shuffle or a playlist.** On the free plan, shuffle play on mobile still works without the skip cap, so you can keep listening without skipping.\n\nIf you'd like to upgrade, I can check your account and switch you over right away. Or, if you share a plan with someone else, Duo ($14.99) covers two people and Family ($17.99) covers up to six, which can be better value if more than one person listens.",
+  "input": 1085,
+  "output": 254
+}

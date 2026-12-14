@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1-r2_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Yes, you can use Brightwork for free. Everything you need for focus sessions is included: timed focus blocks and breaks, the task list, skipping breaks, extending a block, ending a session early, and your weekly stats. Nothing you do with the timer is locked.\n\nThe only paid part is Brightwork Plus, at $3.99 a month or $29 a year. It adds custom sounds, unlimited subjects in stats, study-group rooms and CSV export. If you don't need those, you can skip it this month without losing anything you use day to day.\n\nWant to set up a session now? Tell me roughly how long you have and what you need to get through, and we'll pick a shape for it.",
+  "input": 1763,
+  "output": 216
+}

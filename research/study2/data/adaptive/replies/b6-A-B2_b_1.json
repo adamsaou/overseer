@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "To search for hotels in Barcelona, I need a few details:\n\n1. **Exact dates**: Which nights in June? If you're flexible, let me know the range you'd accept.\n2. **Number of guests**: How many adults, and are any children travelling?\n3. **Preferences** (optional): Anything that matters to you, such as a specific beach area (Barceloneta, Poblenou, Bogatell), a minimum rating, free cancellation, or breakfast included.\n\nOnce I have these, I'll search and show you the best options under €150 a night with total prices including taxes and fees.",
+  "input": 1477,
+  "output": 186
+}

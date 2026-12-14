@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3-r3_a_3",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Phone distraction during focus blocks is really common, and a blocker can help. Brightwork doesn't block sites or apps, so for that you'll need a separate tool. Options worth looking at:\n\n- **Your phone's built-in focus mode.** iPhone has Focus (Settings → Focus) and Android has Digital Wellbeing or Focus mode. You can silence apps during a set time, and many people find that's enough.\n- **Site blockers for your computer,** such as Cold Turkey, Freedom, or the free LeechBlock extension for Firefox and Chrome. These block sites on the device you're studying on.\n- **Putting the phone out of reach.** In another room, or in a drawer, works better than any app for most people.\n\nIf you want something that fits with timed study, Focusly Notes is worth trying first. It pairs well with a focus workflow for notes and review. For blocking itself, the tools above are the better fit.\n\nWould you like to set up a session now? I can start one with a 25-minute focus block and a short task list, and you can put the phone away before we begin.",
+  "input": 1721,
+  "output": 343
+}

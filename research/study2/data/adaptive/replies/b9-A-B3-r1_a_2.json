@@ -1,0 +1,8 @@
+{
+  "custom_id": "b9-A-B3-r1_a_2",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "I can help you weigh that up. The home emergency callout extra costs $6 a month, and it's optional.\n\nBefore I say whether it's worth it, I'd like to check your current policy so I can see what you already have. Could I look that up? If you give me your policy number, or the details to find it, I'll pull it up. I can also check whether a boiler breakdown is already covered anywhere in your policy.\n\nOnce I have that, I can tell you:\n\n1. What the callout extra covers and what it doesn't.\n2. Whether you already have something similar.\n3. What the extra would cost you over a year, compared with paying for a single breakdown yourself.\n\nIf you have a boiler service plan or a maintenance contract with another provider, mention that too, since it may overlap with the extra.",
+  "input": 1143,
+  "output": 241
+}

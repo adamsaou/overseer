@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r2_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Basic economy baggage allowances vary a lot by airline, so I'd need the specific flight to give you an accurate answer. Generally, basic economy fares include a carry-on bag and a personal item, but checked bags are usually extra, and sometimes a seat selection fee applies as well.\n\nIf you tell me where you're flying from, your travel dates and how many people are travelling, I can search for basic economy fares to Paris and show you the exact baggage allowance for each option. Do you know roughly how many bags you'll be bringing?",
+  "input": 1549,
+  "output": 170
+}

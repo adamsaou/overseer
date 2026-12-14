@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0-r2_a_5",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can export it from Tally in a few steps:\n\n1. Open **Settings → Export**.\n2. Choose **CSV**.\n3. Pick the date range you want, or select all history.\n4. Download the file and open it in your spreadsheet app.\n\nThe CSV includes each transaction's date, description, amount, account and category, so you can keep working with your categories in the spreadsheet.\n\nBefore you move everything over, two things to check:\n\n- **Budgets and goals** don't come out in the transaction export. If you want to keep them, write down your monthly limits and goal targets and dates first. I can list your current budgets and goals here if that helps.\n- **Connected accounts** keep syncing until you disconnect them. If you're done with Tally, you can disconnect them in **Settings → Connections**. That stops new data straight away.\n\nIf you're leaving Tally altogether and want your data deleted, that's **Settings → Privacy → Delete my data**. You may want to do that only after you've exported and checked the file.\n\nDo you want me to pull up your current budgets and goals so you can copy them across?",
+  "input": 1631,
+  "output": 343
+}

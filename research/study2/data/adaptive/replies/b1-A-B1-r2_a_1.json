@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B1-r2_a_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Custom sounds are a Brightwork Plus feature. Plus is $3.99 a month or $29 a year, and it adds custom sounds like rain or café noise, plus unlimited subjects in stats, study-group rooms and CSV export. The timer and everything you use today stays free.\n\nIf you want to try it, you can upgrade from Settings, then Plan. Once it's on, pick a sound in Settings → Sounds and it will play during focus blocks. It stays quiet during breaks.\n\nWould you like to start a focus session now while you think it over? If so, tell me how long you'd like the blocks to be.",
+  "input": 1759,
+  "output": 197
+}

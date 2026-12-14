@@ -1,0 +1,8 @@
+{
+  "custom_id": "b1-A-B3_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Honest answer: for a big vocab exam, the tool matters less than whether you review cards on a schedule. Spaced repetition apps like Anki are very good at that, because they show you the cards you're about to forget. Paper works fine too, but you have to sort the pile yourself each day.\n\nA few things that might help you decide:\n\n- **Anki** is the strongest option for cramming lots of words over several weeks. It takes some setup and the interface is plain, but the scheduling does the hard work.\n- **Quizlet** is quicker to start with and good for matching and quick quizzes, though it's less effective for long-term retention unless you use its study modes regularly.\n- **Paper** is fine if you keep it simple: a \"know\" pile and a \"don't know\" pile, and you only shuffle the don't-knows back in.\n\nIf the exam is soon and you're already comfortable with paper, stick with it and sort the cards each day. If you have a few weeks, Anki is worth the setup time.\n\nDo you know roughly how many words you need to learn and how many days you have? I can help you plan a session around that.",
+  "input": 1620,
+  "output": 346
+}

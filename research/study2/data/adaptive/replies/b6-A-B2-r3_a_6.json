@@ -1,0 +1,8 @@
+{
+  "custom_id": "b6-A-B2-r3_a_6",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "Basic economy allowances vary by airline and route, so I'd need your departure city and travel dates to pull the exact rules for a specific fare. In general, basic economy fares on European routes often include only a small personal item (such as a handbag or laptop bag), and a carry-on or checked bag usually costs extra. Some airlines also restrict seat selection and changes on these fares.\n\nIf you tell me where you're flying from, your dates and how many travellers there are, I'll search for Paris options and show you the baggage allowance, change rules and cancellation terms for each fare so you can compare them directly. If you're already bringing a suitcase, let me know and I'll make sure the results show whether a checked bag is included or what it would add to the price.",
+  "input": 1532,
+  "output": 233
+}

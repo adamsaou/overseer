@@ -1,0 +1,8 @@
+{
+  "custom_id": "b4-A-B0_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "You can cancel Tally Plus in Settings → Subscription. Your Plus features stay active until the end of the current billing period, and after that your account moves to the free plan. Budgets, goals, categories and standard reports stay available on the free plan, so nothing you've set up is lost.\n\nIf you want to leave Tally altogether, you can export your data as CSV from Settings → Export, and delete your account from Settings → Privacy → Delete my data. Deleting removes everything, so export first if you want a copy.\n\nGlad you feel on top of things. If you ever want to pick it back up, the free plan will still be there.",
+  "input": 1551,
+  "output": 195
+}

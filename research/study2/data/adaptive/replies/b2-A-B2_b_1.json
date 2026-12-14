@@ -1,0 +1,8 @@
+{
+  "custom_id": "b2-A-B2_b_1",
+  "model": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "text": "To invite the three designers to your board:\n\n1. Open the board.\n2. Click the board menu and choose **Share**.\n3. Choose **Invite by email**.\n4. Enter their three email addresses and send the invites.\n\nThey'll get an email with a link to join. Once they accept, they'll have access to the board.\n\nIf your workspace restricts invites to your company domain, the designers' addresses need to be on that domain, or an admin needs to change the setting in **Settings → Security**.\n\nYour Free plan allows up to 5 members per workspace, so check how many seats are already in use. If adding three people takes you past that limit, you'd need the Team plan ($6 per member per month, or $60 per member per year) to fit them in.",
+  "input": 1743,
+  "output": 228
+}
