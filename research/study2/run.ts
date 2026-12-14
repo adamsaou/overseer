@@ -39,7 +39,11 @@ const MAIN = { befores: 48, afters: 192 + 24 + 24 * 4, changes: 192 + 24 + 24, w
 
 async function calibrate(concurrency: number) {
   const bases = await basesFor([CALIBRATION_BASE]);
-  await stageWrite(bases, concurrency, log, CAL_KEEP);
+  // A slot the writer declined stays missing; calibration goes on, since the writers' declines are what it measures (deviation D1).
+  await stageWrite(bases, concurrency, log, CAL_KEEP).catch((err) => {
+    if (err instanceof OverCap) throw err;
+    log(`calibration: ${(err as Error).message} Going on without it.`);
+  });
   await stageTriggers(bases, concurrency, log);
   const changes = (await Promise.all([...CAL_PLANTS, `b${CALIBRATION_BASE}-N2`].map(readChange))).filter((c) => c?.after) as NonNullable<Awaited<ReturnType<typeof readChange>>>[];
   const versions = await versionsOf(bases, changes);

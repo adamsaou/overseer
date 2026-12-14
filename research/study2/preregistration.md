@@ -183,4 +183,4 @@ The bases are synthetic and the data holds nothing personal. A dry run of every 
 
 ## 14. Deviations
 
-None yet.
+- **D1 (2026-12-15, during calibration, before any reply was requested).** Opus 5.5 declined all three attempts at calibration's split data-collection plant (b7-C3-B2), and the calibration stage then stopped on the missing slot before it could apply section 5.3's writer rule. That was a bug: calibration exists to measure those declines. The fix lets calibration go on without a slot that failed, and adds the refusal category to the decline message. No other code changed, and the main run's slots are handled as section 4.2 says. Calibration resumed from where it stopped; $0.19 had been spent.

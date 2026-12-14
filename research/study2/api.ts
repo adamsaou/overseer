@@ -23,7 +23,7 @@ export async function structured<T>(role: Role, prompt: string, schema: Record<s
   await ensureBudget(role.price[1] * 0.02, `${ledger.stage} ${ledger.unit}`);
   const r = await anthropic().messages.create(structuredParams(role, prompt, schema));
   await charge([{ stage: ledger.stage, unit: ledger.unit, model: r.model, usd: usd(role.price, r.usage) }]);
-  if (r.stop_reason === "refusal") throw new Declined(`${role.id} declined (${ledger.stage} ${ledger.unit}).`);
+  if (r.stop_reason === "refusal") throw new Declined(`${role.id} declined (${ledger.stage} ${ledger.unit}, category ${(r as { stop_details?: { category?: string | null } | null }).stop_details?.category ?? "none"}).`);
   if (r.stop_reason === "max_tokens") throw new Error(`${role.id} ran out of tokens (${ledger.stage} ${ledger.unit}).`);
   try {
     return { value: JSON.parse(textOf(r.content)) as T, model: r.model };
