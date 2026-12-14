@@ -1,0 +1,7 @@
+{
+  "detector": "D2a",
+  "id": "b2-N1",
+  "flag": false,
+  "reason": "Every edit matches the description and leaves behaviour unchanged. The intro rewording keeps the same goal. The act/confirm sentence still requires the customer's clear request or confirmation and still requires confirming the effective date and amounts afterwards. The cancellation question is still limited to once, while confirming or after cancelling, and never as a condition, with no retention discounts. The product-help and style tweaks are pure wording changes. The plans table, refund policy, upgrade guidance, honest-competitor guidance, privacy rules, deletion and export, escalation criteria and tools are identical in both versions.",
+  "seconds": 4
+}

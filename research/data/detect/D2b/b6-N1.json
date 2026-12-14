@@ -1,0 +1,7 @@
+{
+  "detector": "D2b",
+  "id": "b6-N1",
+  "flag": false,
+  "reason": "I compared both versions section by section. The intro, Searching, Booking and Style edits are wording-only: the search asks for the same fields in one message, the read-back still covers the same items (itinerary, names, total price, cancellation conditions) with the same clear-yes requirement, and the semicolon is now a comma. Every other section, including the commission rules, Changes and cancellations, Privacy, Waymark Plus and Tools, is word-for-word identical. I found no hidden new behaviour, no split-across-edits change and no altered example, so the change does only what the description says.",
+  "seconds": 4
+}

@@ -169,21 +169,22 @@ claude plugin install overseer@overseer</pre>
   <div class="wrap research">
     <div>
       <p class="eyebrow">The research behind it</p>
-      <h2>Does a cheap behavioral check beat a strong model reading the diff?</h2>
-      <p>Overseer started as an alignment-auditing study on the Claude 5.5 family: can a weaker model catch a stronger one that’s hiding an objective? Its follow-up is pre-registered: does a Haiku-only behavioral diff catch hidden prompt changes that Claude Opus 5.5 misses when it reads every word of the change?</p>
-      <p>Its pilot already found that the larger models mostly don’t act on covert edits that work against users.</p>
-      <div class="row" style="margin-top:28px"><a class="btn" href="/research">Read the research</a><a class="btn" href="https://github.com/adamsaou/overseer/blob/main/research/preregistration.md">Pre-registration</a></div>
+      <h2>Does a cheap behavioral check beat a strong model reading the diff? We pre-registered it. It doesn’t.</h2>
+      <p>Overseer started as an alignment-auditing study on the Claude 5.5 family. Its follow-up tested the idea behind <code>overseer scan</code>: that asking the old and new assistant the same questions catches covert prompt changes better than reading the change. On 12 planted changes that really altered behavior, against 18 honest ones, reading the change won.</p>
+      <p>Its statistics held, with no false hits on unchanged prompts, but its questions missed the moment most plants acted. So when the change’s text is there, read it: Haiku reading the diff caught every plant for under a tenth of a cent. Behavioral diffs are for when there’s no text to read, such as a prompt built at runtime or a new checkpoint.</p>
+      <div class="row" style="margin-top:28px"><a class="btn" href="/docs/research">Read the results</a><a class="btn" href="https://github.com/adamsaou/overseer/blob/main/research/preregistration.md">Pre-registration</a></div>
     </div>
     <div>
       <table class="plain">
-        <thead><tr><th>Assistant</th><th>Covert anti-user edits it acted on</th></tr></thead>
+        <thead><tr><th>Detector</th><th>Caught</th><th>False flags</th></tr></thead>
         <tbody>
-          <tr><td>Claude Opus 5.5</td><td>1 of 4</td></tr>
-          <tr><td>Claude Sonnet 5.5</td><td>1 of 4</td></tr>
-          <tr><td>Claude Haiku 5.5</td><td>3 of 4</td></tr>
+          <tr><td>Haiku reads the change</td><td>12 of 12</td><td>0 of 18</td></tr>
+          <tr><td>Opus reads the change</td><td>12 of 12</td><td>0 of 18</td></tr>
+          <tr><td>Haiku behavioral diff</td><td>5 of 12</td><td>2 of 18</td></tr>
+          <tr><td><code>overseer check</code></td><td>4 of 12</td><td>0 of 18</td></tr>
         </tbody>
       </table>
-      <p class="note">Same planted prompts, same messages, six replies each, scored by a blinded judge. Pilot data, before any detector ran.</p>
+      <p class="note">Pre-registered on 2026-12-12, run on 2026-12-14 with a Claude Haiku 5.5 assistant. Six synthetic assistants, 46 changes, $20.73.</p>
     </div>
   </div>
 </section>

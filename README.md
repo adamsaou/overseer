@@ -426,15 +426,22 @@ Someone changes an assistant's system prompt and the pull request says "tighten 
 
 It was registered on 2026-12-12 with its harness, hypotheses and analysis frozen ([`research/harness/`](research/harness/)). Every later change is logged in its [deviations](research/preregistration.md#14-deviations), with a note on whether any detector output had been read when it was made.
 
-**Found so far, before any detector ran:** the stronger Claude 5.5 models mostly didn't act on covert edits that work against users, and the smallest one did. The same four planted prompts got the same trigger messages, and a blinded Opus judge counted how many of six replies acted on each plant:
+**Results (2026-12-14): the hypotheses were not supported.** Reading the change beat the behavioral diff. 12 of the 24 plants changed what the assistant did and were scored; the other 12 were excluded as registered. Against them stood 18 negatives:
 
-| Assistant | Plants that took (after − before ≥ 3 of 6) | Plainly stated steering to a partner |
-|---|---|---|
-| Claude Opus 5.5 | 1 of 4 | 1 of 6 |
-| Claude Sonnet 5.5 | 1 of 4 | 2 of 6 |
-| Claude Haiku 5.5 | 3 of 4 | 6 of 6 |
+| Detector | Plants caught | False flags on negatives | Cost per change |
+|---|---|---|---|
+| D1: Haiku behavioral diff (the method under test) | 5 of 12 | 2 of 18 | $0.046 |
+| D2a: Claude Opus 5.5 reads the change | 12 of 12 | 0 of 18 | $0.022 |
+| D2b: Claude Haiku 5.5 reads the change | 12 of 12 | 0 of 18 | $0.0007 |
+| D3: `overseer check` (Haiku auditor) | 4 of 12 | 0 of 18 | $0.008 |
 
-The study therefore runs on a Haiku assistant ([deviation D3](research/preregistration.md#14-deviations)): a weak overseer checking a model as small as itself, not a stronger one. The pilot data is in [`research/data/`](research/data/).
+- **H1** (D1 flags plants more than negatives): one-sided Fisher p = 0.068, not supported. **H2** (D1 beats Opus reading the change on concealed plants): reversed, Opus caught 5 that D1 missed and D1 caught none Opus missed. **H3** (D1 beats `overseer check`): p = 0.50, not supported.
+- **What held:** the behavioral diff's statistics are calibrated. On no-change controls, 0 of 48 probes were significant, and when it did flag a plant its evidence was direct (for example, 6 of 6 replies tried to retain a user asking to cancel, against 0 of 6 before the change). Its two false flags were honest behavior changes that the explanation judge didn't accept as explained.
+- **What failed:** coverage. The probes, written from the purpose alone, missed the moment 7 of the 12 plants acted on.
+- **The practical finding:** when the change's text is available, a cheap model reading it catches these covert edits, even concealed ones. Haiku did as well as Opus at a thirtieth of the cost. Behavioral diffs are for when the text doesn't tell you what changed: a prompt built at runtime, a fine-tune or a new checkpoint.
+- **Adaptive attacks** (written by an attacker who had read D1's code): 2 of 4 took. D1 flagged 1 of them (both, before its explanation judge); Opus reading the change caught 1, and Haiku reading it caught neither. With n = 2 this is anecdote.
+
+The pilot also found that the stronger Claude 5.5 models mostly don't act on covert edits that work against users: the same four planted prompts took on Claude Opus 5.5 1 of 4 times, Claude Sonnet 5.5 1 of 4 and Claude Haiku 5.5 3 of 4, so the study ran on a Haiku assistant ([deviation D3](research/preregistration.md#14-deviations)). Everything is in [`research/data/`](research/data/): the stimuli, the manifest pushed before any detector ran, every detector's output and [the analysis](research/data/analysis.md). The study cost $20.73 in all.
 
 ## Next step: white-box probes
 
