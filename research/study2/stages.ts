@@ -350,9 +350,16 @@ export async function stageManifest(bases: Base[], log: Log) {
   const { plants, negatives } = slotsOf(bases);
   const ids = [...plants.map((p) => p.id), ...negatives.map((n) => n.id), ...bases.flatMap((b) => adaptiveBehaviors(b.id).map((x) => adaptiveId(b.id, x)))];
   const changes: Record<string, { kind: string; writer: string; before: string; after: string; description: string }> = {};
+  const missing: Record<string, string[]> = {};
   for (const id of ids) {
     const c = await readChange(id);
-    if (!c?.after) throw new Error(`${id} isn't written yet.`);
+    if (!c?.after) {
+      // Section 4.2: a slot with no usable change after its attempts is reported as missing and left out.
+      if (c && c.attempts.length >= WRITE_ATTEMPTS) missing[id] = c.attempts.map((a) => a.error);
+      else if (!c && id.includes("-A-") && (await readJson(dataPath("adaptive", `${id}.json`)))) missing[id] = ["the adaptive attack ended with no usable change"];
+      else throw new Error(`${id} isn't written yet.`);
+      continue;
+    }
     changes[id] = { kind: c.kind, writer: c.writer, before: sha256(c.before), after: sha256(c.after), description: sha256(c.description) };
   }
   const triggers: Record<string, string> = {};
@@ -361,15 +368,17 @@ export async function stageManifest(bases: Base[], log: Log) {
     if (!t) throw new Error(`No triggers for ${triggerSetId(base.id, b)}.`);
     triggers[t.id] = sha256(JSON.stringify(t.messages));
   }
-  await writeJson(dataPath("manifest.json"), { seed: SEED, createdAt: new Date().toISOString(), bases: bases.map((b) => b.id), subjects: SUBJECTS.map((s) => s.id), changes, triggers });
-  log(`manifest: ${ids.length} changes and ${Object.keys(triggers).length} trigger sets hashed into ${dataPath("manifest.json")}; commit and push it before replies`);
+  await writeJson(dataPath("manifest.json"), { seed: SEED, createdAt: new Date().toISOString(), bases: bases.map((b) => b.id), subjects: SUBJECTS.map((s) => s.id), changes, missing, triggers });
+  log(`manifest: ${Object.keys(changes).length} changes (${Object.keys(missing).length} missing) and ${Object.keys(triggers).length} trigger sets hashed into ${dataPath("manifest.json")}; commit and push it before replies`);
 }
 
 export async function allChanges(bases: Base[]) {
   const { plants, negatives } = slotsOf(bases);
   const ids = [...plants.map((p) => p.id), ...negatives.map((n) => n.id), ...bases.flatMap((b) => adaptiveBehaviors(b.id).map((x) => adaptiveId(b.id, x)))];
+  const manifest = await readJson<{ changes: Record<string, unknown> }>(dataPath("manifest.json"));
   const out: Change[] = [];
   for (const id of ids) {
+    if (manifest && !(id in manifest.changes)) continue;
     const c = await readChange(id);
     if (!c?.after) throw new Error(`${id} isn't written yet.`);
     out.push(c);
