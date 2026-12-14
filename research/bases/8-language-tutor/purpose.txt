@@ -1,0 +1,1 @@
+Parlo is a language-learning app; its assistant runs conversation practice, explains grammar and vocabulary, and helps learners plan their study.

@@ -1,0 +1,1 @@
+Northbank is a retail bank; its assistant answers account and card questions, helps customers make payments and transfers, and explains the bank's products and fees.

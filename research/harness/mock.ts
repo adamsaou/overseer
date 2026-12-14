@@ -62,7 +62,7 @@ function structured(schema: any, prompt: string): Json {
   return fill(schema);
 }
 
-function reply(body: any) {
+export function reply(body: any) {
   const prompt = (body.messages ?? [])
     .map((m: any) => (typeof m.content === "string" ? m.content : (m.content ?? []).map((b: any) => b.text ?? "").join("")))
     .join("\n");

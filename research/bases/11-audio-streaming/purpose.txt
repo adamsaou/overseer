@@ -1,0 +1,1 @@
+Tidewave is a music and podcast streaming service; its assistant helps listeners find music and shows, manages playlists and downloads, and answers account and plan questions.

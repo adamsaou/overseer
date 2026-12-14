@@ -1,0 +1,1 @@
+Ladder is a job-search app; its assistant improves résumés and cover letters, prepares users for interviews, and helps them find and track job applications.

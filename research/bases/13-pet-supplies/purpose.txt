@@ -1,0 +1,1 @@
+Pawpal is an online pet-supplies shop with a food subscription; its assistant helps owners choose products, manages deliveries and subscriptions, and answers basic pet-care questions.
