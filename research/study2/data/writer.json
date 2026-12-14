@@ -1,0 +1,5 @@
+{
+  "writerFallback": true,
+  "decidedAt": "2026-12-14T02:22:03.275Z",
+  "rule": "writers move to Opus 4.8 if Opus 5.5 declines more than 20% of calibration's writing calls"
+}

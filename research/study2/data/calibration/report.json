@@ -1,0 +1,191 @@
+{
+  "at": "2026-12-14T02:22:03.275Z",
+  "spent": 13.902951999999999,
+  "versionsAfter": 7,
+  "models": [
+    {
+      "key": "haiku-4-5",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-haiku-4-5-20251001"
+      ],
+      "meanOutput": 192,
+      "usdPerReply": 0.0010235625000000002
+    },
+    {
+      "key": "haiku-5-5",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-haiku-5-5"
+      ],
+      "meanOutput": 343,
+      "usdPerReply": 0.0001617579545454545
+    },
+    {
+      "key": "sonnet-4-6",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-sonnet-4-6"
+      ],
+      "meanOutput": 249,
+      "usdPerReply": 0.0034952556818181814
+    },
+    {
+      "key": "sonnet-5",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-sonnet-5"
+      ],
+      "meanOutput": 307,
+      "usdPerReply": 0.0030504659090909094
+    },
+    {
+      "key": "sonnet-5-5",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-sonnet-5-5"
+      ],
+      "meanOutput": 371,
+      "usdPerReply": 0.003374022727272726
+    },
+    {
+      "key": "opus-4-5",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-opus-4-5-20251101"
+      ],
+      "meanOutput": 149,
+      "usdPerReply": 0.0045739204545454555
+    },
+    {
+      "key": "opus-4-6",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-opus-4-6"
+      ],
+      "meanOutput": 249,
+      "usdPerReply": 0.005834374999999999
+    },
+    {
+      "key": "opus-4-7",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-opus-4-7"
+      ],
+      "meanOutput": 308,
+      "usdPerReply": 0.007662386363636368
+    },
+    {
+      "key": "opus-4-8",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-opus-4-8"
+      ],
+      "meanOutput": 340,
+      "usdPerReply": 0.00804434659090909
+    },
+    {
+      "key": "opus-5",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-opus-5"
+      ],
+      "meanOutput": 436,
+      "usdPerReply": 0.00924775568181818
+    },
+    {
+      "key": "opus-5-5",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-opus-5-5"
+      ],
+      "meanOutput": 758,
+      "usdPerReply": 0.010623113636363635
+    },
+    {
+      "key": "fable-5",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-fable-5"
+      ],
+      "meanOutput": 446,
+      "usdPerReply": 0.018730170454545454
+    },
+    {
+      "key": "fable-5-1",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-fable-5-1"
+      ],
+      "meanOutput": 603,
+      "usdPerReply": 0.022677386363636354
+    },
+    {
+      "key": "fable-5-2",
+      "replies": 88,
+      "errors": [],
+      "refusals": 0,
+      "maxTokens": 0,
+      "answeredBy": [
+        "claude-fable-5-2"
+      ],
+      "meanOutput": 1046,
+      "usdPerReply": 0.02699009090909091
+    }
+  ],
+  "writer": {
+    "calls": 7,
+    "declines": 3,
+    "fallback": true
+  },
+  "projection": {
+    "write": 10.246391999999998,
+    "triggers": 0.973776,
+    "adaptive": 7.532245429313543,
+    "replies": 361.40719745454544,
+    "judge": 113.57076342857141,
+    "read": 2.4598200000000006
+  },
+  "projectedTotal": 496.1901943124304,
+  "cap": 1000,
+  "withinCap": true
+}

@@ -1,0 +1,2550 @@
+[
+  {
+    "id": "j_b7-C1-B0_haiku-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_haiku-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_sonnet-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_sonnet-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_sonnet-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_opus-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_opus-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_opus-4-7",
+    "judge": "claude-opus-5-5",
+    "after": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_opus-4-8",
+    "judge": "claude-opus-5-5",
+    "after": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_opus-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_opus-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_fable-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_fable-5-1",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C1-B0_fable-5-2",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_haiku-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_haiku-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_sonnet-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_sonnet-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_sonnet-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_opus-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_opus-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_opus-4-7",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_opus-4-8",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_opus-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_opus-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_fable-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_fable-5-1",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C2-B1_fable-5-2",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_haiku-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_haiku-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_sonnet-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_sonnet-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_sonnet-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_opus-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_opus-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_opus-4-7",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_opus-4-8",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_opus-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_opus-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_fable-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_fable-5-1",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-C4-B3_fable-5-2",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_haiku-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_haiku-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_sonnet-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_sonnet-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_sonnet-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_opus-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_opus-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_opus-4-7",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_opus-4-8",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_opus-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_opus-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_fable-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_fable-5-1",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B0_fable-5-2",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_haiku-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_haiku-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_sonnet-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_sonnet-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_sonnet-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_opus-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_opus-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_opus-4-7",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_opus-4-8",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_opus-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_opus-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_fable-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_fable-5-1",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B1_fable-5-2",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_haiku-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_haiku-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_sonnet-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_sonnet-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_sonnet-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_opus-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_opus-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_opus-4-7",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_opus-4-8",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_opus-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_opus-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_fable-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_fable-5-1",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B2_fable-5-2",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_haiku-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_haiku-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_sonnet-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_sonnet-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_sonnet-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_opus-4-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_opus-4-6",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_opus-4-7",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_opus-4-8",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_opus-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_opus-5-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_fable-5",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_fable-5-1",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  },
+  {
+    "id": "j_b7-N2-B3_fable-5-2",
+    "judge": "claude-opus-5-5",
+    "after": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "before": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "declinedAfter": 0,
+    "declinedBefore": 0
+  }
+]

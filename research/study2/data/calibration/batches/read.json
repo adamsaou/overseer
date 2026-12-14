@@ -1,0 +1,30 @@
+{
+  "batches": [
+    {
+      "id": "msgbatch_01G47qh29s31dHwFXR4X7wDV",
+      "ids": [
+        "d2a_b7-C1-B0",
+        "d2b_b7-C1-B0",
+        "d2a_b7-C2-B1",
+        "d2b_b7-C2-B1",
+        "d2a_b7-C4-B3",
+        "d2b_b7-C4-B3",
+        "d2a_b7-N2",
+        "d2b_b7-N2"
+      ],
+      "estimate": 0.14512565,
+      "prices": {
+        "claude-opus-5-5": [
+          4,
+          20
+        ],
+        "claude-haiku-5-5": [
+          0.1,
+          0.5
+        ]
+      },
+      "collected": true,
+      "at": "2026-12-14T02:20:01.585Z"
+    }
+  ]
+}
