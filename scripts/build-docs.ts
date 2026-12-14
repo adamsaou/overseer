@@ -236,11 +236,11 @@ export function chrome(active: "home" | "docs", stats: { stars: string; forks: s
   const pageJs = `<script>
 document.addEventListener("click", function (e) {
   var b = e.target.closest && e.target.closest(".copy"); if (!b) return;
-  var el = b.dataset.copy ? document.getElementById(b.dataset.copy) : b.parentElement.querySelector("code");
+  var el = b.dataset.copy ? document.getElementById(b.dataset.copy) : b.parentElement.querySelector("pre code, pre");
   if (!el || !navigator.clipboard) return;
   navigator.clipboard.writeText(el.innerText.replace(/\\n$/, "")).then(function () { var t = b.textContent; b.textContent = "Copied"; setTimeout(function () { b.textContent = t; }, 1400); });
 });
-document.querySelectorAll(".prose pre").forEach(function (pre) { var b = document.createElement("button"); b.className = "copy"; b.type = "button"; b.textContent = "Copy"; pre.appendChild(b); });
+document.querySelectorAll(".prose pre").forEach(function (pre) { var box = document.createElement("div"); box.className = "codeblock"; pre.parentNode.insertBefore(box, pre); box.appendChild(pre); var b = document.createElement("button"); b.className = "copy"; b.type = "button"; b.textContent = "Copy"; box.appendChild(b); });
 if (matchMedia("(max-width: 860px)").matches) document.querySelectorAll(".side details").forEach(function (d) { d.open = false; });
 var fmt = function (n) { return n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1) + "k" : String(n); };
 var set = function (k, v) { document.querySelectorAll("[data-" + k + "]").forEach(function (el) { var x = v[el.getAttribute("data-" + k)]; if (typeof x === "number") { el.textContent = fmt(x); var u = document.querySelector('[data-unit="' + el.getAttribute("data-" + k) + '"]'); if (u) u.textContent = x === 1 ? u.textContent.replace(/s$/, "") : u.textContent.replace(/([^s])$/, "$1s"); } }); };
