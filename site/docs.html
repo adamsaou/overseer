@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ canonical }}">
+<meta name="theme-color" content="#0b0d0c">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Overseer">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+{{ plain_css }}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{{ topbar }}
+<div class="wrap docs">
+{{ nav }}
+<main id="main" class="prose">
+<h1>{{ h1 }}</h1>
+{{ body }}
+<p class="edit"><a href="{{ source }}">View this page’s source on GitHub</a></p>
+{{ pager }}
+</main>
+{{ toc }}
+</div>
+{{ footer }}
+{{ page_js }}
+</body>
+</html>

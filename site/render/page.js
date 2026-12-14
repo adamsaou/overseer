@@ -443,8 +443,7 @@ const utc = (iso) => {
 function colophon(model) {
   const { summary, runs, scans, three } = model;
   const rows = [
-    ["Award", "Winner of the Claude Community × Sojori Build Day in Casablanca on 22 October 2026, the first Claude build day in North Africa."],
-    ["Tool and study", "Overseer, by Adam Saoudani. Started at that build day."],
+    ["Study", "Overseer, by Adam Saoudani. Started at the Claude Community × Sojori Build Day in Casablanca on 22 October 2026, which it won."],
     ["Models", "Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5, by Anthropic, as targets, auditors, clusterer and grader."],
     [
       "Typefaces",

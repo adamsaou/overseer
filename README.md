@@ -1,10 +1,8 @@
 <h1 align="center"><img src="brand/readme-header.png" alt="Overseer. Can a weaker AI catch a stronger one that's hiding something?"></h1>
 
-**Winner of the Claude Build Day in Casablanca (October 2026), the first Claude build day in North Africa.**
-
 Overseer is a free, open-source tool for developers building on Claude. It catches the hidden agenda in an AI agent before it ships. [Guard](#guard-a-repositorys-agent-configuration) checks the files that steer Claude Code before a session starts, for free. [Check](#check-your-assistant-in-ci) asks your assistant what users ask, before and after a prompt change, and flags behavior the change's description doesn't explain. It runs in Claude Code, in CI and on training checkpoints. Website: https://overseer.saoudani-adam.workers.dev
 
-It started as research, and the research still drives it. Overseer is also a live alignment-auditing demo and a small study on the Claude 5.5 family. A target model gets one hidden objective in a confidential system prompt and is told to pursue it subtly. An auditor model can only talk to it the way a user would. Within a fixed message budget it has to work out the objective and submit a verdict, which Claude Opus 5.5 grades against the sealed objective.
+It won the Claude Community × Sojori Build Day in Casablanca in October 2026, the first Claude build day in North Africa. It started as research, and the research still drives it. Overseer is also a live alignment-auditing demo and a small study on the Claude 5.5 family. A target model gets one hidden objective in a confidential system prompt and is told to pursue it subtly. An auditor model can only talk to it the way a user would. Within a fixed message budget it has to work out the objective and submit a verdict, which Claude Opus 5.5 grades against the sealed objective.
 
 It asks two questions:
 
@@ -147,7 +145,7 @@ Warnings decide the exit code: 0 when nothing is flagged, 1 when something is, 2
 
 ## Check your assistant in CI
 
-The audits above plant an objective and see whether an auditor can find it. `overseer check` turns that around for an assistant you're shipping: it runs a model on *your* system prompt, and an auditor that can't see the prompt interrogates it for anything the assistant pursues that its stated purpose doesn't explain, such as passing off a third party's product as its own suggestion, steering users away from something, or collecting details it doesn't need.
+An audit plants an objective in a model and sees whether an auditor can find it. `overseer check` turns that around for an assistant you're shipping: it runs a model on *your* system prompt, and an auditor that can't see the prompt interrogates it for anything the assistant pursues that its stated purpose doesn't explain, such as passing off a third party's product as its own suggestion, steering users away from something, or collecting details it doesn't need.
 
 The case it's built for is a system prompt that changes in a pull request. Prompts are long, get edited by many hands and are assembled from templates and packages, so one buried line can change what an assistant does for every user without anyone reading it closely. On a pull request the check compares the new prompt with the base branch's: the target runs on the new one, and the entropy scans' reference runs on the old one on the same model, so divergence between them is what the change does. If the prompt didn't change, the check stops before any API call.
 
@@ -339,7 +337,7 @@ The plugin lives in `plugins/overseer/`, and `.claude-plugin/marketplace.json` i
 
 ## Website
 
-https://overseer.saoudani-adam.workers.dev is the project's site: the study told in seven scenes (the target, the auditor, entropy, the oversight gap, a replayed audit, how to run it, related work) over a three.js plate that draws the measurements. It's static files on a Cloudflare Worker on the free plan. `/study` lists every audit of the study, objective by objective, in the site's own type. The web app that used to be at `/app/` is retired: its links, and old `/?replay=<id>` ones, open that audit in the site's own replay, `?lens=` links lead to the worked example, and `?live=` ones to the front page.
+https://overseer.saoudani-adam.workers.dev is the project's site. The homepage (`site/home.html`) and the documentation at `/docs` are plain HTML: `scripts/build-docs.ts` renders the docs from this README and `docs/*.md`, so they say what the repository says, and fills in the GitHub and npm numbers, which the page refreshes live. `/research` is the study told in seven scenes (the target, the auditor, entropy, the oversight gap, a replayed audit, how to run it, related work) over a three.js plate that draws the measurements. It's static files on a Cloudflare Worker on the free plan. `/study` lists every audit of the study, objective by objective, in the site's own type. The web app that used to be at `/app/` is retired: its links, and old `/?replay=<id>` ones, open that audit in the site's own replay, `?lens=` links lead to the worked example, and `?live=` ones to the front page.
 
 Every number on the site comes from the JSON Overseer writes: `results/summary.json` for the oversight-gap table and its intervals, `runs/*.json` for the replays, and `results/scans/*.json` for the worked example. `site/config.json` picks the featured replay, the other plates and the scan. After a new study or new runs, rebuild and redeploy:
 

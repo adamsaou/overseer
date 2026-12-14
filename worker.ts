@@ -7,7 +7,7 @@ export default {
   async fetch(request: Request) {
     const url = new URL(request.url);
     const id = url.searchParams.get("replay");
-    const to = new URL(id ? `/?replay=${encodeURIComponent(id)}#replay` : "/#replay", url);
+    const to = new URL(id ? `/research?replay=${encodeURIComponent(id)}#replay` : "/research#replay", url);
     return Response.redirect(to.href, 301);
   },
 };

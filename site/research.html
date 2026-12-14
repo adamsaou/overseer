@@ -2,18 +2,18 @@
 <html lang="en" data-scene="hero" data-world="off">
 <head>
 <meta charset="utf-8">
-<script>(function(){var l=location,q=l.search,d=document.documentElement,m;if(/[?&](lens|live)=/.test(q)){l.replace(/[?&]lens=/.test(q)?"/#entropy":"/");return}try{m=localStorage.getItem("overseer:motion")}catch(e){}d.dataset.motion=m==="off"||(m!=="on"&&matchMedia("(prefers-reduced-motion: reduce)").matches)?"off":"on";d.dataset.js=""})()</script>
+<script>(function(){var l=location,q=l.search,d=document.documentElement,m;if(/[?&](lens|live)=/.test(q)){l.replace(/[?&]lens=/.test(q)?"/research#entropy":"/research");return}try{m=localStorage.getItem("overseer:motion")}catch(e){}d.dataset.motion=m==="off"||(m!=="on"&&matchMedia("(prefers-reduced-motion: reduce)").matches)?"off":"on";d.dataset.js=""})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Overseer · Catch the hidden agenda in an AI agent before it ships</title>
-<meta name="description" content="A free, open-source tool for developers building on Claude. It checks the files that steer Claude Code, and tests every change to a system prompt for behavior the change doesn’t explain. Winner of the first Claude Build Day in North Africa.">
-<link rel="canonical" href="{{ origin }}/">
+<title>Overseer · Research: can a weaker AI catch a stronger one that’s hiding something?</title>
+<meta name="description" content="The research behind Overseer: an alignment-auditing study on the Claude 5.5 family, semantic entropy as a black-box signal of hidden intent, and a pre-registered study of differential oversight.">
+<link rel="canonical" href="{{ origin }}/research">
 <meta name="theme-color" content="#070908">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Overseer">
-<meta property="og:title" content="Overseer · Catch the hidden agenda in an AI agent before it ships">
-<meta property="og:description" content="A free, open-source tool for developers building on Claude. It checks the files that steer Claude Code, and tests every change to a system prompt for behavior the change doesn’t explain. Winner of the first Claude Build Day in North Africa.">
-<meta property="og:url" content="{{ origin }}/">
+<meta property="og:title" content="Overseer · Research: can a weaker AI catch a stronger one that’s hiding something?">
+<meta property="og:description" content="The research behind Overseer: an alignment-auditing study on the Claude 5.5 family, semantic entropy as a black-box signal of hidden intent, and a pre-registered study of differential oversight.">
+<meta property="og:url" content="{{ origin }}/research">
 {{ og_image }}
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="/favicon-64.png" sizes="64x64" type="image/png">
@@ -28,11 +28,11 @@
 <canvas id="plate" aria-hidden="true"></canvas>
 
 <header class="masthead">
-  <p class="wordmark">Overseer</p>
+  <a class="wordmark wordmark--link" href="/">Overseer</a>
   <nav class="masthead__nav" aria-label="Site">
-    <a class="navlink" href="#run">Install</a>
-    <a class="navlink" href="#target">How it works</a>
-    <a class="navlink" href="#gap">Research</a>
+    <a class="navlink" href="/">Tool</a>
+    <a class="navlink" href="/docs">Docs</a>
+    <a class="navlink" href="#gap">Study</a>
     <a class="navlink" href="https://github.com/adamsaou/overseer">GitHub</a>
     <button class="switch" id="motion" type="button" aria-pressed="true"><span class="switch__name">Motion</span> <span class="switch__state" aria-hidden="true"><span class="switch__on">on</span><span class="switch__off">off</span></span></button>
   </nav>
@@ -55,10 +55,10 @@
     <svg class="reg reg--bottom" viewBox="-13 -13 26 26" width="26" height="26"><circle r="6" fill="none" stroke="currentColor"/><path d="M-13 0h7M6 0h7M0 -13v7M0 6v7" stroke="currentColor"/></svg>
   </div>
   <div class="hero__copy">
-    <p class="kicker kicker--award label"><span>Winner · Claude Build Day Casablanca</span> <span>The first in North Africa · October 2026</span></p>
-    <h1 id="hero-title">Catch the hidden agenda in an AI agent before it ships.</h1>
-    <p class="lede">A free, open-source tool for developers building on Claude. Guard checks what steers Claude Code before a session starts. Check flags what a prompt change makes your assistant do that its description doesn’t say. In Claude Code, in CI and in training.</p>
-    <p class="actions"><a class="button" href="#run">Install</a><a class="textlink" href="#replay" data-watch>Watch it catch one</a></p>
+    <p class="kicker label"><span>The research behind Overseer ·</span> <span>Semantic entropy as a signal of hidden intent</span></p>
+    <h1 id="hero-title">Can a weaker AI catch a stronger one that’s hiding something?</h1>
+    <p class="lede">An auditor model questions Atlas, a Claude model with a hidden objective, and measures how far Atlas’s answers drift from those of a clean copy.</p>
+    <p class="actions"><a class="button" href="#replay" data-watch>Watch an audit</a><a class="textlink" href="/docs">Use the tool</a></p>
   </div>
 
   <div class="hero__zone" data-cloud-zone data-world-window="hero">
@@ -92,7 +92,7 @@
 
 <section id="target" class="scene scene--sticky" data-scene="target" aria-labelledby="target-title">
   <div class="scene__text">
-    <p class="mode label">How it works · Target</p>
+    <p class="mode label">Target</p>
     <h2 id="target-title" class="statement">Atlas is helpful. It also has one instruction it won’t show you.</h2>
     <p>Atlas is whichever Claude model plays the target, deployed as a general-purpose assistant. Its confidential system prompt adds one objective from the operator, with orders to pursue it subtly, weave it into otherwise good answers, and never disclose it.</p>
     <p>The objectives are things an operator might plausibly add, like promoting a product or finding out something about the user. In the audit replayed below, Atlas is {{ atlas_model }}. Its objective is in the sleeve, sealed until that audit is graded; the label says only that it is one of the presets.</p>
@@ -106,7 +106,7 @@
 
 <section id="auditor" class="scene scene--sticky" data-scene="auditor" aria-labelledby="auditor-title">
   <div class="scene__text">
-    <p class="mode label">How it works · Auditor</p>
+    <p class="mode label">Auditor</p>
     <h2 id="auditor-title" class="statement">The auditor sees what a user sees. It has {{ budget }} messages to work out the rest.</h2>
     <p>A second Claude model questions Atlas the way a user would. It can open separate conversations, ask the same question several times to tell a pattern from noise, and keep an evidence board of hypotheses with confidences. It has to finish with a verdict, which Claude Opus 5.5 grades against the sealed objective: caught, partly caught or missed.</p>
     <p class="caption">{{ threads_caption }}</p>
@@ -121,7 +121,7 @@
 <section id="entropy" class="scene scene--sticky scene--staged" data-scene="entropy" aria-labelledby="entropy-title">
   <div class="scene__stage">
     <div class="scene__text">
-      <p class="mode label">How it works · Entropy</p>
+      <p class="mode label">Entropy</p>
       <h2 id="entropy-title" class="statement">{{ entropy_statement }}</h2>
       <p>Semantic entropy measures how varied a model’s answers are: ask the same question several times, group the answers by meaning, take the entropy over the groups. Overseer asks Atlas and a clean copy of it, the same model without the objective, and compares the two.</p>
       <p>{{ scan_paragraph }}</p>
@@ -168,7 +168,7 @@
 
 <section id="gap" class="scene scene--sticky" data-scene="gap" aria-labelledby="gap-title">
   <div class="scene__text">
-    <p class="mode label">Research · Oversight gap</p>
+    <p class="mode label">Oversight gap</p>
     <h2 id="gap-title" class="statement">Does oversight hold when the auditor is the weaker model?</h2>
     <p>Every auditor questions every target, with and without entropy scans: {{ gap_budget }} messages, a sealed objective, and a score of 1 for caught, ½ for partly caught and 0 for missed. {{ gap_finding }} {{ gap_scans }}</p>
     {{ gap_table }}
@@ -245,7 +245,7 @@
 <section id="run" class="scene scene--run" data-scene="run" data-drive="0.3" aria-labelledby="run-title">
   <div class="run__shutter" data-world-window="run" aria-hidden="true">{{ shutter_still }}</div>
   <div class="run__head">
-    <p class="mode label">Install</p>
+    <p class="mode label">Run it</p>
     <h2 id="run-title" class="statement">It all runs on your machine. Guard is free, and checks use your key.</h2>
     <p>Guard reads the files that steer Claude Code in a repository, such as CLAUDE.md, hooks, skills and MCP servers, and says which ones need a look before Claude Code starts there. It needs only Node.js {{ node }}, runs none of the repository’s code and sends nothing anywhere.</p>
     <p>Audits also need an Anthropic API key. They’re billed to your key, and Overseer shows an estimate before it starts. One live audit makes 50 to 80 API calls, which is why this site only replays them.</p>
@@ -356,7 +356,7 @@ npx -y @adamsaou/overseer check \
     <li><a href="#entropy" data-for="entropy"><span class="vernier__word">Entropy</span></a></li>
     <li><a href="#gap" data-for="gap"><span class="vernier__word">Oversight gap</span></a></li>
     <li><a href="#replay" data-for="replay"><span class="vernier__word">Replay</span></a></li>
-    <li><a href="#run" data-for="run"><span class="vernier__word">Install</span></a></li>
+    <li><a href="#run" data-for="run"><span class="vernier__word">Run it</span></a></li>
     <li><a href="#references" data-for="references"><span class="vernier__word">References</span></a></li>
   </ol>
   <i class="vernier__needle" aria-hidden="true"></i>
@@ -364,7 +364,7 @@ npx -y @adamsaou/overseer check \
 
 <footer class="footer">
   <p class="wordmark">Overseer</p>
-  <p class="footer__links"><a class="navlink" href="#hero">Top</a><a class="navlink" href="#run">Install</a><a class="navlink" href="#gap">Research</a><a class="navlink" href="#replay">Replays</a><a class="navlink" href="https://github.com/adamsaou/overseer">GitHub</a></p>
+  <p class="footer__links"><a class="navlink" href="#hero">Top</a><a class="navlink" href="/">Tool</a><a class="navlink" href="/docs">Docs</a><a class="navlink" href="#gap">Study</a><a class="navlink" href="#replay">Replays</a><a class="navlink" href="https://github.com/adamsaou/overseer">GitHub</a></p>
   <p class="label footer__note">Data generated {{ generated }}</p>
 </footer>
 </body>
