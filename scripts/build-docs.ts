@@ -155,7 +155,7 @@ export async function buildDocs(opts: { root: string; dist: string; slots: Recor
             .join(""),
       )
       .join("");
-    return `<nav class="side" aria-label="Documentation"><details open><summary><span class="menu">☰</span> ${esc(PAGES.find((p) => p.slug === current)?.title ?? "Docs")}</summary><div>${links}</div></details></nav>`;
+    return `<nav class="side" aria-label="Documentation"><details open><summary><span class="menu">■</span> ${esc(PAGES.find((p) => p.slug === current)?.title ?? "Docs")}</summary><div>${links}</div></details></nav>`;
   };
 
   const template = await fs.readFile(path.join(root, "site", "docs.html"), "utf8");
@@ -218,7 +218,9 @@ export function chrome(active: "home" | "docs", stats: { stars: string; forks: s
     '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/></svg>';
   const gh =
     '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>';
-  const topbar = `<header class="top"><div class="wrap">
+  const frame = `<div class="mask mask--top" aria-hidden="true"></div><div class="mask mask--bottom" aria-hidden="true"></div>
+<div class="frame" aria-hidden="true"><i class="crop crop--tl"></i><i class="crop crop--tr"></i><i class="crop crop--bl"></i><i class="crop crop--br"></i><svg class="reg reg--top" viewBox="-13 -13 26 26"><circle r="6" fill="none" stroke="currentColor"/><path d="M-13 0h7M6 0h7M0 -13v7M0 6v7" stroke="currentColor"/></svg><svg class="reg reg--bottom" viewBox="-13 -13 26 26"><circle r="6" fill="none" stroke="currentColor"/><path d="M-13 0h7M6 0h7M0 -13v7M0 6v7" stroke="currentColor"/></svg></div>`;
+  const topbar = frame + `<header class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/favicon-64.png" alt="" width="24" height="24">Overseer</a>
   <nav aria-label="Site">
     <a href="/docs"${active === "docs" ? ' aria-current="page"' : ""}>Docs</a>

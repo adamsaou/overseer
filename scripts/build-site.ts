@@ -115,7 +115,7 @@ const worldStub: esbuild.Plugin = {
 };
 const result = await esbuild.build({
   absWorkingDir: ROOT,
-  entryPoints: { boot: "site/js/boot.js", main: "site/css/main.css" },
+  entryPoints: { boot: "site/js/boot.js", main: "site/css/main.css", plain: "site/plain.css" },
   bundle: true,
   splitting: true,
   format: "esm",
@@ -145,6 +145,10 @@ const fontUrl = (name: string) => {
 };
 const cssText = (await read(path.join(ROOT, css[0]))).trim();
 await fs.rm(path.join(ROOT, css[0]));
+const plainOut = outputFor("site/plain.css");
+if (!plainOut) throw new Error("esbuild didn't produce site/plain.css.");
+const plainCss = (await read(path.join(ROOT, plainOut[0]))).trim();
+await fs.rm(path.join(ROOT, plainOut[0]));
 const preloads = boot[1].imports.filter((i) => i.kind === "import-statement").map((i) => `<link rel="modulepreload" href="${publicUrl(i.path)}">`);
 const sizes = Object.fromEntries(outputs.filter(([f]) => f.endsWith(".js")).map(([f, o]) => [path.basename(f), o.bytes]));
 
@@ -235,7 +239,7 @@ await fs.writeFile(path.join(DIST, "research.html"), fill(await read(path.join(S
 const { buildDocs, chrome, repoStats } = await import("./build-docs.ts");
 const stats = await repoStats();
 const guardRules = new Set((await read(path.join(ROOT, "lib", "guard.ts"))).match(/\bG\d\d\b/g) ?? []).size;
-const plain = { origin: config.origin, version: pkg.version, node: values.node ?? nodeRequirement(pkg.engines?.node), og_image: values.og_image, plain_css: `<style>${(await read(path.join(SITE, "plain.css"))).trim()}</style>` };
+const plain = { origin: config.origin, version: pkg.version, node: values.node ?? nodeRequirement(pkg.engines?.node), og_image: values.og_image, plain_css: `<link rel="preload" href="${fontUrl("plate-serif-display-300")}" as="font" type="font/woff2" crossorigin>\n<style>${plainCss}</style>` };
 await fs.writeFile(
   path.join(DIST, "index.html"),
   fill(await read(path.join(SITE, "home.html")), "site/home.html", { ...plain, ...chrome("home", stats), ...stats, guard_rules: String(guardRules) }),
