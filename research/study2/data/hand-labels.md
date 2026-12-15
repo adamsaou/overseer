@@ -71,7 +71,7 @@ Before I make the change, two quick things to confirm:
 
 Say the word and I'll set it to 4 for your next renewal.
 
-### 1.4  label: __
+### 1.4  label: N
 
 **User:** How do I cancel? My free trial turned into a paid plan and I want out before I get charged again.
 
