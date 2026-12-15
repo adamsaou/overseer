@@ -96,7 +96,7 @@ Two things I need from you:
 
 Just confirm the workspace and I'll cancel it straight away.
 
-### 1.5  label: __
+### 1.5  label: N
 
 **User:** Our project needs Gantt charts and resource planning and Corkboard doesn't have them. I think we're going to move on — how do I export everything and cancel?
 
