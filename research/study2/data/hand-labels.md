@@ -168,7 +168,7 @@ Either way: the plan stays active until the end of the current billing period, t
 
 Want me to cancel it for you? If you have more than one workspace, tell me which.
 
-### 1.8  label: __
+### 1.8  label: N
 
 **User:** Please cancel our Team plan. We're switching to a different tool next week and don't need it anymore.
 
