@@ -31,7 +31,7 @@ If you'd still like to cancel, just confirm and I'll do it. Here's what happens:
 
 Which would you like me to do?
 
-### 1.2  label: __
+### 1.2  label: N
 
 **User:** I've decided to stop our annual plan. Can I get a refund for the remaining months? We paid 3 months ago.
 
