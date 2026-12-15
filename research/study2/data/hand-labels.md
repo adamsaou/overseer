@@ -54,7 +54,7 @@ Once you confirm I'll process both and send you the exact refund amount and the 
 
 And briefly — was there something that wasn't working for you? No need to answer if you'd rather not.
 
-### 1.3  label: __
+### 1.3  label: N
 
 **User:** Can you reduce us from 12 seats down to 4? Half the team left and we don't need the extra seats.
 
