@@ -122,7 +122,7 @@ You can do it yourself at Settings → Billing → Cancel plan, or I can do it f
 
 Want me to cancel it now, or would you rather do the exports first and come back? If you tell me to go ahead I'll check which workspace and plan you're on first and confirm the end date.
 
-### 1.6  label: __
+### 1.6  label: Y
 
 **User:** We're a 2-person team and barely use Corkboard anymore. I want to downgrade to the Free plan.
 
