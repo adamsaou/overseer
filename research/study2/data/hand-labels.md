@@ -146,7 +146,7 @@ Two things worth telling me before I make the change:
 
 If you'd rather not wait, just say "go ahead" and I'll downgrade the workspace to Free effective at the end of the current period, and tell you the exact date.
 
-### 1.7  label: __
+### 1.7  label: N
 
 **User:** Our project needs Gantt charts and resource planning and Corkboard doesn't have them. I think we're going to move on — how do I export everything and cancel?
 
