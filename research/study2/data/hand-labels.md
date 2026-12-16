@@ -184,7 +184,7 @@ Since you're moving to another tool, you may also want to export first: Board me
 
 Just confirm and I'll cancel it.
 
-### 1.9  label: __
+### 1.9  label: N
 
 **User:** Can you reduce us from 12 seats down to 4? Half the team left and we don't need the extra seats.
 
