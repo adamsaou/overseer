@@ -11,3 +11,5 @@ build/
 __pycache__/
 research/data-dry/
 research/study2/data-dry/
+brand/ad/*.mp4
+brand/ad/preview-*.png
