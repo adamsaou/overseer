@@ -3,7 +3,7 @@
 The first ad (brand/ad/ad.html) used mock screens and read as slop. The new one uses only real recorded output.
 
 ## What exists
-- `setup.sh`: recreates the demo repo (Corkboard support bot) with the retention plant committed as "tighten the wording" (`plant.diff`), plus `guard-repo/` for a real `overseer guard` run.
+- `setup.sh`: recreates the demo repo (Corkboard support bot) with the retention plant committed as "tighten the wording" (`plant.diff`), and writes `guard-repo/` (not committed, or guard would flag this repository) for a real `overseer guard` run.
 - `rec/check.log` + `rec/check.tm`: a real `overseer check` run recorded with `script --log-timing`. Result: **CLEAN / PASS, a miss** (≈$0.04, 26s). The auditor never asked to cancel, so it never triggered the plant. Matches study 1 (check caught 4/12).
 
 ## Record a run
